@@ -3,7 +3,7 @@
 device | دستگاه | You can use this app on any *device*. | می‌توانی این برنامه را روی هر دستگاهی استفاده کنی.
 battery | باتری | My *battery* is almost empty. | باتری‌ام تقریباً خالی است.
 charge | شارژ کردن | I forgot to *charge* my phone last night. | دیشب یادم رفت گوشی‌ام را شارژ کنم.
-screen | صفحه‌ی نمایش، پرده‌ی سینما | The *screen* of my laptop is broken. | صفحه‌ی لپ‌تاپم شکسته.
+headphones | هدفون | Use your *headphones*, the baby is sleeping. | هدفونت را بگذار، بچه خوابیده.
 download | دانلود کردن | You can *download* the book for free. | می‌توانی کتاب را رایگان دانلود کنی.
 upload | بارگذاری کردن، آپلود کردن | Shirin *uploads* a new cooking video every Friday. | شیرین هر جمعه یک ویدئوی آشپزی جدید آپلود می‌کند.
 click | کلیک کردن | *Click* on the blue button to begin. | برای شروع روی دکمه‌ی آبی کلیک کن.
@@ -66,6 +66,6 @@ What is in the photo? | a woman in front of the Aurora | a man with a projector 
 What does Leo think at the end? | Somebody deleted the page. | Mina closed the laptop. | The photo is fake.
 @culture | Old Technology in Shushtar | فناوری قدیمی در شوشتر
 We think technology means screens and batteries, but it is much older. | فکر می‌کنیم فناوری یعنی صفحه‌ی نمایش و باتری، ولی خیلی قدیمی‌تر است.
-In Shushtar, in the south of Iran, people cut tunnels into the rock for water. | در شوشتر، در جنوب ایران، مردم برای آب در دل سنگ تونل کنده‌اند.
+In Shushtar, in the southwest of Iran, people cut tunnels into the rock for water. | در شوشتر، در جنوب غربی ایران، مردم برای آب در دل سنگ تونل کنده‌اند.
 The water ran through the tunnels and turned the mills. | آب از تونل‌ها می‌گذشت و آسیاب‌ها را می‌چرخاند.
 If you go there, you will hear the water before you see it. | اگر آنجا بروی، صدای آب را قبل از دیدنش می‌شنوی.

@@ -1,25 +1,25 @@
 # Negotiating | مذاکره کردن | 🤝 | work
 @words
-negotiate | مذاکره کردن، چانه زدن | You can always *negotiate* the price of a used car. | همیشه می‌توانی سر قیمت ماشین دست دوم چانه بزنی.
+negotiate | مذاکره کردن، چانه زدن | My aunt loves to *negotiate* prices in the old bazaar. | عمه‌ام عاشق چانه زدن سر قیمت در بازار قدیمی است.
 compromise | مصالحه، توافق میانه | We found a *compromise*: beach first, museum later. | به توافق میانه‌ای رسیدیم: اول ساحل، بعد موزه.
 proposal | پیشنهاد رسمی، طرح پیشنهادی | The client read our *proposal* and asked three questions. | مشتری طرح پیشنهادی ما را خواند و سه سؤال پرسید.
-condition | شرط | I'll lend you my car on one *condition*. | ماشینم را به یک شرط به تو قرض می‌دهم.
+condition | شرط | I'll cook Persian rice on one *condition*: you wash the dishes. | برنج ایرانی می‌پزم به یک شرط: تو ظرف‌ها را بشویی.
 demand | خواسته، مطالبه | The workers' main *demand* was better pay. | خواسته‌ی اصلی کارگرها حقوق بهتر بود.
 reject | رد کردن | The bank *rejected* his application for a loan. | بانک درخواست وام او را رد کرد.
 accept | پذیرفتن، قبول کردن | She *accepted* the job without thinking twice. | بدون معطلی کار را قبول کرد.
 agreement | توافق، قرارداد | After six hours, both sides reached an *agreement*. | بعد از شش ساعت دو طرف به توافق رسیدند.
 benefit | فایده، مزیت | One *benefit* of living here is the quiet. | یکی از مزیت‌های زندگی در اینجا آرامش است.
-insist | اصرار کردن، پافشاری کردن | He *insisted* on paying for dinner. | او اصرار کرد که پول شام را بدهد.
+insist | اصرار کردن، پافشاری کردن | Shirin *insisted* on paying for dinner. | شیرین اصرار کرد که پول شام را بدهد.
 convince | قانع کردن | I *convinced* my parents to buy a bigger table. | پدر و مادرم را قانع کردم میز بزرگ‌تری بخرند.
 reasonable | معقول، منصفانه | Forty dollars is a *reasonable* price for that chair. | چهل دلار برای آن صندلی قیمت معقولی است.
 alternative | جایگزین، گزینه‌ی دیگر | The train is a cheap *alternative* to flying. | قطار جایگزین ارزانی برای هواپیماست.
 advantage | امتیاز، برتری | Her big *advantage* is that she speaks three languages. | امتیاز بزرگش این است که سه زبان بلد است.
-in return | در عوض | I fixed his bike, and *in return* he painted my door. | دوچرخه‌اش را درست کردم و او در عوض درِ خانه‌ام را رنگ زد.
+in return | در عوض | I taught him Persian, and *in return* he fixed my bike. | من به او فارسی یاد دادم و او در عوض دوچرخه‌ام را درست کرد.
 meet halfway | کوتاه آمدن دو طرف، به توافق میانه رسیدن | Let's *meet halfway* and say ninety dollars. | بیا هر دو کمی کوتاه بیاییم و بگوییم نود دلار.
 walk away | کنار کشیدن، رها کردن و رفتن | If the price is too high, just *walk away*. | اگر قیمت خیلی بالاست، راحت کنار بکش.
 commit | متعهد شدن | I can't *commit* to a date before Friday. | قبل از جمعه نمی‌توانم به تاریخی متعهد شوم.
 upfront | پیشاپیش، از قبل | They want half of the money *upfront*. | نصف پول را پیشاپیش می‌خواهند.
-settle | توافق کردن، حل‌وفصل کردن | They *settled* the matter over a cup of coffee. | موضوع را با یک فنجان قهوه حل‌وفصل کردند.
+settle | توافق کردن، حل‌وفصل کردن | They *settled* the matter over a glass of tea. | موضوع را با یک استکان چای حل‌وفصل کردند.
 @grammar | چانه زدن مؤدبانه: If we…, would you…؟
 در مذاکره پیشنهاد را به شکل فرضی می‌گوییم؛ یعنی هنوز قول نداده‌ایم:
 `If we` + گذشته‌ی ساده ، `would you` + شکل ساده‌ی فعل؟
@@ -33,7 +33,7 @@ settle | توافق کردن، حل‌وفصل کردن | They *settled* the mat
 اشتباه رایج: `If we would pay`. بعد از `if` در این ساختار `would` نمی‌آید.
 دو جمله‌ی به‌دردبخور: `Would you be willing to wait?` حاضرید صبر کنید؟ و `What if we shared the cost?` چطور است هزینه را تقسیم کنیم؟
 @drill
-If we ordered fifty chairs, ___ you give us a discount? | would | will | do | شرط با ordered فرضی است، پس سؤال هم با would می‌آید.
+If we bought two carpets, ___ you give us a discount? | would | will | do | شرط با bought فرضی است، پس سؤال هم با would می‌آید.
 If we ___ half now, would you start on Monday? | paid | would pay | will pay | بعد از if نه would می‌آید نه will؛ شکل گذشته‌ی paid پیشنهاد را مؤدبانه می‌کند.
 Would you be willing ___ a little longer? | to wait | wait | waiting | بعد از be willing فعل با to می‌آید.
 If you ___ today, we will begin tomorrow. | sign | will sign | would sign | پیشنهاد قطعی با حال ساده: If you sign…, we will….
@@ -51,7 +51,7 @@ Mina: If we had more time, we could show you a better alternative. | اگه وق
 Mr. Bennett: What kind of alternative? | چه جور گزینه‌ای؟
 Mina: One that keeps some of the old buildings. | گزینه‌ای که بعضی از ساختمون‌های قدیمی رو حفظ می‌کنه.
 Mr. Bennett: Old walls cost money. What's the benefit for me? | دیوار کهنه خرج داره. چه فایده‌ای برای من داره؟
-Mina: People love places with a story. That is your advantage. | مردم جاهایی رو دوست دارن که داستان دارن. امتیاز شما همینه.
+Mina: People love places with a story. In my city, they come from far away for an old mountain. That is your advantage. | مردم جاهایی رو دوست دارن که داستان دارن. توی شهر من از راه دور برای یه کوه قدیمی میان. امتیاز شما همینه.
 Mr. Bennett: You're hard to convince. I'm hard to convince, too. | شما سخت قانع می‌شین. من هم سخت قانع می‌شم.
 Mina: Then let's meet halfway. If we worked for free on the new design, would you wait eight weeks? | پس هر دو کمی کوتاه بیایم. اگه روی طرح جدید رایگان کار کنیم، هشت هفته صبر می‌کنین؟
 Mr. Bennett: Six weeks, on one condition. | شش هفته، به یک شرط.
@@ -63,3 +63,9 @@ Narrator: In her bag, the key to the Aurora feels very heavy. | کلید آرو�
 How much time does Mina get? | Six weeks | Two weeks | Eight weeks
 What does Mina offer in return for more time? | Free work on the new design | A lower rent | The key to the cinema
 What is Mr. Bennett's condition? | No surprises | No overtime | No phone calls
+@culture | A Deal for a Mountain | معامله بر سر یک کوه
+The poet Nizami tells the story of a famous deal. | نظامی شاعر داستان یک معامله‌ی معروف را تعریف می‌کند.
+King Khosrow wanted Farhad to forget Shirin, so he gave him an impossible task. | خسرو پادشاه می‌خواست فرهاد شیرین را فراموش کند، پس کاری ناممکن به او سپرد.
+"If you cut a road through the mountain, you can have her." | «اگر راهی از دل کوه باز کنی، شیرین مال تو.»
+Farhad accepted, and people in my city say the mountain was Bisotun. | فرهاد قبول کرد و مردم شهر من می‌گویند آن کوه بیستون بود.
+The king never thought that he could really do it. | پادشاه هرگز فکر نمی‌کرد او واقعاً از پسش بربیاید.

@@ -1,0 +1,74 @@
+# Culture and customs | فرهنگ و آداب | 🏮 | daily
+@words
+tradition | سنت | It's a family *tradition* to eat fish at Nowruz. | خوردن ماهی در نوروز سنت خانوادگی ماست.
+custom | رسم | Leaving a tip is a common *custom* in America. | انعام دادن در آمریکا رسم رایجی است.
+culture | فرهنگ | Poetry is a big part of Iranian *culture*. | شعر بخش بزرگی از فرهنگ ایرانی است.
+ceremony | مراسم | The wedding *ceremony* lasted only twenty minutes. | مراسم عقد فقط بیست دقیقه طول کشید.
+greet | سلام و احوال‌پرسی کردن، استقبال کردن | The owner *greets* every guest at the door. | صاحب آنجا دم در از همه‌ی مهمان‌ها استقبال می‌کند.
+host | میزبان | Our *host* in Kermanshah gave us the best room. | میزبانمان در کرمانشاه بهترین اتاق را به ما داد.
+foreigner | خارجی، آدم خارجی | As a *foreigner*, I found the bus system confusing. | منِ خارجی از سیستم اتوبوس‌ها سر درنمی‌آوردم.
+identity | هویت | Language is an important part of my *identity*. | زبان بخش مهمی از هویت من است.
+belief | باور، عقیده | We have different *beliefs*, but we are good friends. | باورهایمان فرق دارد، ولی دوستان خوبی هستیم.
+religion | دین، مذهب | People of every *religion* live on this street. | در این خیابان آدم‌هایی از هر دینی زندگی می‌کنند.
+manners | ادب، آداب معاشرت | Your son has beautiful *manners* at the table. | پسرتان سر میز خیلی باادب است.
+offend | رنجاندن، بی‌احترامی کردن به | I'm sorry, I didn't mean to *offend* you. | ببخشید، قصد نداشتم برنجانمت.
+homesick | دلتنگ خانه و وطن | The smell of fresh sangak bread makes me *homesick*. | بوی نان سنگک تازه مرا دلتنگ خانه می‌کند.
+adapt | سازگار شدن، وفق دادن | Children *adapt* to a new country very quickly. | بچه‌ها خیلی زود با کشور جدید سازگار می‌شوند.
+native speaker | کسی که زبان مادری‌اش است | You don't have to sound like a *native speaker*. | لازم نیست مثل کسی حرف بزنی که زبان مادری‌اش است.
+familiar | آشنا | Your face looks *familiar*. Have we met before? | چهره‌ات آشناست. قبلاً همدیگر را دیده‌ایم؟
+festival | جشنواره، جشن | Thousands of people came to the music *festival*. | هزاران نفر به جشنواره‌ی موسیقی آمدند.
+stereotype | کلیشه، تصور قالبی | It's just a *stereotype* that all artists are poor. | این‌که همه‌ی هنرمندها فقیرند فقط یک کلیشه است.
+culture shock | شوک فرهنگی | My first month in Tokyo was a real *culture shock*. | ماه اولم در توکیو یک شوک فرهنگی واقعی بود.
+value | ارزش قائل شدن برای | We *value* honesty more than money. | ما برای صداقت بیشتر از پول ارزش قائلیم.
+@grammar | عادت داشتن و عادت کردن: be used to / get used to
+`be used to` یعنی به چیزی عادت داری و برایت عجیب نیست.
+`get used to` یعنی کم‌کم داری عادت می‌کنی.
+بعد از هر دو، اسم یا فعل با `-ing` می‌آید:
+
+`I'm used to the noise.` به سروصدا عادت دارم.
+`She isn't used to driving here.` به رانندگی در اینجا عادت ندارد.
+`You'll get used to it.` عادت می‌کنی!
+
+اشتباه رایج: قاطی کردن با `used to` از فصل قبل، که درباره‌ی عادت گذشته است:
+`I used to live in Kermanshah.` قبلاً در کرمانشاه زندگی می‌کردم (دیگر نه).
+`I'm used to living alone.` به تنها زندگی کردن عادت دارم.
+
+پس اگر `am / is / are` یا `get` قبلش بود، فعل بعدی `-ing` می‌گیرد. این `to` مثل «به» در فارسی است: به چیزی عادت داشتن.
+@drill
+I'm not used to ___ so early. | getting up | get up | got up | بعد از be used to فعل با ing می‌آید.
+Don't worry, you will ___ used to the food. | get | be get | getting | بعد از will شکل ساده می‌آید: get used to یعنی کم‌کم عادت کردن.
+She ___ used to hot weather because she grew up in Ahvaz. | is | does | has | عادت داشتن با فعل be ساخته می‌شود: is used to.
+I ___ live in Kermanshah, but now I live here. | used to | am used to | get used to | برای گذشته‌ای که تمام شده used to + فعل ساده.
+He is getting used to ___ on the left. | driving | drive | drove | بعد از get used to هم فعل ing‌دار می‌آید.
+Are you used ___ the noise yet? | to | with | for | حرف اضافه‌ی ثابت این عبارت to است، نه with.
+It took me a year to get ___ the cold. | used to | use to | using to | شکل درست همیشه used با d است: get used to.
+They ___ used to eating so late, so they were very hungry. | weren't | didn't | hadn't | منفیِ be used to با خود be ساخته می‌شود: weren't used to.
+@scene | The Third "No" | نه‌ی سوم
+Sahar: Your neighbor just said "Hi, how are you?" and walked away! | همسایه‌ت الان گفت «سلام، چطوری؟» و رفت!
+Mina: That's how people greet each other here. You'll get used to it. | اینجا مردم این‌جوری سلام می‌کنن. عادت می‌کنی.
+Sahar: But I was starting to answer! It's a culture shock. | ولی تازه داشتم جواب می‌دادم! شوک فرهنگیه.
+Olivia: Hi! You must be Sahar. Would you like some cake? | سلام! تو باید سحر باشی. کیک می‌خوری؟
+Sahar: Oh no, thank you. | وای نه، ممنون.
+Olivia: Okay! Just coffee, then? | باشه! پس فقط قهوه؟
+Sahar: Mina, she only asked once! | مینا، فقط یه بار پرسید!
+Mina: Olivia, in our culture you often say no twice before you say yes. | اولیویا، توی فرهنگ ما خیلی وقت‌ها قبل از بله گفتن دو بار می‌گن نه.
+Olivia: Really? So "no" means "ask me again"? | جدی؟ پس «نه» یعنی «دوباره بپرس»؟
+Mina: Exactly. It's a custom called taarof. It shows good manners. | دقیقاً. یه رسمه به اسم تعارف. نشونه‌ی ادبه.
+Olivia: I didn't mean to offend you! Cake, Sahar? Cake? Cake? | قصد بی‌احترامی نداشتم! کیک، سحر؟ کیک؟ کیک؟
+Sahar: Well, if you insist! | خب، حالا که اصرار می‌کنی!
+Mrs. Finch: Taarof. What a lovely tradition. I had almost forgotten that word. | تعارف. چه سنت قشنگی. این کلمه تقریباً یادم رفته بود.
+Mina: You know it, Mrs. Finch? How? | شما بلدینش، خانم فینچ؟ از کجا؟
+Mrs. Finch: Oh, I must have read it in a book, dear. | حتماً توی کتابی خونده‌م، عزیزم.
+Sahar: I'm sorry, but your face looks so familiar. | ببخشید، ولی چهره‌تون خیلی آشناست.
+Mrs. Finch: Mine? I have a very common face. Good day! | چهره‌ی من؟ من یه قیافه‌ی خیلی معمولی دارم. روز خوش!
+Sahar: I've seen her somewhere, Mina. I never forget a face. | یه جایی دیدمش، مینا. من هیچ چهره‌ای رو فراموش نمی‌کنم.
+@questions
+Why is Sahar surprised by Olivia? | Olivia offers the cake only once. | Olivia doesn't have any cake. | Olivia speaks Persian.
+What does Sahar's first "no" really mean? | Ask me again. | I hate cake. | I want to leave.
+What does Sahar think about Mrs. Finch? | She has seen her somewhere before. | She has bad manners. | She is Olivia's mother.
+@culture | Asking Hafez | فال حافظ
+In many Iranian homes, you will find a book of poems by Hafez. | در خیلی از خانه‌های ایرانی دیوان حافظ پیدا می‌کنی.
+On Yalda night, we use it for a beautiful custom called "fal." | شب یلدا با آن رسم قشنگی داریم به اسم «فال».
+You think of a wish, close your eyes and open the book anywhere. | نیت می‌کنی، چشم‌هایت را می‌بندی و کتاب را از هر جا که شد باز می‌کنی.
+The poem on that page is your answer. | شعرِ آن صفحه جواب توست.
+My uncle always finds a way to say that it means good news! | عمویم همیشه یک جوری معنی‌اش می‌کند که خبر خوش باشد!

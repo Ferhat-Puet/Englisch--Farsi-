@@ -33,7 +33,7 @@ not my cup of tea | باب میل من نیست | Action films are *not my cup o
 دام دوم: `It made me to cry` ✗. بعد از `make` + مفعول، `to` نمی‌آید.
 @drill
 The last scene made me ___. | cry | to cry | crying | بعد از `make` + مفعول فعل ساده می‌آید.
-I found the story a bit ___. | confusing | confused | confusingly | چیزی که گیج می‌کند `confusing` است.
+I found the story a bit ___. | boring | bored | boringly | چیزی که حوصله را سر می‌برد `boring` است.
 ___ I loved most was the photography. | What | That | Which | الگوی تأکید: `What I loved most was…`.
 I like the way ___ smiles in the last shot. | she | her | hers | بعد از `the way` جمله با فاعل می‌آید.
 The film was so sad ___ everyone cried. | that | than | as | الگو `so` + صفت + `that` است.

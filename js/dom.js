@@ -31,6 +31,17 @@ const P = {
   words: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M8 8h8v1.800H8z M8 12h6v1.800H8z" fill-rule="evenodd"/>',
   settings: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/><circle cx="15" cy="7" r="2.600"/><circle cx="9" cy="17" r="2.600"/>',
   check: '<path d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/>',
+  bolt: '<path d="M13.500 2L5 13.500h5.500L9.500 22 19 9.500h-6z"/>',
+  ear: '<path d="M7 9.500a5.500 5.500 0 1 1 11 0c0 3.500-3.500 4.500-3.500 7.500a3.500 3.500 0 0 1-6.300 2M10 10a2.600 2.600 0 0 1 5.200 0c0 1.500-1.700 1.800-1.700 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  link: '<circle cx="5.500" cy="7" r="3"/><circle cx="18.500" cy="7" r="3"/><circle cx="5.500" cy="17" r="3"/><circle cx="18.500" cy="17" r="3"/><path d="M8 8l8 8M8 16l8-8" stroke="currentColor" stroke-width="2"/>',
+  blocks: '<rect x="3" y="5" width="8" height="6" rx="1.500"/><rect x="13" y="5" width="8" height="6" rx="1.500"/><rect x="7" y="13.500" width="10" height="6" rx="1.500"/>',
+  pen: '<path d="M4 20l1-4.500L15.500 5l3.500 3.500L8.500 19z"/><path d="M12 20.500h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  target: '<circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.500"/>',
+  case: '<path d="M3 8h18v11H3z"/><path d="M9 8V5.500h6V8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 13h18" stroke="#fff" stroke-opacity=".6" stroke-width="1.500"/>',
+  wave: '<path d="M3 12h1.500M7 8v8M10.500 5v14M14 8.500v7M17.500 6.500v11M21 11v2" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/>',
+  flame: '<path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2.500-6.500 1.500.5 2 1.500 2.500 3C12.500 8 12.500 5 12 2z"/>',
+  next: '<path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>',
+  prev: '<path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>',
   lock: '<path d="M6 11h12v9H6z"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="2"/>',
 };
 export const icon = (n) => svg(`<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">${P[n]}</svg>`, 'icon');

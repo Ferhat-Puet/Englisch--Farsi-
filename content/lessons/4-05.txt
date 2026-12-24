@@ -1,0 +1,74 @@
+# Family conflicts | اختلاف‌های خانوادگی | 👪 | film
+@words
+household | خانوار، اهل خانه | There are six people in our *household*. | خانه‌ی ما شش نفر جمعیت دارد.
+strict | سخت‌گیر | His father was *strict* about homework and bedtime. | پدرش سر تکلیف و ساعت خواب سخت‌گیر بود.
+blame | مقصر دانستن، سرزنش کردن | Don't *blame* me for the bad weather! | مرا به خاطر هوای بد مقصر ندان!
+stubborn | لجباز، یک‌دنده | Dara is too *stubborn* to ask for help. | دارا آن‌قدر لجباز است که کمک نمی‌خواهد.
+interfere | دخالت کردن | My mother-in-law loves to *interfere* in our plans. | مادرشوهرم عاشق دخالت کردن در برنامه‌های ماست.
+relative | فامیل، خویشاوند | At Nowruz, we visit all our *relatives*. | نوروز به دیدن همه‌ی فامیل می‌رویم.
+in-laws | خانواده‌ی همسر | We have lunch with my *in-laws* every Friday. | هر جمعه با خانواده‌ی همسرم ناهار می‌خوریم.
+ignore | نادیده گرفتن، محل نگذاشتن | She *ignored* my question and looked out the window. | سؤالم را نادیده گرفت و از پنجره بیرون را نگاه کرد.
+expectation | توقع، انتظار | His parents have very high *expectations*. | پدر و مادرش توقع خیلی بالایی دارند.
+obey | اطاعت کردن | The dog *obeys* my sister but not me. | سگ از خواهرم اطاعت می‌کند ولی از من نه.
+spoiled | لوس، نازپرورده | That *spoiled* child cries whenever he hears "no." | آن بچه‌ی لوس هر وقت «نه» می‌شنود گریه می‌کند.
+nag | غر زدن، گیر دادن | My husband *nags* me about my phone all the time. | شوهرم مدام سر گوشی به من غر می‌زند.
+sibling | خواهر یا برادر | Do you have any *siblings*, or are you an only child? | خواهر یا برادر داری یا تک‌فرزندی؟
+guilty | گناهکار، دچار عذاب وجدان | I feel *guilty* because I forgot Sara's birthday. | عذاب وجدان دارم چون تولد سارا را فراموش کردم.
+regret | پشیمان بودن از | I *regret* selling my old guitar. | از فروختن گیتار قدیمی‌ام پشیمانم.
+run in the family | در خانواده ارثی بودن | Big noses *run in the family*, my uncle always says. | عمویم همیشه می‌گوید دماغ بزرگ در خانواده‌ی ما ارثی است.
+disappoint | ناامید کردن | I don't want to *disappoint* my team. | نمی‌خواهم تیمم را ناامید کنم.
+treat | رفتار کردن با | Stop *treating* me like a baby! | این‌قدر مثل بچه‌ها با من رفتار نکن!
+misunderstanding | سوءتفاهم | It was just a *misunderstanding*, so let's forget it. | فقط یک سوءتفاهم بود، پس فراموشش کنیم.
+take sides | طرف کسی را گرفتن | I love you both, so I won't *take sides*. | هر دوتان را دوست دارم، پس طرف کسی را نمی‌گیرم.
+@grammar | ای کاش: wish + گذشته
+برای آرزویی که واقعیتِ الان خلاف آن است، بعد از `wish` فعل را به گذشته می‌بریم:
+
+`I wish I had more time.` کاش وقت بیشتری داشتم.
+`I wish you were here.` کاش اینجا بودی.
+`She wishes she could stay.` دلش می‌خواست می‌توانست بماند.
+
+فارسی هم همین منطق را دارد: «کاش داشتم»، «کاش بودی». پس به ترجمه‌ی فارسی خودت اعتماد کن!
+
+اشتباه رایج: فعل حال بعد از `wish`، مثل `I wish I have`. درستش `I wish I had` است.
+
+وقتی از رفتار تکراری کسی کلافه‌ای و می‌خواهی عوضش کند، `would` بگو:
+`I wish you would listen.` کاش گوش می‌دادی!
+
+دقت کن: برای چیزی که واقعاً ممکن است و امیدواری بشود، `hope` بگو: `I hope you pass.` امیدوارم قبول شوی.
+@drill
+I wish I ___ a bigger kitchen. | had | have | will have | بعد از wish برای وضعیت الان فعل گذشته می‌آید: had.
+He wishes he ___ speak Persian. | could | can | is able | بعد از wish، can به could تبدیل می‌شود.
+I wish it ___ so cold today. | weren't | isn't | doesn't | آرزوی خلاف واقعیت: weren't؛ شکل حال بعد از wish درست نیست.
+Shirin wishes her sister ___ closer. | lived | live | is living | واقعیت این است که دور زندگی می‌کند؛ پس lived.
+I wish you ___ stop nagging me! | would | will | are | برای کلافگی از رفتار دیگران wish + would به کار می‌رود.
+We wish we ___ to go home tomorrow. | didn't have | don't have | haven't | آرزو درباره‌ی واقعیتِ حال: didn't have to.
+I ___ you have a safe flight tonight! | hope | wish | want | پرواز سالم ممکن است؛ برای امید واقعی hope + فعل حال می‌آید.
+Do you ever wish you ___ younger? | were | are | be | بعد از wish شکل گذشته‌ی be می‌آید: were.
+@scene | A Knock at the Door | صدای در
+Narrator: Mina is on the phone with her sister Sahar. | مینا با خواهرش سحر تلفنی حرف می‌زند.
+Mina: Sahar, please don't take sides. I know Mom is upset. | سحر، خواهش می‌کنم طرف کسی رو نگیر. می‌دونم مامان ناراحته.
+Sahar: She isn't upset. She just wishes you called more often. | ناراحت نیست. فقط دلش می‌خواد بیشتر زنگ بزنی.
+Mina: I wish I had more time! I feel guilty every day. | کاش وقت بیشتری داشتم! هر روز عذاب وجدان دارم.
+Sahar: You always were the serious one. I was the spoiled one. | تو همیشه جدیه بودی. من هم لوسه بودم.
+Mina: You said it, not me. And Dad? Does he still blame me for leaving? | خودت گفتی، نه من. بابا چی؟ هنوز منو به خاطر رفتنم مقصر می‌دونه؟
+Sahar: Dad is as stubborn as Bisotun. He asks about you, then he ignores the answer. | بابا به سفت‌وسختی بیستونه. حالت رو می‌پرسه، بعد جواب رو نشنیده می‌گیره.
+Mina: It runs in the family. I don't want to disappoint him. | این لجبازی ارثیه. نمی‌خوام ناامیدش کنم.
+Sahar: You don't. It's a misunderstanding. You two should talk. | نمی‌کنی. سوءتفاهمه. شما دو تا باید با هم حرف بزنین.
+Mina: I wish you were here, Sahar. | کاش اینجا بودی، سحر.
+Sahar: Really? How much do you wish it? | جدی؟ چقدر دلت می‌خواد؟
+Mina: More than anything. Wait, someone is at the door. | بیشتر از هر چیزی. صبر کن، یکی دم دره.
+Sahar: At this hour? You should open it. | این وقت شب؟ باید باز کنی.
+Mina: Okay, one second... Sahar?! | باشه، یه لحظه... سحر؟!
+Sahar: Surprise! Can we hang up now? My battery is dying. | سورپرایز! حالا می‌شه قطع کنیم؟ شارژم داره تموم می‌شه.
+Mina: You're here! But why? What happened? | تو اینجایی! ولی چرا؟ چی شده؟
+Sahar: Mom sent you nan-berenji, and I need tea. Then I'll tell you why I really came. | مامان برات نان‌برنجی فرستاده، من هم چای لازم دارم. بعد می‌گم واقعاً چرا اومدم.
+@questions
+Why does Mina feel guilty? | She doesn't call home often enough. | She lost her sister's phone. | She forgot to lock the door.
+What does Sahar say about their father? | He is stubborn. | He is sick. | He is on his way.
+Who is at Mina's door? | Sahar | Jack | Her father
+@culture | Rostam and Sohrab | رستم و سهراب
+The saddest family story in Iran is in the Shahnameh. | غم‌انگیزترین داستان خانوادگی ما در شاهنامه است.
+Rostam, the great hero, fights a brave young man named Sohrab. | رستم، پهلوان بزرگ، با جوان شجاعی به نام سهراب می‌جنگد.
+Too late, he learns that Sohrab is his own son. | وقتی دیگر دیر شده، می‌فهمد سهراب پسر خودش است.
+In Iran, we still talk about "medicine after Sohrab's death." It means help that comes too late. | ما هنوز می‌گوییم «نوشدارو پس از مرگ سهراب»؛ یعنی کمکی که دیر می‌رسد.
+So call your family today, not tomorrow. | پس همین امروز به خانواده‌ات زنگ بزن، نه فردا.

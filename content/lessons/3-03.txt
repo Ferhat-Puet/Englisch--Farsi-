@@ -19,7 +19,7 @@ permanent | دائمی | After two years, she got a *permanent* job. | بعد ا
 temporary | موقت | This is only a *temporary* address. | این فقط یک نشانی موقت است.
 meanwhile | در این بین، در همین حال | I'll set the table. *Meanwhile*, you can make the tea. | من میز را می‌چینم. در این بین تو چای درست کن.
 forever | برای همیشه | Nothing stays the same *forever*. | هیچ چیز برای همیشه یکسان نمی‌ماند.
-over time | به مرور زمان | *Over time*, Sara learned to love the cold winters here. | سارا به مرور زمان زمستان‌های سرد اینجا را دوست داشت.
+over time | به مرور زمان | *Over time*, Sara learned to love the cold winters here. | سارا به مرور زمان به زمستان‌های سرد اینجا دل بست.
 @grammar | چند وقت است؟ since و for
 در فارسی می‌گوییم «سه سال است اینجا زندگی می‌کنم» و فعل را در زمان حال می‌آوریم. در انگلیسی باید حال کامل بیاید، چون کار از گذشته شروع شده و هنوز ادامه دارد:
 `I have lived here for three years.`

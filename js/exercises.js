@@ -1,7 +1,8 @@
 // Darstellung der Uebungen. Jede Funktion bekommt (item, api) und liefert ein Element.
 // api.answer(ok, { solution, override }) wertet, api.next() geht ohne Wertung weiter, api.ready() schaltet "Weiter" frei.
 import { h, en, icon, num, svg } from './dom.js';
-import { TILES } from './city.js';
+import { TILES, IWAN } from './city.js';
+import { avatar } from './people.js';
 import { plain, marked, chips, markTokens, shuffle, checkTyped, compareSpoken, normalize } from './logic.js';
 import { speak, listen, record, canRecognize, canRecord } from './speech.js';
 import { meet } from './store.js';
@@ -38,8 +39,7 @@ const R = {
   teach({ w }, api) {
     meet(w.id); speak(w.en); api.ready();
     return h('div', { className: 'teach' },
-      h('p', { className: 'bigword en', lang: 'en', dir: 'ltr' }, w.en), audio(w.en, {}, true),
-      h('p', { className: 'meaning' }, w.fa),
+      h('div', { className: 'iwan' }, svg(IWAN, 'frame'), h('div', {}, h('p', { className: `bigword en${w.en.length > 14 ? ' long' : ''}`, lang: 'en', dir: 'ltr' }, w.en), h('p', { className: 'meaning' }, w.fa), audio(w.en, {}, true))),
       h('div', { className: 'usage' }, example(w.ex), h('p', { className: 'fa' }, w.exFa), audio(plain(w.ex))));
   },
   choice({ dir, w, options: opts }, api) {
@@ -207,7 +207,7 @@ function speaking({ en: text, fa, who }, api) {
     area.replaceChildren(b, player);
   };
   canRecognize() ? recognise() : fallback();
-  return h('div', {}, ask('گوش کن و بلند بگو'), words, h('p', { className: 'fa' }, fa), audio(text, { who }), area, status,
+  return h('div', { className: 'say' }, ask('گوش کن و بلند بگو'), who && svg(avatar(who), 'face big'), words, h('p', { className: 'fa' }, fa), audio(text, { who }), area, status,
     h('button', { type: 'button', className: 'link', onclick: () => api.skipSpeaking() }, 'الان نمی‌توانم حرف بزنم'));
 }
 
@@ -219,7 +219,7 @@ function scene(lesson, api) {
   const toggle = h('button', { type: 'button', className: 'secondary', 'aria-pressed': 'true', onclick: () => { showFa = !showFa; toggle.setAttribute('aria-pressed', showFa); list.classList.toggle('nofa', !showFa); } }, 'زیرنویس فارسی');
   const add = () => {
     const l = s.lines[i++];
-    const li = h('li', { className: people.indexOf(l.who) % 2 ? 'b' : 'a' }, h('b', { className: 'en' }, l.who), h('p', { className: 'en', lang: 'en', dir: 'ltr' }, l.en), h('p', { className: 'fa' }, l.fa), audio(l.en, { who: l.who }));
+    const li = h('li', { className: people.indexOf(l.who) % 2 ? 'b' : 'a' }, svg(avatar(l.who), 'face'), h('div', {}, h('b', { className: 'en' }, l.who), h('p', { className: 'en', lang: 'en', dir: 'ltr' }, l.en), h('p', { className: 'fa' }, l.fa), audio(l.en, { who: l.who })));
     list.append(li); speak(l.en, { who: l.who });
     li.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     if (i === s.lines.length) { more.remove(); api.ready(); }

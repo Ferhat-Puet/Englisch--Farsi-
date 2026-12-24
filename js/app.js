@@ -1,7 +1,8 @@
 import { h, en, icon, num, svg } from './dom.js';
 import * as L from './logic.js';
 import { state, saveFailed, setSetting, finishStation, meet, gradeWord, exportText, importText, reset, toggleFlag, minutesToday } from './store.js';
-import { SEASONS, house, landmark, ZAGROS } from './city.js';
+import { SEASONS, house, landmark, SKY, DEFS, TILES } from './city.js';
+import { avatar } from './people.js';
 import { SOUNDS } from './sounds.js';
 import { speak, stop, listVoices, canSpeak } from './speech.js';
 import { audio, example, rich } from './exercises.js';
@@ -23,7 +24,7 @@ function page(tab, ...content) {
   const tabs = [['#/', 'home', 'خانه'], ['#/practice', 'practice', 'تمرین'], ['#/cinema', 'cinema', 'سینما'], ['#/words', 'words', 'واژه‌ها'], ['#/settings', 'settings', 'تنظیمات']];
   root.replaceChildren(h('div', { className: `page ${tab}` },
     saveFailed && h('p', { className: 'alert' }, 'پیشرفت ذخیره نمی‌شود. حالت مرور خصوصی را ببند یا کمی از حافظه‌ی دستگاه را خالی کن.'),
-    content), h('nav', { 'aria-label': 'بخش‌های برنامه' }, tabs.map(([href, ic, t]) => h('a', { href, 'aria-current': tab === ic ? 'page' : null }, icon(ic), t))));
+    content), h('nav', { 'aria-label': 'بخش‌های برنامه' }, tabs.map(([href, ic, t]) => h('a', { href, 'aria-current': tab === ic ? 'page' : null }, icon(ic), h('span', {}, t)))));
   scrollTo(0, 0);
 }
 
@@ -35,12 +36,12 @@ function home() {
   const list = lessons.filter((x) => +x.id[0] === n);
   const swap = (d) => { seasonView = n + d; home(); };
   page('home',
-    h('section', { className: 'sky' },
-      h('div', { className: 'hello' }, h('h1', {}, 'سلام رویا'), h('p', {}, st > 1 ? `${num(st)} روز پشت سر هم تمرین کرده‌ای.` : 'هر درس، یک خانه را در شهر روشن می‌کند.')),
-      svg(ZAGROS, 'zagros'), svg(landmark(n, shareOf(n)), 'landmark', S.name)),
+    h('section', { className: 'sky' }, svg(SKY, 'zagros'), svg(landmark(n, shareOf(n)), 'landmark', S.name),
+      h('div', { className: 'hello' }, h('div', {}, h('h1', {}, 'سلام رویا'), h('p', {}, S.name)),
+        st > 0 && h('span', { className: 'streak', 'aria-label': `${num(st)} روز پشت سر هم` }, icon('flame'), num(st)))),
     h('section', { className: 'today' },
-      step >= 0 ? h('button', { type: 'button', className: 'primary wide', onclick: () => startStation(l, step) },
-        h('span', {}, state.stations[l.id] || cur ? 'ادامه بده' : 'شروع کن'), h('small', {}, `${l.titleFa}، ${NAMES[step]}`))
+      step >= 0 ? [h('div', { className: 'upnext' }, svg(house(l.id, state.stations[l.id] || [], true), 'mini'), h('div', {}, h('p', { className: 'context' }, lessonNo(l.id)), h('h2', {}, l.titleFa), h('p', { className: 'context' }, NAMES[step]))),
+        h('button', { type: 'button', className: 'primary wide', onclick: () => startStation(l, step) }, state.stations[l.id] || cur ? 'ادامه بده' : 'شروع کن')]
         : h('p', { className: 'alldone' }, 'همه‌ی شهر روشن است. با مرور و سینما روشن نگهش دار.'),
       due > 0 && h('button', { type: 'button', className: 'secondary wide', onclick: startReview }, `مرور ${num(Math.min(due, 20))} کلمه`),
       h('div', { className: 'goal' }, h('progress', { max: state.settings.goal, value: Math.min(minutesToday(), state.settings.goal), 'aria-label': 'هدف امروز' }),
@@ -48,9 +49,9 @@ function home() {
     installHint(),
     h('section', { className: 'town' },
       h('header', {},
-        h('button', { type: 'button', className: 'round quiet', disabled: n === 1, 'aria-label': 'فصل قبل', onclick: () => swap(-1) }, svg('<svg viewBox="0 0 24 24" width="22"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>')),
+        h('button', { type: 'button', className: 'round quiet', disabled: n === 1, 'aria-label': 'فصل قبل', onclick: () => swap(-1) }, icon('prev')),
         h('div', {}, h('h2', {}, `فصل ${num(n)}: ${S.name}`), h('p', {}, S.about, ' ', en(`(${S.level})`))),
-        h('button', { type: 'button', className: 'round quiet', disabled: n === 6 || !lessons.some((x) => +x.id[0] === n + 1), 'aria-label': 'فصل بعد', onclick: () => swap(1) }, svg('<svg viewBox="0 0 24 24" width="22"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'))),
+        h('button', { type: 'button', className: 'round quiet', disabled: n === 6 || !lessons.some((x) => +x.id[0] === n + 1), 'aria-label': 'فصل بعد', onclick: () => swap(1) }, icon('next'))),
       h('ol', { className: 'street' }, list.map((x) => {
         const i = lessons.indexOf(x), open = L.isOpen(state, lessons, i), lit = L.lit(state, x.id);
         return h('li', { className: i === cur ? 'now' : '' }, h('a', { href: `#/lesson/${x.id}`, 'aria-label': `درس ${num(+x.id.slice(2))}: ${x.titleFa}، ${open ? `${num(lit)} از ۵ پنجره روشن` : 'هنوز بسته'}` },
@@ -70,7 +71,7 @@ function lessonPage(id) {
   if (!l) return go('#/');
   const st = state.stations[id] || [], open = L.isOpen(state, lessons, i), next = [0, 1, 2, 3, 4].find((k) => !st[k]);
   page('home', h('a', { className: 'back', href: '#/' }, 'برگشت به شهر'),
-    h('section', { className: 'lesson' }, svg(house(id, st, open), 'bighouse'),
+    h('section', { className: 'lesson' }, svg(SKY, 'zagros'), svg(house(id, st, open), 'bighouse'),
       h('div', {}, h('p', { className: 'context' }, `${lessonNo(id)}، ${KIND[l.kind]}`), h('h1', {}, l.titleFa), h('p', { className: 'en subtitle', dir: 'ltr' }, l.title))),
     !open && h('p', { className: 'alert soft' }, 'این خانه هنوز بسته است. آزمون درس قبلی را بگذران تا باز شود.'),
     h('ol', { className: 'stations' }, NAMES.map((t, n) => h('li', {}, h('button', { type: 'button', disabled: !open, className: st[n] ? 'done' : n === next ? 'next' : '', onclick: () => startStation(l, n) },
@@ -99,7 +100,7 @@ function startStation(l, n) {
       result({
         title: whole ? `${SEASONS[season - 1].name} روشن شد!` : !ok ? r.right / r.graded >= 0.6 ? 'هنوز نه، ولی نزدیکی' : 'این درس کمی تمرین بیشتر می‌خواهد' : L.lit(state, l.id) === 5 && fresh ? 'همه‌ی خانه روشن شد!' : fresh ? 'یک پنجره روشن شد' : 'خوب مرور کردی',
         text: n === 4 ? `${num(r.right)} جواب درست از ${num(r.graded)}${ok ? '' : '. برای گذراندن آزمون ۸۰٪ لازم است.'}` : `امروز ${goalText()}`,
-        art: whole ? svg(landmark(season, 1), 'landmark') : lightUp(l.id, old, state.stations[l.id] || [], n), missed: r.missed,
+        art: whole ? h('div', { className: 'finale' }, svg(SKY, 'zagros'), svg(landmark(season, 1), 'landmark')) : lightUp(l.id, old, state.stations[l.id] || [], n), missed: r.missed,
         actions: !ok ? [['دوباره آزمون بده', () => startStation(l, 4)], ['برگشت به درس', () => leave(`#/lesson/${l.id}`)]]
           : nextStep !== undefined ? [[`بعدی: ${NAMES[nextStep]}`, () => startStation(l, nextStep)], ['برگشت به شهر', () => leave('#/')]]
             : i + 1 < lessons.length ? [['خانه‌ی بعدی', () => { seasonView = 0; leave(`#/lesson/${lessons[i + 1].id}`); }], ['برگشت به شهر', () => { seasonView = 0; leave('#/'); }]] : [['برگشت به شهر', () => leave('#/')]],
@@ -109,7 +110,7 @@ function startStation(l, n) {
 }
 function lightUp(id, old, now, n) {
   const el = svg(house(id, old, true), 'bighouse');
-  if (now[n] && !old[n]) requestAnimationFrame(() => setTimeout(() => el.querySelector(`[data-i="${n}"]`)?.classList.add('on', 'fresh'), 350));
+  if (now[n] && !old[n]) requestAnimationFrame(() => setTimeout(() => el.querySelector(`[data-i="${n}"]`)?.classList.add('on', 'fresh') || el.querySelector(`[data-h="${n}"]`)?.classList.add('on'), 350));
   return el;
 }
 function result({ title, text, art, missed = [], actions }) {
@@ -134,22 +135,22 @@ const byLesson = (w) => lessons.find((l) => l.id === w.lesson).words;
 function practicePage() {
   const k = known(), due = dueWords().length, weak = k.filter((w) => state.cards[w.id].bad > 0 && state.cards[w.id].s < 4);
   const work = k.filter((w) => w.kind === 'work'), enough = k.length >= 8;
-  const card = (t, d, fn, on = enough) => h('button', { type: 'button', className: 'drillcard', disabled: !on, onclick: fn }, h('strong', {}, t), h('span', {}, d));
+  const card = (ic, hue, t, d, fn, on = enough) => h('button', { type: 'button', className: 'drillcard', disabled: !on, onclick: fn }, h('i', { className: 'chip', style: `--hue:${hue}` }, icon(ic)), h('strong', {}, t), h('span', {}, d));
   const mode = (m, pool = k) => () => simple(L.practice(m, pool, state.cards), 'تمرین تمام شد');
   page('practice', h('h1', {}, 'تمرین'),
     !enough && h('p', { className: 'alert soft' }, 'تمرین‌ها با کلمه‌هایی ساخته می‌شوند که یاد گرفته‌ای. اول درس یک را شروع کن. آزمایشگاه صدا از همین حالا باز است.'),
     h('div', { className: 'cards' },
-      card('مرور امروز', due ? `${num(due)} کلمه منتظرند` : 'امروز چیزی برای مرور نمانده', startReview, due > 0),
-      card('پنج دقیقه‌ی قاطی', 'از همه‌چیز کمی', mode('mix')),
-      card('گوش‌دادن', 'دیکته و تشخیص کلمه', mode('listen')),
-      card('حرف‌زدن', 'بشنو، بگو، مقایسه کن', mode('speak')),
-      card('وصل‌کردن', 'جفت‌های کلمه و معنی', mode('pairs')),
-      card('جمله‌سازی', 'کلمه‌ها را بچین یا پیدا کن', mode('order')),
-      card('نوشتن', 'از فارسی به انگلیسی', mode('type')),
-      card('اشتباه‌های من', weak.length ? `${num(weak.length)} کلمه‌ی سخت` : 'هنوز کلمه‌ی سختی نداری', mode('mix', weak.length >= 4 ? weak : [...weak, ...k.slice(0, 8)]), weak.length > 0 && enough),
-      card('انگلیسی برای مشتری', work.length >= 8 ? 'فقط کلمه‌ها و جمله‌های کاری' : 'بعد از اولین درس‌های کاری باز می‌شود', () => simple([...L.practice('speak', work, state.cards, Math.random, 5), ...L.practice('mix', work, state.cards, Math.random, 7)], 'تمرین کاری تمام شد'), work.length >= 8)),
+      card('practice', '#0b7a7c', 'مرور امروز', due ? `${num(due)} کلمه منتظرند` : 'امروز چیزی برای مرور نمانده', startReview, due > 0),
+      card('bolt', '#5b4a94', 'پنج دقیقه‌ی قاطی', 'از همه‌چیز کمی', mode('mix')),
+      card('ear', '#2f55a4', 'گوش‌دادن', 'دیکته و تشخیص کلمه', mode('listen')),
+      card('mic', '#a83a55', 'حرف‌زدن', 'بشنو، بگو، مقایسه کن', mode('speak')),
+      card('link', '#0b7a7c', 'وصل‌کردن', 'جفت‌های کلمه و معنی', mode('pairs')),
+      card('blocks', '#7d5a4c', 'جمله‌سازی', 'کلمه‌ها را بچین یا پیدا کن', mode('order')),
+      card('pen', '#2f55a4', 'نوشتن', 'از فارسی به انگلیسی', mode('type')),
+      card('target', '#a83a55', 'اشتباه‌های من', weak.length ? `${num(weak.length)} کلمه‌ی سخت` : 'هنوز کلمه‌ی سختی نداری', mode('mix', weak.length >= 4 ? weak : [...weak, ...k.slice(0, 8)]), weak.length > 0 && enough),
+      card('case', '#26324f', 'انگلیسی برای مشتری', work.length >= 8 ? 'فقط کلمه‌ها و جمله‌های کاری' : 'بعد از اولین درس‌های کاری باز می‌شود', () => simple([...L.practice('speak', work, state.cards, Math.random, 5), ...L.practice('mix', work, state.cards, Math.random, 7)], 'تمرین کاری تمام شد'), work.length >= 8)),
     h('h2', {}, 'آزمایشگاه صدا'), h('p', { className: 'note' }, 'صداهایی که در فارسی نیستند یا فرق دارند.'),
-    h('div', { className: 'cards' }, SOUNDS.map((s) => h('a', { className: 'drillcard', href: `#/sound/${s.id}` }, h('strong', {}, s.title), h('span', { className: 'en', dir: 'ltr' }, s.pairs.slice(0, 2).map((p) => p.join(' / ')).join(', '))))));
+    h('div', { className: 'cards' }, SOUNDS.map((s) => h('a', { className: 'drillcard', href: `#/sound/${s.id}` }, h('i', { className: 'chip', style: '--hue:#5b4a94' }, icon('wave')), h('strong', {}, s.title), h('span', { className: 'en', dir: 'ltr' }, s.pairs.slice(0, 2).map((p) => p.join(' / ')).join(', '))))));
 }
 function soundPage(id) {
   const s = SOUNDS.find((x) => x.id === id); if (!s) return go('#/practice');
@@ -170,22 +171,25 @@ const GUIDE = [
 ];
 function cinema() {
   const seen = (l) => (state.stations[l.id] || [])[3];
-  page('cinema', h('h1', {}, 'سینما'), h('section', { className: 'poster' }, svg(landmark(6, 1)), h('div', {}, h('h2', { className: 'en', dir: 'ltr' }, 'The Lights of Rosewood Street'), h('p', {}, 'مینا از کرمانشاه به شهری تازه می‌آید، به خیابانی که چراغ‌هایش سال‌هاست خاموش است.'))),
+  page('cinema', h('h1', {}, 'سینما'), h('section', { className: 'poster' }, svg(SKY, 'zagros'), svg(landmark(6, 1), 'landmark'), h('div', { className: 'blurb' }, h('h2', { className: 'en', dir: 'ltr' }, 'The Lights of Rosewood Street'), h('p', {}, 'مینا از کرمانشاه به شهری تازه می‌آید، به خیابانی که چراغ‌هایش سال‌هاست خاموش است.'))),
+    h('ul', { className: 'cast' }, [['Mina', 'مینا'], ['Jack', 'جک'], ['Olivia', 'اولیویا'], ['Leo', 'لئو'], ['Grace', 'گریس'], ['Mr. Bennett', 'آقای بنت'], ['Mrs. Finch', 'خانم فینچ'], ['Sahar', 'سحر']].map(([k, f]) => h('li', {}, svg(avatar(k), 'face'), f))),
     SEASONS.map((S) => { const ls = lessons.filter((l) => +l.id[0] === S.n); return ls.length > 0 && h('details', { open: S.n === +lessons[current()].id[0] }, h('summary', {}, `فصل ${num(S.n)}`), h('ol', { className: 'episodes' }, ls.map((l) => {
       const open = L.isOpen(state, lessons, lessons.indexOf(l));
       return h('li', {}, open ? h('a', { href: `#/watch/${l.id}` }, h('b', {}, num(+l.id.slice(2))), h('span', {}, l.scene.titleFa, h('small', { className: 'en', dir: 'ltr' }, l.scene.title)), seen(l) ? icon('check') : '') : h('span', { className: 'closed' }, h('b', {}, num(+l.id.slice(2))), h('span', {}, 'با درس بعدی باز می‌شود'), icon('lock')));
     }))); }),
-    h('h2', {}, 'فیلم و سریال واقعی'), h('p', { className: 'note' }, 'هر هفته یک بار، حتی فقط ده دقیقه. کار با سه مرحله است: اول با زیرنویس فارسی، بعد انگلیسی، بعد بدون زیرنویس.'),
+    svg(TILES, 'tiles'), h('h2', {}, 'فیلم و سریال واقعی'), h('p', { className: 'note' }, 'هر هفته یک بار، حتی فقط ده دقیقه. کار با سه مرحله است: اول با زیرنویس فارسی، بعد انگلیسی، بعد بدون زیرنویس.'),
     h('dl', { className: 'guide' }, GUIDE.map(([a, b]) => [h('dt', {}, a), h('dd', {}, b)])));
 }
 function watch(id) {
   const i = lessons.findIndex((l) => l.id === id), l = lessons[i];
   if (!l || !L.isOpen(state, lessons, i)) return go('#/cinema');
+  const cast = [...new Set(l.scene.lines.map((x) => x.who))];
   let k = 0, playing = false, token = 0, sub = state.settings.sub || 'both';
   const who = h('b', { className: 'en' }), enL = h('p', { className: 'en line', dir: 'ltr', lang: 'en' }), faL = h('p', { className: 'fa line' });
-  const stage = h('div', { className: 'stage' }, svg(ZAGROS, 'zagros'), svg(landmark(+id[0], 0.4), 'landmark'), h('div', { className: 'subs', 'aria-live': 'off' }, who, enL, faL));
+  const actors = h('div', { className: 'actors' });
+  const stage = h('div', { className: 'stage' }, svg(SKY, 'zagros'), svg(landmark(+id[0], 0.4), 'landmark'), actors, h('i', { className: 'curtain start' }), h('i', { className: 'curtain end' }), h('div', { className: 'subs', 'aria-live': 'off' }, who, enL, faL));
   const pos = h('progress', { max: l.scene.lines.length, value: 0, 'aria-label': 'پیشرفت قسمت' });
-  const show = () => { const x = l.scene.lines[k]; who.textContent = x.who; enL.textContent = sub === 'none' ? '' : x.en; faL.textContent = sub === 'both' ? x.fa : ''; pos.value = k + 1; };
+  const show = () => { const x = l.scene.lines[k]; const other = [...l.scene.lines.slice(0, k).reverse(), ...l.scene.lines.slice(k)].find((y) => y.who !== x.who)?.who; const pair = [x.who, other].filter(Boolean).sort((a, b) => cast.indexOf(a) - cast.indexOf(b)); actors.replaceChildren(...pair.map((nm) => svg(avatar(nm), nm === x.who ? 'face on' : 'face'))); who.textContent = x.who; enL.textContent = sub === 'none' ? '' : x.en; faL.textContent = sub === 'both' ? x.fa : ''; pos.value = k + 1; };
   const playFrom = async () => {
     const mine = ++token; playing = true; btn.textContent = 'مکث';
     while (mine === token && k < l.scene.lines.length) {
@@ -280,6 +284,7 @@ function route() {
 }
 
 async function start() {
+  document.body.prepend(svg(DEFS));
   try {
     const r = await fetch('content/course.json');
     if (!r.ok) throw new Error(r.status);

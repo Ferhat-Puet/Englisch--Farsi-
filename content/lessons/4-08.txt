@@ -1,0 +1,72 @@
+# Crime stories | داستان‌های جنایی | 🔍 | film
+@words
+crime | جرم، جنایت | The film is about a *crime* in a small village. | فیلم درباره‌ی جنایتی در یک روستای کوچک است.
+criminal | مجرم، خلافکار | The *criminal* changed his name and moved abroad. | مجرم اسمش را عوض کرد و به خارج رفت.
+thief | دزد | The *thief* took her bag and ran. | دزد کیفش را برداشت و فرار کرد.
+steal | دزدیدن | Someone *stole* my wallet in the crowded bazaar. | یکی کیف پولم را در بازار شلوغ دزدید.
+rob | سرقت کردن از، دستبرد زدن به | Three men *robbed* the bank in broad daylight. | سه مرد در روز روشن از بانک سرقت کردند.
+murder | قتل | She's reading a book about a *murder* on a train. | او کتابی درباره‌ی قتلی در قطار می‌خواند.
+victim | قربانی | The *victim* knew the man who attacked her. | قربانی مردی را که به او حمله کرده بود می‌شناخت.
+witness | شاهد | There was only one *witness* to the accident. | تصادف فقط یک شاهد داشت.
+suspect | مظنون | The cat is the main *suspect* in the kebab case. | در پرونده‌ی کباب، مظنون اصلی گربه است.
+arrest | دستگیر کردن | The police *arrested* two people at the airport. | پلیس دو نفر را در فرودگاه دستگیر کرد.
+escape | فرار کردن | The bird *escaped* through the open window. | پرنده از پنجره‌ی باز فرار کرد.
+prison | زندان | He spent ten years in *prison* for a lie. | به خاطر یک دروغ ده سال در زندان بود.
+innocent | بی‌گناه | Nobody believed Dara, but he was *innocent*. | هیچ‌کس حرف دارا را باور نکرد، ولی بی‌گناه بود.
+break into | به زور وارد جایی شدن، دزدکی وارد شدن | Somebody *broke into* our car last night. | دیشب یکی درِ ماشینمان را شکست و داخلش رفت.
+fingerprint | اثر انگشت | There was a *fingerprint* on the tea glass. | روی استکان چای یک اثر انگشت بود.
+motive | انگیزه‌ی جرم | He needed money, so he had a *motive*. | پول لازم داشت، پس انگیزه داشت.
+gun | اسلحه، تفنگ | Put the *gun* down and turn around slowly! | اسلحه را زمین بگذار و آرام برگرد!
+chase | تعقیب کردن، دنبال کردن | Two police cars *chased* the truck across the bridge. | دو ماشین پلیس کامیون را روی پل تعقیب کردند.
+crime scene | صحنه‌ی جرم | Don't touch anything! This is a *crime scene*. | به هیچ‌چیز دست نزنید! اینجا صحنه‌ی جرم است.
+security camera | دوربین مداربسته | The *security camera* showed a woman in a red coat. | دوربین مداربسته زنی را با پالتوی قرمز نشان داد.
+@grammar | گذشته‌ی کامل: had + شکل سوم
+وقتی دو اتفاق در گذشته داری، آن‌که زودتر افتاده `had` + شکل سوم می‌گیرد. دقیقاً مثل «رفته بود» در فارسی:
+
+`When we arrived, the thief had left.` وقتی رسیدیم، دزد رفته بود.
+`She had never seen snow before.` قبلاً هیچ‌وقت برف ندیده بود.
+`He was tired because he had worked all night.` خسته بود چون تمام شب کار کرده بود.
+
+خبر خوب: `had` برای همه‌ی فاعل‌ها یکی است: `I had`، `she had`، `they had`.
+
+اشتباه رایج: گذاشتن `have` یا `was` به جای `had`. نگو `When I came, he was gone out already`؛ بگو `he had already gone out`.
+
+زیاده‌روی هم نکن: وقتی ماجرا را به ترتیب تعریف می‌کنی، گذشته‌ی ساده کافی است.
+`I got up, had tea and left.` بیدار شدم، چای خوردم و رفتم.
+@drill
+When the police arrived, the thief ___ already escaped. | had | has | was | فرار قبل از رسیدن پلیس بوده؛ پس had + شکل سوم.
+Shirin was sad because she ___ her ring. | had lost | has lost | loses | گم کردن قبل از ناراحتی در گذشته بوده: had lost.
+I had never ___ the sea before that day. | seen | saw | see | بعد از had شکل سوم فعل می‌آید: seen.
+We couldn't get in because Leo had ___ the key. | forgotten | forgot | forgetting | شکل سوم forget در این ساختار forgotten است.
+After he ___ dinner, he went for a walk. | had eaten | has eaten | eats | غذا خوردن زودتر بوده: had eaten؛ has با ماجرای گذشته جور نیست.
+The house was empty. Everyone ___ to Kermanshah for Nowruz. | had gone | has gone | go | وقتی خانه خالی بود، همه قبل از آن رفته بودند: had gone.
+___ you met him before the party? | Had | Were | Did | سؤالِ گذشته‌ی کامل با Had شروع می‌شود، چون met شکل سوم است.
+The film ___ started when we found our seats. | had already | has already | did already | شروع فیلم قبل از پیدا کردن صندلی بوده: had already started.
+@scene | The Warm Tea | چای گرم
+Olivia: Mina, come quickly! Someone has broken into the Aurora! | مینا، زود بیا! یکی دزدکی رفته توی آرورا!
+Mina: What did they steal? The projector? | چی دزدیدن؟ پروژکتور؟
+Olivia: Nothing! That's the strange part. | هیچی! قسمت عجیبش همینه.
+Leo: Nobody move! This is a crime scene. | هیچ‌کس تکون نخوره! اینجا صحنه‌ی جرمه.
+Mina: The door isn't broken. I had locked it, and the key was in my bag. | در نشکسته. من قفلش کرده بودم و کلید هم توی کیفم بود.
+Sahar: So our suspect has the second key. But what was the motive? | پس مظنون ما کلید دوم رو داره. ولی انگیزه‌ش چی بوده؟
+Olivia: Look, somebody had cleaned the old poster before we came. | نگاه کنین، قبل از این‌که بیایم یکی پوستر قدیمی رو تمیز کرده بود.
+Mina: And here's some tea in a paper cup. Don't touch it! There may be fingerprints. | اینجا هم یه کم چای توی لیوان کاغذیه. بهش دست نزنین! شاید اثر انگشت داشته باشه.
+Leo: Mom, it's still warm! | مامان، هنوز گرمه!
+Sahar: So the thief had left only a few minutes before. | پس دزده همین چند دقیقه قبلش رفته بوده.
+Mina: A thief who steals nothing isn't a thief, Sahar. | دزدی که هیچی نمی‌دزده که دزد نیست، سحر.
+Sahar: Is there a security camera on the street? | توی خیابون دوربین مداربسته هست؟
+Olivia: No, but we have a witness. The baker opens at five. | نه، ولی یه شاهد داریم. نونوا ساعت پنج باز می‌کنه.
+Mina: And what did he see? | خب چی دیده؟
+Olivia: A small person in a long coat, walking slowly. | یه آدم ریزنقش با پالتوی بلند، که آروم راه می‌رفته.
+Leo: The slowest criminal in the world! | کندترین مجرم دنیا!
+Mina: And one who loves tea. | و عاشق چای.
+@questions
+What did the visitor steal? | Nothing | The projector | The poster
+How do they know the visitor left a short time ago? | The tea is still warm. | The door is still open. | The lamp is still on.
+What did the baker see? | A small person in a long coat | A tall man with a gun | Two boys on a bike
+@culture | Innocent in the Fire | بی‌گناه در آتش
+The Shahnameh has its own story about an innocent man. | شاهنامه هم داستان خودش را درباره‌ی یک آدم بی‌گناه دارد.
+The queen Sudabeh told a lie about prince Siavash. | سودابه، همسر شاه، به شاهزاده سیاوش تهمت زد.
+To show the truth, Siavash rode his black horse through a huge fire. | سیاوش برای نشان دادن حقیقت با اسب سیاهش از میان آتشی بزرگ گذشت.
+He came out without a burn, and everybody knew that he had told the truth. | بدون هیچ سوختگی بیرون آمد و همه فهمیدند که راست گفته بود.
+No detective, no camera, only courage! | نه کارآگاهی، نه دوربینی، فقط شجاعت!

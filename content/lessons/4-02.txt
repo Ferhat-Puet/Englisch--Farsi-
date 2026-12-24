@@ -1,17 +1,17 @@
 # Learning and education | یادگیری و تحصیل | 🎓 | daily
 @words
 education | تحصیلات، آموزش | A good *education* opens many doors. | تحصیلات خوب درهای زیادی را باز می‌کند.
-degree | مدرک دانشگاهی | She has a *degree* in art from Shiraz University. | او از دانشگاه شیراز مدرک هنر دارد.
-knowledge | دانش، آگاهی | His *knowledge* of old films is amazing. | آگاهی‌اش درباره‌ی فیلم‌های قدیمی شگفت‌انگیز است.
+degree | مدرک دانشگاهی | Mina has a *degree* in interior design from a university in Iran. | مینا از دانشگاهی در ایران مدرک طراحی داخلی دارد.
+knowledge | دانش، آگاهی | My grandfather's *knowledge* of Persian poetry is amazing. | آگاهی پدربزرگم درباره‌ی شعر فارسی شگفت‌انگیز است.
 lecture | سخنرانی درسی، کلاس دانشگاه | The *lecture* was so boring that I fell asleep. | درس آن استاد آن‌قدر خسته‌کننده بود که خوابم برد.
 research | تحقیق، پژوهش | We did some *research* before we bought the car. | قبل از خریدن ماشین کمی تحقیق کردیم.
 exam | امتحان | I couldn't sleep the night before the *exam*. | شب قبل از امتحان خوابم نبرد.
 grade | نمره | Leo got a better *grade* in math this time. | لئو این بار نمره‌ی بهتری در ریاضی گرفت.
-graduate | فارغ‌التحصیل شدن | My cousin will *graduate* from college next summer. | دخترخاله‌ام تابستان آینده از دانشگاه فارغ‌التحصیل می‌شود.
+graduate | فارغ‌التحصیل شدن | My cousin Sara will *graduate* from college next summer. | دخترخاله‌ام سارا تابستان آینده از دانشگاه فارغ‌التحصیل می‌شود.
 scholarship | بورسیه‌ی تحصیلی | He won a *scholarship* to study in Canada. | او برای تحصیل در کانادا بورسیه گرفت.
 skill | مهارت | Listening is an important *skill* in every job. | گوش دادن در هر شغلی مهارت مهمی است.
 concentrate | تمرکز کردن | I can't *concentrate* when the TV is on. | وقتی تلویزیون روشن است نمی‌توانم تمرکز کنم.
-memorize | حفظ کردن، از بر کردن | The actor has to *memorize* forty pages by Friday. | بازیگر باید تا جمعه چهل صفحه را حفظ کند.
+memorize | حفظ کردن، از بر کردن | At school in Kermanshah, we *memorized* poems by Hafez. | در مدرسه‌ای در کرمانشاه شعرهای حافظ را حفظ می‌کردیم.
 pronunciation | تلفظ | Films can help you with your *pronunciation*. | فیلم‌ها می‌توانند به تلفظت کمک کنند.
 fluent | روان، مسلط به زبان | After two years in Spain, she was *fluent* in Spanish. | بعد از دو سال زندگی در اسپانیا، اسپانیایی را روان حرف می‌زد.
 assignment | تکلیف درسی | The teacher gave us a long *assignment* for the weekend. | معلم برای آخر هفته تکلیف زیادی به ما داد.
@@ -19,7 +19,7 @@ progress | پیشرفت | You've made a lot of *progress* since January. | از 
 pay attention | توجه کردن، حواس را جمع کردن | *Pay attention* to the road when you drive! | موقع رانندگی حواست به جاده باشد!
 drop out | ترک تحصیل کردن | He *dropped out* of college and started a band. | او دانشگاه را ول کرد و یک گروه موسیقی راه انداخت.
 workshop | کارگاه آموزشی | I joined a weekend *workshop* on photography. | در یک کارگاه عکاسی آخر هفته شرکت کردم.
-beginner | مبتدی، تازه‌کار | This class is for *beginners*, so don't be nervous. | این کلاس برای مبتدی‌هاست، پس نگران نباش.
+beginner | مبتدی، تازه‌کار | This Persian class is for *beginners*, so don't be nervous. | این کلاس فارسی برای مبتدی‌هاست، پس نگران نباش.
 @grammar | حال کامل استمراری: مدتی است دارم ...
 برای کاری که در گذشته شروع شده و هنوز ادامه دارد، یا تازه تمام شده و اثرش پیداست، می‌گوییم:
 `have / has been` + فعل با `-ing`
@@ -33,7 +33,7 @@ beginner | مبتدی، تازه‌کار | This class is for *beginners*, so do
 یادت باشد: فعل‌هایی مثل `know` و `be` معمولاً شکل `-ing` نمی‌گیرند: `I've known her for years.` سال‌هاست می‌شناسمش.
 @drill
 I ___ English for two years. | have been learning | am learning | learn | کاری که دو سال پیش شروع شده و ادامه دارد: have been + -ing.
-She has ___ waiting since noon. | been | being | be | ساختار ثابت است: has been + فعل با ing.
+Farhad has ___ waiting since noon. | been | being | be | ساختار ثابت است: has been + فعل با ing.
 How long have you ___ here? | been working | working | been work | در سؤال هم have + you + been + -ing می‌آید.
 It ___ raining all day, so the streets are wet. | has been | have been | is | it با has می‌آید و all day نشان می‌دهد از صبح ادامه داشته است.
 We have been studying ___ three hours. | for | since | from | برای طول زمان (سه ساعت) for می‌آید؛ since برای نقطه‌ی شروع است.
@@ -61,3 +61,8 @@ Mina: "She never left." What does that mean? | «او هرگز نرفت.» یع�
 How long has Mina been reading? | For three hours | Since last week | For ten minutes
 What did Eleanor do at the Aurora on Sundays? | She taught acting. | She sold tickets. | She studied math.
 What is written on the last page? | "She never left." | "Keep the light alive." | "Come back soon."
+@culture | A Sentence Every Iranian Knows | جمله‌ای که هر ایرانی می‌داند
+In Iran, many of us first met this line in our school books. | خیلی از ما در ایران این مصرع را اولین بار در کتاب‌های درسی دیدیم.
+It is by Ferdowsi, the poet of the Shahnameh. | از فردوسی است، شاعر شاهنامه.
+"Whoever has knowledge has power." | «توانا بود هر که دانا بود.»
+When I'm tired of studying English, I say it to myself. | وقتی از خواندن انگلیسی خسته می‌شوم، آن را برای خودم می‌گویم.

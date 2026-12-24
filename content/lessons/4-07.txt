@@ -1,0 +1,75 @@
+# Law and rules | قانون و مقررات | 📜 | daily
+@words
+law | قانون | The new *law* protects people who rent their homes. | قانون جدید از مستأجرها حمایت می‌کند.
+illegal | غیرقانونی | It is *illegal* to drive without a license here. | رانندگی بدون گواهینامه در اینجا غیرقانونی است.
+permit | مجوز، پروانه | You need a *permit* to build a second floor. | برای ساختن طبقه‌ی دوم مجوز لازم داری.
+permission | اجازه | Dara took my bike without *permission*. | دارا دوچرخه‌ام را بدون اجازه برداشت.
+penalty | جریمه، مجازات | The *penalty* for paying late is fifty dollars. | جریمه‌ی دیر پرداخت کردن پنجاه دلار است.
+forbidden | ممنوع | Touching the old stones is *forbidden* in this museum. | دست زدن به سنگ‌های قدیمی در این موزه ممنوع است.
+punish | تنبیه کردن، مجازات کردن | The teacher didn't *punish* the boy; she talked to him. | معلم پسر را تنبیه نکرد؛ با او حرف زد.
+license | گواهینامه، پروانه | Show me your driver's *license*, please. | لطفاً گواهینامه‌ی رانندگی‌تان را نشان بدهید.
+lawyer | وکیل | Sahar is a *lawyer* with an office in Kermanshah. | سحر وکیل است و در کرمانشاه دفتر دارد.
+judge | قاضی | The *judge* listened to both sides for an hour. | قاضی یک ساعت به حرف هر دو طرف گوش داد.
+authority | اختیار، اقتدار قانونی | A shop guard has no *authority* to open your mail. | نگهبان مغازه اختیار باز کردن نامه‌های تو را ندارد.
+citizen | شهروند | She became an American *citizen* last spring. | بهار گذشته شهروند آمریکا شد.
+regulation | مقررات، آیین‌نامه | The factory has strict safety *regulations*. | کارخانه مقررات ایمنی سختی دارد.
+ban | ممنوع کردن | The city wants to *ban* cars from the old bazaar. | شهر می‌خواهد ورود ماشین به بازار قدیمی را ممنوع کند.
+official | مأمور رسمی، مسئول | An *official* from the city checked our papers. | یک مأمور شهرداری مدارکمان را بررسی کرد.
+inspector | بازرس | The *inspector* found two problems in the kitchen. | بازرس دو ایراد در آشپزخانه پیدا کرد.
+restricted | محدودشده، با ورود محدود | This is a *restricted* area for hospital staff only. | این بخش محدود است و فقط برای کارکنان بیمارستان است.
+break the law | قانون‌شکنی کردن | My grandfather never *broke the law* in his life. | پدربزرگم در عمرش قانون‌شکنی نکرد.
+valid | معتبر | My Iranian passport is *valid* until March. | گذرنامه‌ی ایرانی‌ام تا مارس معتبر است.
+rights | حقوق، حق‌ها | Everyone should know their *rights* at work. | همه باید حقوقشان را در محل کار بدانند.
+@grammar | اجازه داشتن و قرار بودن: be allowed to / be supposed to
+`be allowed to` = اجازه داشتن
+`You're not allowed to park here.` اجازه نداری اینجا پارک کنی.
+`Are we allowed to take photos?` اجازه داریم عکس بگیریم؟
+
+`be supposed to` = قرار بودن، طبق قانون یا انتظار باید
+`I'm supposed to be at work at nine.` قرار است ساعت نه سر کار باشم.
+`You're not supposed to touch it.` نباید به آن دست بزنی.
+
+`was supposed to` اغلب یعنی قرار بود، ولی نشد:
+`He was supposed to call.` قرار بود زنگ بزند (و نزد).
+
+اشتباه رایج: چون در فارسی «اجازه دارم» می‌گوییم، بعضی‌ها `I have allowed to` می‌گویند. در انگلیسی فعل اینجا `be` است: `I am allowed to`.
+حواست به `d` آخرِ `allowed` و `supposed` باشد؛ در حرف زدن تقریباً شنیده نمی‌شود، ولی در نوشتن لازم است.
+بعد از `to` هم شکل ساده‌ی فعل می‌آید.
+@drill
+You ___ not allowed to smoke in the building. | are | have | do | اجازه داشتن با فعل be ساخته می‌شود: are allowed to.
+We are supposed ___ our shoes off here. | to take | taking | take | بعد از supposed حتماً to و فعل ساده می‌آید.
+Are visitors ___ to use this door? | allowed | allow | allowing | شکل مجهول است، پس allowed با ed می‌آید.
+Farhad ___ supposed to call me yesterday, but he forgot. | was | is | did | قرارِ دیروز بوده و انجام نشده: was supposed to.
+You're not ___ to be here. This area is restricted. | supposed | suppose | supposing | عبارت ثابت be supposed to است، با d در آخر.
+My son isn't allowed ___ TV on school nights. | to watch | watching | watch | بعد از allowed فعل با to می‌آید.
+___ I supposed to sign this page, too? | Am | Do | Have | سؤال با خود فعل be ساخته می‌شود: Am I supposed to…?
+When I was ten, I ___ allowed to stay up late. | wasn't | didn't | haven't | گذشته‌ی منفی be allowed to می‌شود wasn't allowed to.
+@scene | The Inspector | بازرس
+Inspector: Good afternoon. You're not supposed to be in this building. | عصر بخیر. شما قرار نیست توی این ساختمون باشین.
+Leo: But we have a key! | ولی ما کلید داریم!
+Inspector: A key is not a permit, young man. This area is restricted. | کلید که مجوز نیست، مرد جوان. ورود به اینجا محدوده.
+Olivia: We were only cleaning. We didn't know it was illegal. | ما فقط داشتیم تمیز می‌کردیم. نمی‌دونستیم غیرقانونیه.
+Inspector: Rules are rules. The penalty is five hundred dollars. | قانون، قانونه. جریمه‌ش پونصد دلاره.
+Sahar: One moment, please. Which regulation is that? | یه لحظه، لطفاً. طبق کدوم مقررات؟
+Inspector: Excuse me, who are you? | ببخشید، شما؟
+Sahar: I'm a lawyer. In Kermanshah, but I can read a sign anywhere. | من وکیلم. توی کرمانشاه، ولی تابلو رو همه‌جا می‌تونم بخونم.
+Mina: Sahar, please be careful. | سحر، خواهش می‌کنم مراقب باش.
+Sahar: The sign outside says "Closed for repairs." It doesn't say "forbidden." | روی تابلوی بیرون نوشته «تعطیل به علت تعمیرات». ننوشته «ممنوع».
+Inspector: Well... that's true. The sign is thirty years old. | خب... درسته. تابلو مال سی سال پیشه.
+Sahar: So are we allowed to repair things? | پس ما اجازه داریم تعمیرات انجام بدیم؟
+Inspector: You're good. All right, I'll write you a permit. It's valid for sixty days. | کارت خوبه. باشه، براتون مجوز می‌نویسم. شصت روز اعتبار داره.
+Leo: Yes! Sahar, you're my hero! | ایول! سحر، تو قهرمان منی!
+Inspector: You're allowed to clean, but not to open the cinema. And I need both keys on my list. | اجازه‌ی تمیز کردن دارین، ولی نه باز کردن سینما. هر دو کلید رو هم باید توی فهرستم بنویسم.
+Mina: Both? We only have one. | هر دو؟ ما فقط یکی داریم.
+Inspector: Strange. My papers say there are two. | عجیبه. توی مدارک من نوشته دو تا هست.
+Mina: Then who has the second key? | پس کلید دوم دست کیه؟
+@questions
+What is Sahar's job? | She is a lawyer. | She is an inspector. | She is a judge.
+What does the old sign say? | Closed for repairs | No entry | For sale
+What is strange about the keys? | There should be two of them. | They are both broken. | They belong to the inspector.
+@culture | Kaveh the Blacksmith | کاوه‌ی آهنگر
+The Shahnameh is full of kings, but one of its heroes is a simple blacksmith. | شاهنامه پر از پادشاه است، ولی یکی از قهرمان‌هایش آهنگری ساده است.
+His name is Kaveh, and he lives under Zahhak, a cruel king. | اسمش کاوه است و زیر ستم ضحاک، پادشاهی بی‌رحم، زندگی می‌کند.
+Zahhak wants everyone to sign a paper that says he is fair. | ضحاک می‌خواهد همه نوشته‌ای را امضا کنند که می‌گوید او عادل است.
+Kaveh tears the paper and puts his leather apron on a spear as a flag. | کاوه کاغذ را پاره می‌کند و پیشبند چرمی‌اش را سر نیزه می‌زند و پرچم می‌کند.
+For me, it is a story about one honest person. | برای من این داستانِ یک آدم درستکار است.

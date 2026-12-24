@@ -60,7 +60,7 @@ export function runSession(root, { items, test = false, onFinish, onClose }) {
         ];
         const btn = cont(commit);
         foot.className = `feedback ${ok ? 'good' : 'bad'}`;
-        foot.replaceChildren(h('div', { className: 'why', role: 'status' }, text), !ok && sol.override ? h('button', { type: 'button', className: 'link', onclick: () => { final = true; commit(); } }, 'جواب من هم درست بود') : '', btn);
+        foot.replaceChildren(h('div', { className: 'why', role: 'status' }, h('i', { className: 'badge' }, icon(ok ? 'check' : 'close')), h('div', {}, text)), !ok && sol.override ? h('button', { type: 'button', className: 'link', onclick: () => { final = true; commit(); } }, 'جواب من هم درست بود') : '', btn);
         btn.focus({ preventScroll: true });
       },
     };

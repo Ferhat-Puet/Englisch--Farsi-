@@ -8,7 +8,7 @@ additional | اضافی، بیشتر | Are there any *additional* costs? | هز�
 invoice | فاکتور، صورت‌حساب | We sent you the *invoice* last week. | هفته‌ی پیش فاکتور را برایتان فرستادیم.
 payment | پرداخت | Your first *payment* is due on Monday. | موعد اولین پرداخت شما دوشنبه است.
 installment | قسط | We paid for the fridge in six *installments*. | پول یخچال را در شش قسط پرداخت کردیم.
-fabric | پارچه | This *fabric* is too thin for a sofa. | این پارچه برای مبل زیادی نازک است.
+leather | چرم، چرمی | The *leather* sofa is beautiful but too expensive. | مبل چرمی زیباست، ولی زیادی گران است.
 labor | نیروی کار، دستمزد کار | The parts are cheap, but the *labor* is expensive. | قطعه‌ها ارزان‌اند، ولی دستمزد کار گران است.
 equipment | تجهیزات | The new office needs a lot of *equipment*. | دفتر جدید تجهیزات زیادی لازم دارد.
 handmade | دست‌ساز، دستباف | A *handmade* Persian carpet can take months to finish. | بافتن یک فرش دستباف ایرانی ممکن است ماه‌ها طول بکشد.

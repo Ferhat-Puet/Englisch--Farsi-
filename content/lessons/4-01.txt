@@ -3,20 +3,20 @@
 mystery | معما، راز | Her sudden trip is still a *mystery* to all of us. | سفر ناگهانی‌اش هنوز برای همه‌ی ما یک معماست.
 clue | سرنخ | The police found a small *clue* under the bed. | پلیس زیر تخت سرنخ کوچکی پیدا کرد.
 vanish | ناگهان غیب شدن، محو شدن | The man *vanished* into the dark street. | مرد در خیابان تاریک غیبش زد.
-disappear | ناپدید شدن | My keys always *disappear* when I'm late. | کلیدهایم همیشه وقتی دیرم شده ناپدید می‌شوند.
+go missing | گم شدن، ناپدید شدن | My uncle's donkey *went missing* near Bisotun last week. | هفته‌ی پیش الاغ عمویم نزدیک بیستون گم شد.
 solve | حل کردن | It took us two hours to *solve* the problem. | دو ساعت طول کشید تا مشکل را حل کنیم.
 suspicious | مشکوک | A *suspicious* car stopped outside our house last night. | دیشب یک ماشین مشکوک جلوی خانه‌ی ما ایستاد.
 trace | ردّ، نشانه | They looked everywhere but found no *trace* of the boat. | همه‌جا را گشتند اما هیچ ردی از قایق پیدا نکردند.
 reveal | آشکار کردن، فاش کردن | The last page *reveals* the name of the killer. | صفحه‌ی آخر اسم قاتل را فاش می‌کند.
-discover | کشف کردن، پی بردن | We *discovered* a tiny beach behind the hotel. | پشت هتل یک ساحل کوچولو کشف کردیم.
-puzzle | پازل، معما | One piece of the *puzzle* is still missing. | هنوز یک تکه از پازل کم است.
+come across | اتفاقی پیدا کردن، برخوردن به | I *came across* an old photo of my grandmother in Kermanshah. | اتفاقی به عکسی قدیمی از مادربزرگم در کرمانشاه برخوردم.
+puzzle | پازل، معما | Dara needs one more piece to finish the *puzzle*. | دارا برای تمام کردن پازل یک تکه‌ی دیگر لازم دارد.
 signature | امضا | Please put your *signature* at the bottom of the page. | لطفاً پایین صفحه را امضا کنید.
 envelope | پاکت نامه | She opened the *envelope* and read the letter twice. | پاکت را باز کرد و نامه را دو بار خواند.
 curious | کنجکاو | I'm *curious* about what happened after the party. | کنجکاوم بدانم بعد از مهمانی چه شد.
-coincidence | تصادف، اتفاق هم‌زمان | What a *coincidence*! We have the same birthday. | چه تصادفی! تولدمان یک روز است.
-theory | نظریه، فرضیه | My *theory* is that the cat ate the fish. | فرضیه‌ی من این است که گربه ماهی را خورده.
-make sense | منطقی بودن، جور درآمدن | His story doesn't *make sense* to me. | داستانش به نظر من جور درنمی‌آید.
-shadow | سایه | I saw a *shadow* move behind the curtain. | دیدم سایه‌ای پشت پرده تکان خورد.
+coincidence | تصادف، اتفاق هم‌زمان | You're from Kermanshah, too? What a *coincidence*! | تو هم اهل کرمانشاهی؟ چه تصادفی!
+theory | نظریه، فرضیه | My *theory* is that Grandma hid the Nowruz sweets. | فرضیه‌ی من این است که مادربزرگ شیرینی‌های نوروز را قایم کرده.
+add up | جور درآمدن، منطقی بودن | He says he was home, but his story doesn't *add up*. | می‌گوید خانه بوده، ولی داستانش جور درنمی‌آید.
+footstep | صدای پا، قدم | We heard *footsteps* on the stairs at midnight. | نیمه‌شب روی پله‌ها صدای پا شنیدیم.
 investigate | تحقیق کردن، بررسی کردن | Two officers came to *investigate* the strange noise. | دو مأمور آمدند تا درباره‌ی آن صدای عجیب تحقیق کنند.
 odd | عجیب، غیرعادی | It's *odd* that nobody answered the door. | عجیب است که هیچ‌کس در را باز نکرد.
 for some reason | به دلیلی نامعلوم، معلوم نیست چرا | *For some reason*, the lights went out at midnight. | معلوم نیست چرا نصفه‌شب برق رفت.
@@ -41,17 +41,17 @@ Her coat is still here, so she ___ home. | can't have gone | must have gone | ca
 Leo is smiling. He must ___ good news. | have heard | has heard | heard | بعد از must همیشه have می‌آید، حتی برای او، و بعد شکل سوم فعل.
 You drove here in ten minutes? You must have ___ very fast. | driven | drove | drive | بعد از must have شکل سوم فعل لازم است: driven.
 He was with me all evening. He ___ the money. | can't have taken | must have taken | can't took | تمام شب پیش من بود، پس غیرممکن است پول را برداشته باشد.
-Nobody is answering. They ___ out. | must have gone | must went | can't have gone | کسی جواب نمی‌دهد، پس حتماً بیرون رفته‌اند: must have gone.
+Shirin and Farhad aren't answering the door. They ___ out. | must have gone | must went | can't have gone | کسی در را باز نمی‌کند، پس حتماً بیرون رفته‌اند: must have gone.
 This cake is so good! It can't have ___ easy to make. | been | was | be | بعد از can't have شکل سوم be می‌آید: been.
 She knows the end of the film. She ___ it before. | must have seen | must has seen | can't have seen | آخر فیلم را می‌داند، پس حتماً قبلاً دیده: must have seen.
 @scene | The Letter | نامه
 Narrator: Under one weak lamp in the Aurora, Mina opens the old envelope. | زیر نور ضعیف یک چراغ در سینما آرورا، مینا پاکت قدیمی را باز می‌کند.
-Mina: Listen. "Keep the light alive. One day I will explain everything. E.V." | گوش کنید: «نور را زنده نگه دارید. یک روز همه‌چیز را توضیح می‌دهم. ای. وی.»
+Mina: Listen. "Keep the light alive. The mountain still has one secret. E.V." | گوش کنید: «نور را زنده نگه دارید. کوه هنوز یک راز دارد. ای. وی.»
 Leo: A real mystery! Who is E.V.? | یک معمای واقعی! ای. وی. کیه؟
 Olivia: It could be anyone. We need a clue. | ممکنه هر کسی باشه. یه سرنخ لازم داریم.
 Mina: The signature is beautiful. She must have written it slowly. | امضاش قشنگه. حتماً آروم و باحوصله نوشته.
 Olivia: She? How do you know it was a woman? | «زن»؟ از کجا می‌دونی زن بوده؟
-Mina: I don't. It's just my theory. | نمی‌دونم. فقط یه فرضیه‌ست.
+Mina: I don't. It's just my theory. And the mountain must be Bisotun, like in the film. | نمی‌دونم. فقط یه فرضیه‌ست. کوه هم حتماً بیستونه، مثل توی فیلم.
 Leo: Wait! Look at the old poster on the wall. | صبر کنید! پوستر قدیمی روی دیوار رو ببینید.
 Mina: "The Last Light," with Eleanor Voss. E.V.! | «آخرین نور»، با بازی النور واس. ای. وی.!
 Olivia: That can't be a coincidence. | این نمی‌تونه تصادفی باشه.
@@ -66,3 +66,9 @@ Narrator: For some reason, Jack doesn't look at the poster. | معلوم نیس�
 How does Leo help the group? | He notices the old poster. | He finds the last reel. | He calls the police.
 Who was Eleanor Voss? | A famous actress | The owner of the café | A police officer
 What does Jack say about her name? | He says he didn't know it. | He says she was his teacher. | He says he wrote the letter.
+@culture | Thirty Birds | سی مرغ
+My favorite mystery is not a crime story. It is an old Persian poem by Attar. | معمای محبوب من داستان جنایی نیست؛ یک شعر قدیمی فارسی از عطار است.
+A group of birds goes on a long journey to find their king, the Simorgh. | گروهی از پرنده‌ها راهی سفری طولانی می‌شوند تا پادشاهشان، سیمرغ، را پیدا کنند.
+The road is so hard that only thirty birds arrive. | راه آن‌قدر سخت است که فقط سی پرنده می‌رسند.
+Then they see the answer: "si morgh" means "thirty birds" in Persian. | آن‌وقت جواب را می‌بینند: «سی مرغ» در فارسی یعنی سی پرنده.
+They were looking for themselves all along! | تمام مدت دنبال خودشان می‌گشتند!
