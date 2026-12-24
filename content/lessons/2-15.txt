@@ -1,0 +1,71 @@
+# The apartment and repairs | آپارتمان و تعمیرات | 🔧 | daily
+@words
+repair | تعمیر کردن | Can you *repair* my grandfather's old radio? | می‌توانی رادیوی قدیمی پدربزرگم را تعمیر کنی؟
+broken | خراب، شکسته | The elevator is *broken* again. | آسانسور دوباره خراب است.
+leak | چکه کردن، نشت کردن | The roof *leaks* when it rains. | وقتی باران می‌آید سقف چکه می‌کند.
+faucet | شیر آب | Turn the *faucet* to the left for hot water. | برای آب گرم شیر را به چپ بچرخان.
+pipe | لوله | There is water under the *pipe*. | زیر لوله آب جمع شده.
+light bulb | لامپ | I need a new *light bulb* for the kitchen. | برای آشپزخانه یک لامپ نو لازم دارم.
+switch | کلید برق | The *switch* is next to the door. | کلید برق کنار در است.
+outlet | پریز برق | Is there an *outlet* for my phone here? | اینجا پریزی برای گوشی‌ام هست؟
+heating | سیستم گرمایش، شوفاژ | The *heating* doesn't work, and we are cold. | شوفاژ کار نمی‌کند و سردمان است.
+ceiling | سقف (داخلی) | There is a big spider on the *ceiling*! | یک عنکبوت بزرگ روی سقف است!
+landlord | صاحب‌خانه | The *landlord* wants the rent on Monday. | صاحب‌خانه اجاره را دوشنبه می‌خواهد.
+lock | قفل | We changed the *lock* on the front door. | قفل در ورودی را عوض کردیم.
+hammer | چکش | Farhad hit his finger with the *hammer*. | فرهاد با چکش زد روی انگشتش.
+screwdriver | پیچ‌گوشتی | I need a small *screwdriver* for my glasses. | برای عینکم یک پیچ‌گوشتی کوچک لازم دارم.
+ladder | نردبان | Sara cleans the high windows on a *ladder*. | سارا پنجره‌های بلند را روی نردبان تمیز می‌کند.
+tool | ابزار | Jack keeps his *tools* in a red box. | جک ابزارهایش را توی یک جعبه‌ی قرمز نگه می‌دارد.
+plumber | لوله‌کش | The *plumber* came and repaired the shower. | لوله‌کش آمد و دوش را تعمیر کرد.
+electrician | برق‌کار | We need an *electrician* for these old lamps. | برای این چراغ‌های قدیمی برق‌کار لازم داریم.
+replace | عوض کردن، جایگزین کردن | You have to *replace* the battery every year. | باید هر سال باتری را عوض کنی.
+washing machine | ماشین لباس‌شویی | Before Nowruz, our *washing machine* never stops. | قبل از نوروز ماشین لباس‌شویی ما یک لحظه هم خاموش نمی‌شود.
+@grammar | لازم است، مجبورم: need to و have to
+فارسی برای همه چیز «باید» دارد. انگلیسی دقیق‌تر است.
+
+`need to` = لازم است:
+`I need to buy a light bulb.` = باید لامپ بخرم. (لازمش دارم)
+
+`have to` = مجبورم، چاره‌ی دیگری نیست:
+`I have to pay the rent today.` = باید امروز اجاره را بدهم.
+
+با `he / she / it` می‌شود `needs to` و `has to`:
+`She has to call the landlord.` = او باید به صاحب‌خانه زنگ بزند.
+
+سؤال و منفی با `do / does`:
+`Do we need to wait?` = لازم است منتظر بمانیم؟
+`You don't have to come.` = لازم نیست بیایی.
+
+مواظب باش! `don't have to` یعنی «لازم نیست»، نه «نباید». برای «بهتر است نکنی» بگو `shouldn't`.
+
+اشتباه رایج: چون «باید» در فارسی عوض نمی‌شود، می‌گوییم `He have to`. درستش `He has to` است.
+@drill
+She ___ to call the plumber. | has | have | having | با she می‌گوییم has to.
+I need ___ a new lock. | to buy | buy | bought | قبل از فعل، need با to می‌آید.
+Do we ___ to pay now? | have | has | having | بعد از do فعل ساده می‌آید: have.
+It's Sunday. You ___ have to get up early. | don't | aren't | not | «لازم نیست» می‌شود don't have to.
+Farhad ___ to repair the heating today. | needs | need | needing | با he فعل s می‌گیرد: needs to.
+___ she have to work tomorrow? | Does | Do | Is | سؤال با she و have to: Does.
+We have to ___ the light bulb. | replace | replaced | replacing | بعد از have to فعل ساده می‌آید.
+The tools are free, so we ___ to pay for them. | don't have | not have | aren't have | ابزارها مجانی‌اند، پس لازم نیست پول بدهیم: don't have to.
+@scene | Behind the washing machine | پشت ماشین لباس‌شویی
+Mina: Jack, help! There is water everywhere! | جک، کمک! همه‌جا را آب گرفته!
+Jack: I'm coming with my tools. Is it the faucet? | با ابزارهایم آمدم. از شیر آب است؟
+Mina: No, a pipe is leaking behind the washing machine. | نه، یک لوله پشت ماشین لباس‌شویی دارد چکه می‌کند.
+Jack: Then we have to move it. One, two, three! | پس باید جابه‌جایش کنیم. یک، دو، سه!
+Mina: Do I need to call a plumber or the landlord? | لازم است به لوله‌کش یا صاحب‌خانه زنگ بزنم؟
+Jack: No, you don't have to. I just need to replace this broken part. | نه، لازم نیست. فقط باید این قطعه‌ی خراب را عوض کنم.
+Mina: You are the best neighbor ever. Wait, what is that on the wall? | تو بهترین همسایه‌ی دنیایی. صبر کن، آن چیست روی دیوار؟
+Jack: Just some old paper. Can you give me the screwdriver? | فقط یک کاغذ قدیمی است. پیچ‌گوشتی را به من می‌دهی؟
+Mina: It is a ticket, Jack! "Aurora Cinema. Row A, seat 7." | این یک بلیت است جک! «سینما آرورا. ردیف A، صندلی ۷.»
+Jack: A cinema ticket? In your kitchen? | بلیت سینما؟ توی آشپزخانه‌ی تو؟
+Mina: So the building on the corner was a cinema! Jack, why are you so quiet? | پس ساختمان سر نبش سینما بوده! جک، چرا این‌قدر ساکتی؟
+@questions
+What is the problem in Mina's kitchen? | یک لوله چکه می‌کند | چراغ خراب است | قفل شکسته است
+Does Mina have to call a plumber? | نه، جک درستش می‌کند | بله، همین الان | بله، ولی فردا
+What does Mina find behind the washing machine? | یک بلیت سینما | یک کلید دیگر | یک نامه
+@culture | Shaking the house | خانه‌تکانی
+Before Nowruz, Iranian homes get very busy. | قبل از نوروز، خانه‌های ایرانی حسابی شلوغ می‌شوند.
+We have to wash the carpets, clean the windows and repair broken things. | باید فرش‌ها را بشوییم، پنجره‌ها را تمیز کنیم و چیزهای خراب را تعمیر کنیم.
+We call it "khaneh tekani". It means "shaking the house"! | اسمش «خانه‌تکانی» است؛ یعنی تکان دادن خانه!
+The new year needs to find a clean home. | سال نو باید به خانه‌ی تمیز بیاید.

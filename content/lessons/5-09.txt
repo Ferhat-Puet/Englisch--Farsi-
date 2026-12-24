@@ -1,0 +1,78 @@
+# Science and discovery | علم و کشف | 🔬 | daily
+@words
+experiment | آزمایش | The *experiment* failed, so they tried again. | آزمایش شکست خورد، پس دوباره امتحان کردند.
+laboratory | آزمایشگاه | Sara works in a hospital *laboratory*. | سارا در آزمایشگاه یک بیمارستان کار می‌کند.
+chemical | ماده‌ی شیمیایی | Keep this *chemical* away from children. | این ماده‌ی شیمیایی را از بچه‌ها دور نگه دار.
+substance | ماده | The doctor found a strange *substance* in his blood. | دکتر ماده‌ی عجیبی در خونش پیدا کرد.
+breakthrough | پیشرفت بزرگ، دستاورد مهم | This new medicine is a real *breakthrough*. | این داروی جدید واقعاً پیشرفت بزرگی است.
+observe | با دقت مشاهده کردن | On clear nights, we *observe* the stars from the roof. | شب‌های صاف از پشت‌بام ستاره‌ها را تماشا می‌کنیم.
+surface | سطح، رو | The *surface* of the table is very smooth. | سطح میز خیلی صاف است.
+microscope | میکروسکوپ | Under the *microscope*, a hair looks like a tree. | زیر میکروسکوپ، تار مو شبیه درخت است.
+gravity | جاذبه | There is almost no *gravity* in the space station. | در ایستگاه فضایی تقریباً جاذبه‌ای نیست.
+universe | کیهان، جهان هستی | Nobody knows how big the *universe* is. | هیچ‌کس نمی‌داند کیهان چقدر بزرگ است.
+vaccine | واکسن | The *vaccine* protects babies from serious illness. | واکسن نوزادها را از بیماری‌های جدی حفظ می‌کند.
+gene | ژن | She has her mother's *genes* and her father's smile. | ژن‌هایش از مادرش است و لبخندش از پدرش.
+curiosity | کنجکاوی | A child's *curiosity* has no limits. | کنجکاوی بچه‌ها حد و مرز ندارد.
+result in | منجر شدن به | Small mistakes can *result in* big problems. | اشتباه‌های کوچک می‌توانند به مشکلات بزرگ منجر شوند.
+due to | به دلیلِ | The road to Kermanshah is closed *due to* heavy snow. | جاده‌ی کرمانشاه به دلیل برف سنگین بسته است.
+trigger | باعث شدن، راه انداختن | Strong smells can *trigger* a headache. | بوهای تند می‌توانند باعث سردرد شوند.
+dissolve | حل شدن، حل کردن | Sugar *dissolves* quickly in hot tea. | شکر در چای داغ زود حل می‌شود.
+evolve | تکامل یافتن، تحول یافتن | Languages *evolve* over hundreds of years. | زبان‌ها در طول صدها سال تحول پیدا می‌کنند.
+prove | ثابت کردن | Can you *prove* that this painting is real? | می‌توانی ثابت کنی این نقاشی اصل است؟
+invention | اختراع | The wheel is still a brilliant *invention*. | چرخ هنوز هم اختراعی درخشان است.
+@grammar | علت و نتیجه: because، due to، result in
+در فارسی «چون» و «به دلیلِ» دو کار جدا می‌کنند. انگلیسی هم همین‌طور است:
+
+`because` + جمله‌ی کامل: `We stayed home because it snowed.` = خانه ماندیم چون برف آمد.
+`because of / due to` + اسم: `We stayed home because of the snow.` = به خاطر برف خانه ماندیم.
+
+برای گفتن نتیجه دو فعل خیلی به درد می‌خورند:
+`lead to`: `Stress can lead to insomnia.` = استرس می‌تواند به بی‌خوابی منجر شود.
+`result in`: `The error resulted in a delay.` = آن خطا به تأخیر انجامید.
+
+مراقب جهتِ علت و نتیجه باش:
+`result in` + نتیجه، اما `result from` + علت:
+`The delay resulted from an error.` = تأخیر از یک خطا ناشی شد.
+
+بین دو جمله از `so` یا `as a result` استفاده کن:
+`It rained. As a result, the game was canceled.` = باران آمد. در نتیجه بازی لغو شد.
+
+اشتباه رایج فارسی‌زبان‌ها: `because of it rained`. بعد از `of` جمله نمی‌آید؛ فقط اسم.
+و چون در فارسی می‌گوییم «چون… پس…»، گاهی هر دو را می‌آوریم. در انگلیسی یکی کافی است: یا `because` یا `so`.
+@drill
+The flight was late ___ the storm. | due to | because | so | بعدش اسم آمده (the storm)، پس due to.
+We drank hot tea ___ we were cold. | because | because of | due to | بعدش جمله‌ی کامل آمده، پس because.
+Too much sun can lead ___ headaches. | to | in | from | فعل lead با حرف اضافه‌ی to می‌آید.
+The mistake resulted ___ a big fire. | in | to | of | علت + result in + نتیجه.
+The fire resulted ___ a small mistake. | from | in | to | اینجا علت بعد از فعل آمده، پس result from.
+Because Dara was tired, ___ went to bed early. | he | so he | but he | با because دیگر so لازم نیست.
+The film was kept in a warm room. As a ___, it was damaged. | result | cause | reason | عبارت ثابت as a result یعنی «در نتیجه».
+Shirin couldn't sleep because ___ the noise. | of | the | from | پیش از اسم، because of لازم است.
+@scene | Under the microscope | زیر میکروسکوپ
+Mina: You're back. | برگشتی.
+Jack: Last night. Olivia said you needed help with the film. | دیشب. اولیویا گفت برای فیلم کمک لازم داری.
+Mina: Only with the film. It smells like vinegar, and there's a white substance on it. | فقط برای فیلم. بوی سرکه می‌ده و یه ماده‌ی سفید روشه.
+Jack: That's a chemical reaction. Heat triggers it. It results in this smell, and slowly the film destroys itself. | این یه واکنش شیمیاییه. گرما راهش می‌ندازه. نتیجه‌اش همین بوئه، و فیلم کم‌کم خودش رو نابود می‌کنه.
+Mina: Can we stop it? | می‌تونیم جلوش رو بگیریم؟
+Jack: Not completely, but we can slow it down. Keep it cold and dry. | نه کاملاً، ولی می‌تونیم کندش کنیم. باید سرد و خشک نگهش داریم.
+Mina: Fine. Is there anything else you know and aren't telling me? | باشه. چیز دیگه‌ای هم هست که بدونی و به من نگی؟
+Jack: I deserve that. Look, don't trust me. Trust the microscope. | حقمه. ببین، به من اعتماد نکن. به میکروسکوپ اعتماد کن.
+Mina: What are those marks on the surface? | اون خط‌ها روی سطحش چیه؟
+Jack: Somebody scratched letters into the film. They must have used a needle. | یکی روی فیلم حرف کنده. حتماً با سوزن این کار رو کرده.
+Mina: "The news was false. If Farhad had asked who sent it, he would have lived." | «خبر دروغ بود. اگر فرهاد پرسیده بود چه کسی آن را فرستاده، زنده می‌ماند.»
+Jack: What does it mean? | یعنی چی؟
+Mina: In our legend, Farhad dies due to a lie. Someone tells him that Shirin is dead. | توی افسانه‌ی ما فرهاد به خاطر یه دروغ می‌میره. یکی بهش می‌گه شیرین مرده.
+Jack: So the newspaper story was false news, too. But she couldn't prove it. | پس ماجرای روزنامه هم خبر دروغ بوده. ولی نمی‌تونسته ثابتش کنه.
+Mina: And here, at the end: "12 R.S." | و اینجا، آخرش: «12 R.S.»
+Jack: That's an old address, Mina. You shouldn't... | اون یه نشونیِ قدیمیه مینا. نباید...
+Mina: 12 Rosewood Street. Jack, she lived in our house! | پلاک ۱۲ خیابون رزوود. جک، اون توی خونه‌ی ما زندگی می‌کرده!
+@questions
+Why does the film smell like vinegar? | It is destroying itself in a chemical reaction. | Leo spilled salad on it. | Jack cleaned it with vinegar.
+What did they find on the film? | tiny scratched letters | a blue bird | a map of the city
+How does Mina understand the message? | She knows the legend of Shirin and Farhad. | Jack explains it to her. | She reads about it in the newspaper.
+@culture | The first air conditioner? | کولر قدیمی
+In the hot, dry cities of Iran, you can see tall towers on the roofs of old houses. | در شهرهای گرم و خشک ایران، روی بام خانه‌های قدیمی برج‌های بلندی می‌بینی.
+We call them badgir, which means "wind catcher". | به آن‌ها بادگیر می‌گوییم.
+They catch the wind and lead it down into the rooms. | باد را می‌گیرند و به اتاق‌های پایین می‌رسانند.
+This simple invention cools a house without electricity. | این اختراع ساده خانه را بدون برق خنک می‌کند.
+Yazd is especially famous for its wind catchers. | یزد به‌خصوص به بادگیرهایش مشهور است.

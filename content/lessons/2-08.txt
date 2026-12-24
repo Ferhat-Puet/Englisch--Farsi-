@@ -1,0 +1,73 @@
+# Travel and hotel | سفر و هتل | 🧳 | daily
+@words
+suitcase | چمدان | My *suitcase* was full of nuts and sweets from Iran. | چمدانم پر از آجیل و شیرینی ایران بود.
+passport | گذرنامه، پاسپورت | He left his *passport* at home. | او پاسپورتش را خانه جا گذاشت.
+flight | پرواز | Our *flight* to Tehran took five hours. | پرواز ما به تهران پنج ساعت طول کشید.
+boarding pass | کارت پرواز | Please show me your *boarding pass*. | لطفاً کارت پروازتان را نشانم بدهید.
+gate | گیت، دروازه | We ran to the *gate*, but the plane was gone. | تا گیت دویدیم، ولی هواپیما رفته بود.
+customs | گمرک | They opened my bag at *customs*. | توی گمرک کیفم را باز کردند.
+receptionist | مسئول پذیرش | The *receptionist* gave us two keys. | مسئول پذیرش به ما دو تا کلید داد.
+check in | پذیرش شدن (در هتل یا فرودگاه) | You can *check in* after two o'clock. | بعد از ساعت دو می‌توانید اتاق را تحویل بگیرید.
+check out | تحویل دادن اتاق | Guests *check out* before eleven. | مهمان‌ها قبل از یازده اتاق را تحویل می‌دهند.
+lobby | لابی، سالن ورودی | I met her in the hotel *lobby*. | او را توی لابی هتل دیدم.
+trip | سفر | How was your *trip* to Iran? | سفرت به ایران چطور بود؟
+view | منظره، چشم‌انداز | Our room had a *view* of the mountains. | اتاقمان رو به کوه بود.
+pack | بستن (چمدان)، بسته‌بندی کردن | She *packed* her bag in five minutes. | او در پنج دقیقه ساکش را بست.
+delay | تأخیر | There was a two-hour *delay* at the airport. | توی فرودگاه دو ساعت تأخیر داشتیم.
+souvenir | سوغاتی، یادگاری | I bought rice cookies in Kermanshah as a *souvenir*. | از کرمانشاه نان‌برنجی سوغاتی خریدم.
+tourist | توریست، گردشگر | In summer, the town is full of *tourists*. | تابستان‌ها شهر پر از توریست است.
+abroad | خارج از کشور | Her brother lives *abroad*. | برادرش خارج از کشور زندگی می‌کند.
+blanket | پتو | It was cold, so I took a second *blanket*. | سرد بود، برای همین یک پتوی دیگر برداشتم.
+pillow | بالش | I can't sleep without my own *pillow*. | بدون بالش خودم خوابم نمی‌برد.
+single room | اتاق یک‌تخته | I'd like a *single room* for two nights. | یک اتاق یک‌تخته برای دو شب می‌خواستم.
+@grammar | فعل‌های بی‌قاعده در گذشته
+فارسی هم فعل‌هایی دارد که در گذشته عوض می‌شوند: می‌بینم، دیدم. در انگلیسی هم فعل‌های پرکاربرد `-ed` نمی‌گیرند و باید حفظشان کنی:
+
+`go` ← `went` (رفت)
+`see` ← `saw` (دید)
+`have` ← `had` (داشت)
+`take` ← `took` (گرفت، برد)
+`come` ← `came` (آمد)
+`buy` ← `bought` (خرید)
+`find` ← `found` (پیدا کرد)
+`give` ← `gave` (داد)
+
+`We went to the hotel.` = رفتیم هتل.
+`She bought a ticket.` = او بلیت خرید.
+
+منفی و سؤال، مثل درس قبل با `did` و فعل ساده:
+`I didn't see him.` = ندیدمش.
+`Did you find it?` = پیدایش کردی؟
+
+اشتباه رایج: `goed` و `buyed` وجود ندارند. `I didn't went` هم غلط است؛ بگو `I didn't go`.
+
+بهترین راه: هر فعل را با یک جمله‌ی کوتاه حفظ کن.
+@drill
+We ___ to Kermanshah last year. | went | goed | go | گذشته‌ی go بی‌قاعده است: went.
+I ___ a beautiful souvenir yesterday. | bought | buyed | buy | گذشته‌ی buy می‌شود bought.
+Did you ___ the lobby? | see | saw | sees | بعد از did فعل ساده می‌آید.
+She ___ the elevator to her room an hour ago. | took | taked | takes | گذشته‌ی take می‌شود took.
+He didn't ___ his passport. | find | found | finds | بعد از didn't فعل ساده می‌آید.
+Our flight ___ a long delay last night. | had | haved | has | گذشته‌ی have می‌شود had.
+The receptionist ___ me the wrong key yesterday. | gave | gived | give | گذشته‌ی give می‌شود gave.
+They ___ home late last night. | came | comed | come | گذشته‌ی come می‌شود came.
+@scene | A photo in the lobby | عکسی توی لابی
+Grace: Good evening. We have two single rooms, please. | شب بخیر. دو تا اتاق یک‌تخته داریم.
+Receptionist: Welcome. You are Mr. Bennett's guests. Did you have a good trip? | خوش آمدید. شما مهمان‌های آقای بنت هستید. سفر خوبی داشتید؟
+Grace: The flight had a long delay, and they lost my suitcase! | پرواز کلی تأخیر داشت و چمدان مرا هم گم کردند!
+Receptionist: Oh no! I can bring you an extra pillow and a blanket, at least. | ای وای! دست‌کم می‌توانم یک بالش و پتوی اضافه برایتان بیاورم.
+Mina: Grace, come here! I found something in the lobby. | گریس، بیا اینجا! توی لابی یک چیزی پیدا کردم.
+Grace: An old photo? | یک عکس قدیمی؟
+Mina: I saw it next to the elevator. Look at the houses. This is my street! | کنار آسانسور دیدمش. خانه‌ها را ببین. این خیابان من است!
+Grace: With so many lights! And look at the big building on the corner. | با این همه چراغ! آن ساختمان بزرگ سر نبش را ببین.
+Mina: It is dark and closed now. But here it had a name over the door! I can't read it. | الان تاریک و بسته است. ولی اینجا بالای درش یک اسم داشت! نمی‌توانم بخوانمش.
+Receptionist: Mr. Bennett bought that photo last month. He took a long look at it, too. | آقای بنت این عکس را ماه پیش خرید. او هم مدتی طولانی نگاهش کرد.
+@questions
+What was the problem with Grace's trip? | چمدانش گم شد | پاسپورتش گم شد | پرواز لغو شد
+Where was the old photo? | کنار آسانسور | توی اتاق مینا | روی میز پذیرش
+What does Mina see in the photo? | خیابان خودش | خانه‌اش در کرمانشاه | آقای بنت
+@culture | Something from the road | سوغاتی
+In Iran, you don't come home from a trip with empty hands. | در ایران کسی دست خالی از سفر برنمی‌گردد.
+You bring "soghati", a small present from the place you visited. | «سوغاتی» می‌آوری؛ هدیه‌ی کوچکی از جایی که رفته‌ای.
+Every city has something special. Kermanshah has rice cookies, "nan-berenji". | هر شهری چیز مخصوصی دارد. کرمانشاه نان‌برنجی دارد.
+My family always asked, "How was the trip?" and then looked at my suitcase! | خانواده‌ام همیشه می‌پرسیدند «سفر چطور بود؟» و بعد به چمدانم نگاه می‌کردند!

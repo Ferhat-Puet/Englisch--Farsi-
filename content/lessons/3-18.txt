@@ -1,0 +1,75 @@
+# Presenting your work | ارائه‌ی کار | 📊 | work
+@words
+presentation | ارائه | Your *presentation* was short and clear. | ارائه‌ات کوتاه و روشن بود.
+slide | اسلاید | There is too much text on this *slide*. | روی این اسلاید متن زیادی هست.
+overview | نگاه کلی، مرور کلی | Let me give you a quick *overview* of the plan. | اجازه بدهید مروری سریع بر طرح داشته باشم.
+demonstrate | نشان دادن (طرز کار) | Let me *demonstrate* how the new lamp works. | بگذارید نشانتان بدهم چراغ جدید چطور کار می‌کند.
+handout | جزوه، برگه‌ی توزیعی | Everyone got a *handout* with the prices. | به همه برگه‌ای با قیمت‌ها دادند.
+feature | ویژگی | The best *feature* of the house is its garden. | بهترین ویژگی خانه باغش است.
+sketch | طرح دستی، اسکیس | She drew a quick *sketch* on a napkin. | روی یک دستمال سریع طرحی کشید.
+concept | ایده‌ی کلی، مفهوم | Our *concept* comes from a Persian garden. | ایده‌ی ما از باغ ایرانی آمده.
+main | اصلی | The *main* reason is the price. | دلیل اصلی قیمت است.
+focus on | تمرکز کردن روی | Today we will *focus on* the kitchen. | امروز روی آشپزخانه تمرکز می‌کنیم.
+advantage | مزیت | The big *advantage* of this apartment is the sunlight. | مزیت بزرگ این آپارتمان نور آفتاب است.
+disadvantage | عیب، نقطه‌ضعف | The only *disadvantage* is the noise from the street. | تنها عیبش سر و صدای خیابان است.
+result | نتیجه | We worked hard, and the *result* is beautiful. | سخت کار کردیم و نتیجه زیباست.
+key point | نکته‌ی اصلی | Let me repeat the three *key points*. | بگذارید سه نکته‌ی اصلی را تکرار کنم.
+impress | تحت تأثیر قرار دادن | He cooked kebab to *impress* his new boss. | کباب درست کرد تا رئیس جدیدش را تحت تأثیر قرار بدهد.
+feedback | بازخورد | Thank you for your honest *feedback*. | ممنون از بازخورد صادقانه‌ات.
+for instance | مثلاً | Some guests, *for instance* my aunt, don't drink coffee. | بعضی مهمان‌ها، مثلاً خاله‌ام، قهوه نمی‌خورند.
+first of all | اول از همه | *First of all*, thank you for coming today. | اول از همه، ممنون که امروز آمدید.
+finally | در پایان، بالاخره | *Finally*, I want to show you one more photo. | در پایان می‌خواهم یک عکس دیگر نشانتان بدهم.
+move on to | رفتن سراغِ (موضوع بعدی) | Let's *move on to* the next question. | برویم سراغ سؤال بعدی.
+@grammar | اول، بعد، در پایان: وصل کردن جمله‌ها
+ارائه‌ی خوب مثل راه رفتن روی پله است: شنونده باید بداند الان کجاست. این کلمه‌ها کمک می‌کنند:
+
+شروع: `First of all` / `First`
+ادامه: `Then`، `Next`، `After that`
+مثال: `For instance`
+نتیجه: `So`، `Therefore`
+پایان: `Finally`
+
+`First, I'll show you the plan. Then, we'll talk about the price.` = اول نقشه را نشانتان می‌دهم. بعد درباره‌ی قیمت حرف می‌زنیم.
+`The roof is old. Therefore, we must repair it.` = سقف قدیمی است. بنابراین باید تعمیرش کنیم.
+
+بعد از `after` و `before` دو راه داری: جمله‌ی کامل یا فعل با `-ing`:
+`After we finish, …` / `After finishing, …`
+اشتباه رایج: `After finish` ❌ و `Before we will start` ❌. درست: `Before we start`.
+
+`then` (بعد) را با `than` (مقایسه: از) قاطی نکن.
+
+اشتباه دیگر: در فارسی می‌گوییم «در آخر»، ولی `at last` یعنی «بالاخره، بعد از انتظار زیاد». برای بخش آخر ارائه بگو `Finally`.
+@drill
+___, I'd like to introduce myself. Then I'll show you the plan. | First of all | Finally | After | شروعِ ارائه است: First of all.
+First we clean the walls. ___ we paint them. | Then | Than | That | «بعد» = then؛ than برای مقایسه است.
+After ___ the design, we'll answer your questions. | showing | show | to show | بعد از after فعل ing می‌آید.
+We can save money. ___, we can keep the old windows. | For instance | Because | Although | داریم مثال می‌زنیم: For instance.
+The roof is old. ___, we have to repair it. | Therefore | Although | Because | نتیجه‌گیری است: Therefore.
+Before we ___, do you have any questions? | finish | will finish | finishing | بعد از before we حال ساده می‌آید.
+Let's move ___ the next slide. | on to | on at | on from | «برویم سراغ» = move on to.
+That was my last idea. ___, I want to thank Sara for her help. | Finally | First of all | Than | بخش پایانی است: Finally.
+@scene | Two Designs | دو طرح
+Mina: First of all, thank you for coming, Mr. Bennett. Today I want to introduce two designs. | اول از همه، ممنون که آمدید آقای بنت. امروز می‌خواهم دو طرح معرفی کنم.
+Mr. Bennett: Two? I asked for one. | دو تا؟ من یکی خواستم.
+Mina: The first slide shows your concept: a hundred apartments. The main advantage is speed. | اسلاید اول ایده‌ی شما را نشان می‌دهد: صد آپارتمان. مزیت اصلی‌اش سرعت است.
+Mr. Bennett: Good. And the disadvantage? | خوب است. و عیبش؟
+Mina: It looks like every other street. Now let's move on to the second sketch. | شبیه همه‌ی خیابان‌های دیگر است. حالا برویم سراغ طرح دوم.
+Mr. Bennett: What is this? The old cinema? | این چیست؟ همان سینمای قدیمی؟
+Mina: The Aurora, your number 14. In my home town, old places bring people. For instance, visitors come from far away to see Bisotun. | آرورا، همان شماره‌ی ۱۴ شما. در شهر من جاهای قدیمی آدم‌ها را می‌کشانند. مثلاً بازدیدکننده‌ها از راه دور برای دیدن بیستون می‌آیند.
+Grace: So the result is fewer apartments, but a street with a heart. | پس نتیجه آپارتمان کمتر است، ولی خیابانی که قلب دارد.
+Mina: Finally, here are the photos from inside. | در پایان، این هم عکس‌های داخلش.
+Mr. Bennett: From inside? You said the door doesn't open. | از داخل؟ گفتی درش باز نمی‌شود.
+Mina: I'm sorry. I can explain. I have a key. | متأسفم. می‌توانم توضیح بدهم. من کلیدش را دارم.
+Mr. Bennett: I'm impressed, and I'm angry. I will give you my feedback next week. | هم تحت تأثیر قرار گرفتم و هم عصبانی‌ام. هفته‌ی بعد نظرم را می‌گویم.
+Grace: He didn't say no, Mina. | نه نگفت، مینا.
+Mina: But did you see his face when he saw the film cans? | ولی صورتش را دیدی، وقتی قوطی‌های فیلم را دید؟
+@questions
+What is the main advantage of the first design? | speed | beauty | a low price
+What is in the second design? | the old cinema | a parking lot | a new school
+Why is Mr. Bennett angry? | Mina didn't tell him about the key. | Grace came too late. | The slides are too long.
+@culture | Let Me Introduce Yazd | بگذارید یزد را معرفی کنم
+First of all, imagine a city the color of sand. | اول از همه، شهری به رنگ شن را تصور کن.
+That is the old part of Yazd, a city in the desert. | این بافت قدیمی یزد است، شهری در دل کویر.
+The houses are built of mud brick, and the alleys are narrow, so there is always some shadow. | خانه‌ها از خشت ساخته شده‌اند و کوچه‌ها باریک‌اند، پس همیشه کمی سایه هست.
+Then, in the evening, people go up to the roofs, and the whole city turns gold. | بعد، عصر که می‌شود، مردم به پشت‌بام‌ها می‌روند و تمام شهر طلایی می‌شود.
+Finally, try the sweets. Yazd is famous for them. | در پایان شیرینی‌هایش را امتحان کن. یزد به شیرینی‌هایش معروف است.

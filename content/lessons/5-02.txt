@@ -1,0 +1,72 @@
+# Persuading | قانع کردن دیگران | 🤝 | work
+@words
+persuade | متقاعد کردن، راضی کردن | Shirin *persuaded* her father to open a small tea shop. | شیرین پدرش را راضی کرد که یک چای‌فروشی کوچک باز کند.
+appeal to | جذاب بودن برای، به دل نشستن | The bright colors *appeal to* young families. | رنگ‌های روشن برای خانواده‌های جوان جذاب است.
+highlight | برجسته کردن، تأکید کردن بر | Let me *highlight* the three main advantages. | بگذار روی سه مزیت اصلی تأکید کنم.
+emphasize | تأکید کردن بر | I want to *emphasize* that safety comes first. | می‌خواهم تأکید کنم که ایمنی از همه‌چیز مهم‌تر است.
+objection | مخالفت، اعتراض | Does anyone have an *objection* to this plan? | کسی با این طرح مخالفتی دارد؟
+reluctant | بی‌میل، مردد | He was *reluctant* to pay the full amount. | او برای پرداخت کل مبلغ بی‌میل بود.
+tempting | وسوسه‌انگیز | The sweets from Kermanshah looked very *tempting*. | شیرینی‌های کرمانشاه خیلی وسوسه‌انگیز به نظر می‌رسیدند.
+talk someone into | کسی را به کاری راضی کردن | My cousins *talked me into* dancing at the wedding. | دخترخاله‌هایم راضی‌ام کردند در عروسی برقصم.
+win someone over | دل کسی را به دست آوردن، نظر کسی را جلب کردن | Mom's saffron rice *won everyone over*. | برنج زعفرانی مامان دل همه را به دست آورد.
+pros and cons | خوبی‌ها و بدی‌ها، مزایا و معایب | Let's write down the *pros and cons* of moving. | بیا خوبی‌ها و بدی‌های اسباب‌کشی را بنویسیم.
+in the long run | در درازمدت | Good windows save money *in the long run*. | پنجره‌ی خوب در درازمدت باعث صرفه‌جویی می‌شود.
+keep in mind | به یاد داشتن، در نظر داشتن | Please *keep in mind* that the shop closes at five. | لطفاً یادت باشد که مغازه ساعت پنج می‌بندد.
+take into account | در نظر گرفتن، به حساب آوردن | You have to *take into account* the cost of repairs. | باید هزینه‌ی تعمیرات را هم در نظر بگیری.
+hesitate | تردید کردن، دودل بودن | Don't *hesitate* to call me if you need help. | اگر کمک لازم داشتی، در تماس گرفتن تردید نکن.
+credible | باورپذیر، معتبر | We need a *credible* plan before the meeting. | پیش از جلسه به یک برنامه‌ی باورپذیر نیاز داریم.
+vision | چشم‌انداز، دیدگاه | The new manager has a clear *vision* for the company. | مدیر جدید چشم‌انداز روشنی برای شرکت دارد.
+compelling | قانع‌کننده، گیرا | She gave us a *compelling* reason to stay. | او دلیل قانع‌کننده‌ای برای ماندن به ما داد.
+point of view | دیدگاه، نقطه‌نظر | Try to see it from the client's *point of view*. | سعی کن از دیدگاه مشتری به آن نگاه کنی.
+make a strong case | دلیل محکم آوردن | You *made a strong case* for a smaller office. | برای داشتن دفتر کوچک‌تر دلیل محکمی آوردی.
+speak for itself | گویای همه‌چیز بودن، نیازی به توضیح نداشتن | We don't need advertising; our work *speaks for itself*. | به تبلیغ نیازی نداریم؛ کارمان خودش گویای همه‌چیز است.
+@grammar | تأکید: do و did و «What I need is…»
+در فارسی با لحن یا کلماتی مثل «واقعاً» و «که» تأکید می‌کنیم. انگلیسی دو ابزار خیلی پرکاربرد دارد.
+
+۱) `do / does / did` پیش از فعل ساده، در جمله‌ی مثبت:
+`I do understand you.` = من واقعاً درکت می‌کنم.
+`She does work hard.` = او واقعاً سخت کار می‌کند.
+`We did call you!` = ما که زنگ زدیم!
+
+بعد از `do / does / did` فعل همیشه ساده می‌ماند. نگو `She does works` یا `We did called`.
+
+۲) جمله را با `What` شروع کن تا مهم‌ترین چیز در آخر بیاید:
+`What I need is more time.` = چیزی که لازم دارم، وقت بیشتر است.
+`What worries me is the price.` = چیزی که نگرانم می‌کند، قیمت است.
+
+اشتباه رایج فارسی‌زبان‌ها ترجمه‌ی «چیزی که» به `The thing what` است. بگو `What I want is…` یا `The thing that I want is…`.
+ترتیب کلمات بعد از `What` خبری است، نه سؤالی: `What I need`، نه `What do I need is`.
+@drill
+I ___ understand your worries, believe me. | do | am | does | برای تأکید در زمان حال با I از do استفاده می‌کنیم.
+She does ___ a point, you know. | have | has | had | بعد از does فعل ساده می‌آید: have.
+We ___ send you the plans last Monday! | did | do | were | گذشته است (last Monday)، پس تأکید با did ساخته می‌شود.
+___ is a little more time. | What I need | What do I need | That I need | «چیزی که لازم دارم» یعنی What I need، با ترتیب خبری.
+What worries me ___ the cost. | is | are | does | what worries me مثل یک اسم مفرد است و is می‌گیرد.
+Dara did ___ to persuade her, but she said no. | try | tried | tries | بعد از did فعل به شکل ساده برمی‌گردد.
+What she really wants ___ a smaller kitchen. | is | does | has | ساختار تأکیدی: What … is …
+The café ___ look better with the new lights. | does | is | do | café سوم‌شخص مفرد است و پیش از فعل ساده‌ی look فقط does می‌تواند بیاید.
+@scene | A tempting offer | پیشنهاد وسوسه‌انگیز
+Mr. Bennett: I'll get to the point, Mina. I want you to lead Rosewood Plaza. | میرم سر اصل مطلب مینا. می‌خوام پروژه‌ی «رزوود پلازا» رو تو هدایت کنی.
+Mina: Me? The whole project? | من؟ کل پروژه رو؟
+Mr. Bennett: Your work speaks for itself. What I need is someone with vision. | کارت خودش گویای همه‌چیزه. چیزی که لازم دارم، آدمیه که چشم‌انداز داشته باشه.
+Mina: It's very tempting. But people live on that street. I live on that street. | خیلی وسوسه‌انگیزه. ولی توی اون خیابون آدم زندگی می‌کنه. خودم اونجا زندگی می‌کنم.
+Mr. Bennett: I do understand that. We'll find everyone a nice new home. | این رو واقعاً درک می‌کنم. برای همه یه خونه‌ی نو و خوب پیدا می‌کنیم.
+Mina: And the Aurora? | آئورورا چی؟
+Mr. Bennett: An old building full of dust. Keep in mind, it loses money every day. | یه ساختمون قدیمیِ پر از خاک. یادت باشه، هر روز داره ضرر می‌ده.
+Mina: Have you taken its history into account? | تاریخچه‌اش رو هم در نظر گرفتین؟
+Mr. Bennett: History doesn't pay the bills. | تاریخچه قبض‌ها رو پرداخت نمی‌کنه.
+Mina: Maybe not. But a beautiful cinema could bring people back in the long run. | شاید نه. ولی یه سینمای زیبا می‌تونه در درازمدت مردم رو برگردونه.
+Mr. Bennett: That's a lovely dream. Convince me with numbers, not feelings. | رؤیای قشنگیه. با عدد و رقم قانعم کن، نه با احساسات.
+Mina: And if I do make a strong case? | اگه واقعاً دلیل محکمی بیارم چی؟
+Mr. Bennett: Then I'll listen. But don't hesitate too long about the job. | اون وقت گوش می‌دم. ولی برای این کار زیادی دودل نباش.
+Mina: How long do I have? | چقدر وقت دارم؟
+Mr. Bennett: Until Friday. After that, I'll offer it to someone who is less reluctant. | تا جمعه. بعدش به کسی پیشنهادش می‌دم که کمتر مردد باشه.
+@questions
+What does Mr. Bennett offer Mina? | the job of leading his project | a free apartment in the new building | a ticket to the cinema
+What does Mr. Bennett want from Mina if she disagrees with him? | numbers | an apology | old photographs
+When must Mina give her answer? | by Friday | by the end of the year | the same evening
+@culture | Shoes that speak for themselves | کفش‌هایی که به تعریف نیاز ندارند
+In the Kurdish areas of Iran, people make a soft white shoe called klash. | در مناطق کردنشین ایران کفش سفید و نرمی به نام کلاش درست می‌کنند.
+In Persian we call this kind of shoe giveh. | در فارسی به این نوع کفش گیوه می‌گوییم.
+The top is made of thread by hand, so your feet stay cool in summer. | رویه‌اش با دست و از نخ بافته می‌شود، برای همین پا در تابستان خنک می‌ماند.
+If you try on a pair, I won't need to persuade you. | اگر یک جفتش را بپوشی، دیگر لازم نیست قانعت کنم.

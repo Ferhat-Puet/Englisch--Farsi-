@@ -1,0 +1,76 @@
+# Numbers and facts | عدد و واقعیت | 📊 | work
+@words
+percentage | درصد | A small *percentage* of customers pay in cash. | درصد کمی از مشتری‌ها نقد پول می‌دهند.
+statistics | آمار | *Statistics* show that people read fewer newspapers now. | آمار نشان می‌دهد مردم حالا کمتر روزنامه می‌خوانند.
+survey | نظرسنجی | We did a *survey* of two hundred families. | از دویست خانواده نظرسنجی کردیم.
+data | داده‌ها، اطلاعات | The *data* shows a clear change since May. | داده‌ها از ماه مه تغییر روشنی را نشان می‌دهند.
+approximately | تقریباً، حدود | The drive from Tehran to Kermanshah takes *approximately* six hours. | راه تهران تا کرمانشاه با ماشین حدود شش ساعت طول می‌کشد.
+roughly | تقریباً، حدوداً | *Roughly* half the class speaks Kurdish at home. | تقریباً نصف کلاس در خانه کردی حرف می‌زنند.
+ballpark figure | رقم حدودی | Just give me a *ballpark figure* for the kitchen. | فقط یک رقم حدودی برای آشپزخانه به من بده.
+a handful of | انگشت‌شماری از، تعداد کمی | Only *a handful of* people came to the meeting. | فقط چند نفر انگشت‌شمار به جلسه آمدند.
+dozens of | ده‌ها | Grandma baked *dozens of* cookies for Nowruz. | مادربزرگ برای نوروز ده‌ها شیرینی پخت.
+calculate | محاسبه کردن، حساب کردن | Can you *calculate* the cost of the new floor? | می‌توانی هزینه‌ی کف جدید را حساب کنی؟
+accurate | دقیق | My grandfather's old watch is still *accurate*. | ساعت قدیمی پدربزرگم هنوز دقیق است.
+fraction | بخش کوچک، کسری از | I bought it for a *fraction* of the original price. | آن را به بخش کوچکی از قیمت اصلی خریدم.
+chart | نمودار | This *chart* compares the last five years. | این نمودار پنج سال اخیر را مقایسه می‌کند.
+trend | روند، گرایش | There's a *trend* toward smaller apartments. | گرایشی به سمت آپارتمان‌های کوچک‌تر وجود دارد.
+minimum | حداقل | You need a *minimum* of three years' experience. | حداقل سه سال سابقه‌ی کار لازم داری.
+maximum | حداکثر | The elevator carries a *maximum* of eight people. | آسانسور حداکثر هشت نفر را می‌برد.
+significant | قابل توجه، چشمگیر | There was a *significant* difference between the two offers. | بین دو پیشنهاد تفاوت چشمگیری بود.
+exceed | بیشتر شدن از، فراتر رفتن از | The cost must not *exceed* our budget. | هزینه نباید از بودجه‌ی ما بیشتر شود.
+one in five | یک نفر از هر پنج نفر | *One in five* people here works from home. | از هر پنج نفر در اینجا یک نفر در خانه کار می‌کند.
+outnumber | از نظر تعداد بیشتر بودن از | At our family lunches, the children *outnumber* the adults. | در ناهارهای خانوادگی ما تعداد بچه‌ها از بزرگ‌ترها بیشتر است.
+@grammar | چقدر و چند تا: most، most of، few، a few
+چهار نکته که عددهایت را حرفه‌ای می‌کند.
+
+۱) `most` + اسم (کلی)، ولی `most of the / my / them` (گروه مشخص):
+`Most people love films.` = بیشتر مردم فیلم دوست دارند.
+`Most of the people here love films.` = بیشتر کسانی که اینجا هستند...
+نگو `most of people` یا `the most people`. این اشتباه از «بیشترِ مردم» می‌آید.
+
+۲) `a few / a little` = چندتایی، کمی (مثبت)؛ `few / little` = خیلی کم، تقریباً هیچ (منفی):
+`I have a few friends here.` = چند تا دوست اینجا دارم.
+`I have few friends here.` = تقریباً دوستی اینجا ندارم.
+
+۳) `few / many` برای شمردنی‌ها؛ `little / much` برای نشمردنی‌ها:
+`few chairs`، `little time`
+
+۴) `each / every` + مفرد: `Every seat is taken.` = همه‌ی صندلی‌ها پر است.
+ولی `both`، `several` و `all` + جمع: `Both rooms are free.` = هر دو اتاق خالی‌اند.
+
+`None of them` یعنی هیچ‌کدامشان، و فعلش مثبت می‌ماند: `None of them came.`
+@drill
+___ people in this street know each other. | Most | Most of | The most of | پیش از اسم کلی، most بدون of و the می‌آید.
+Most ___ my friends live in Kermanshah. | of | from | the | گروه مشخص است (my friends): most of my friends.
+We still have ___ time, so let's drink a tea first. | a little | a few | little | time نشمردنی است و معنی مثبت است: a little.
+Hurry up! We have very ___ time. | little | few | a little | time نشمردنی است؛ very little یعنی خیلی کم.
+Every ___ in the cinema was full. | seat | seats | of seats | بعد از every اسم مفرد می‌آید.
+None of the windows ___ closed. All of them were open. | were | weren't | not | none خودش منفی است، پس فعل مثبت می‌آید.
+Very ___ guests ate the soup, so we threw most of it away. | few | little | much | guests شمردنی است و خیلی کم بوده‌اند: few.
+Both ___ were too expensive. | carpets | carpet | the carpet | بعد از both اسم جمع می‌آید.
+@scene | The numbers speak | عددها حرف می‌زنند
+Grace: Ready? Everything depends on these charts. | حاضری؟ همه‌چیز به این نمودارها بستگی داره.
+Mina: Mr. Bennett, you asked me for numbers, not feelings. Here they are. | آقای بنت، شما از من عدد خواستین، نه احساسات. بفرمایین.
+Mr. Bennett: Go on. | ادامه بده.
+Mina: We did a survey in the neighborhood. Most of the people who answered would go to the Aurora every month. | توی محله نظرسنجی کردیم. بیشتر کسانی که جواب دادن، ماهی یه بار به آئورورا می‌رن.
+Mr. Bennett: How many answered? A handful of friends? | چند نفر جواب دادن؟ چند تا دوست و آشنا؟
+Mina: Roughly six hundred. Dozens of them offered to help for free. | تقریباً ششصد نفر. ده‌ها نفرشون هم گفتن مجانی کمک می‌کنن.
+Mr. Bennett: And the cost? | هزینه‌اش؟
+Mina: Here's a ballpark figure. Restoring it costs a fraction of what a new building does. | این یه رقم حدودیه. مرمتش فقط بخش کوچیکی از هزینه‌ی یه ساختمون نوئه.
+Mr. Bennett: And is that accurate? | حالا این دقیق هم هست؟
+Grace: I calculated it three times. So did the contractor. | من سه بار حسابش کردم. پیمانکار هم همین‌طور.
+Mina: One in five visitors would also eat at a café nearby. It isn't just a cinema. It's a heart. | از هر پنج نفر، یکی به یه کافه‌ی همون دوروبر هم می‌ره. این فقط یه سینما نیست. یه قلبه.
+Mr. Bennett: The data is... significant. I didn't expect that. | داده‌ها... چشمگیره. انتظارش رو نداشتم.
+Mina: So you'll think about it? | پس بهش فکر می‌کنین؟
+Mr. Bennett: Little time is left, Mina. This morning my investors sent someone to city hall. | وقتی نمونده مینا. امروز صبح سرمایه‌گذارهام یکی رو فرستادن شهرداری.
+Mina: The fine print! They told the city the building isn't safe? | اون نوشته‌ی ریز! به شهرداری گفتن ساختمون ایمن نیست؟
+Mr. Bennett: I'm afraid some decisions are no longer mine. | متأسفانه بعضی تصمیم‌ها دیگه دست من نیست.
+@questions
+How many people answered the survey? | about six hundred | about sixty | only a handful
+What do Mina's numbers show? | Restoring the cinema is much cheaper than building something new. | The cinema is too expensive to restore. | The café costs more than the cinema.
+What did the investors do? | They sent someone to city hall. | They bought cinema tickets. | They gave Mina a prize.
+@culture | Mathematics on the wall | ریاضیات روی دیوار
+On many old buildings in Iran, the walls are covered with colorful tiles. | دیوارهای خیلی از بناهای قدیمی ایران با کاشی‌های رنگی پوشیده شده است.
+Look closely, and you'll see stars and other shapes that fit together perfectly. | خوب که نگاه کنی، ستاره‌ها و شکل‌هایی می‌بینی که کاملاً به هم چفت می‌شوند.
+The craftsmen needed accurate geometry, not only a good eye for color. | استادکارها هندسه‌ی دقیق لازم داشتند، نه فقط چشمِ رنگ‌شناس.
+For me, it's proof that numbers can be beautiful. | برای من این نشان می‌دهد که عددها هم می‌توانند زیبا باشند.

@@ -1,0 +1,70 @@
+# Pitching an idea | ارائه‌ی یک ایده | 💡 | work
+@words
+pitch | ارائه دادن، پیشنهاد فروختن | She *pitched* her app to a group of investors. | برنامه‌اش را به گروهی از سرمایه‌گذارها ارائه داد.
+elevator pitch | معرفی کوتاه و سریع ایده | You have thirty seconds, so give me your *elevator pitch*. | سی ثانیه وقت داری، پس ایده‌ات را خیلی خلاصه بگو.
+feasible | شدنی، عملی | Is it *feasible* to finish by Monday? | عملی است که تا دوشنبه تمامش کنیم؟
+viable | ماندگار و عملی، قابل اجرا | Without customers, the business isn't *viable*. | بدون مشتری، این کسب‌وکار دوام نمی‌آورد.
+revenue stream | منبع درآمد | Online courses became our main *revenue stream*. | دوره‌های آنلاین منبع اصلی درآمد ما شدند.
+prototype | نمونه‌ی اولیه | The engineers built a *prototype* out of plastic. | مهندس‌ها نمونه‌ی اولیه‌ای از پلاستیک ساختند.
+game changer | تحول‌آفرین، چیزی که بازی را عوض می‌کند | For our small shop, home delivery was a *game changer*. | برای مغازه‌ی کوچک ما، ارسال به خانه همه‌چیز را عوض کرد.
+buy-in | موافقت و همراهی | We need *buy-in* from the whole team first. | اول باید همراهی کل تیم را به دست بیاوریم.
+skeptical | مردد، دیرباور | My boss was *skeptical* until he saw the numbers. | رئیسم مردد بود تا وقتی که ارقام را دید.
+from the ground up | از صفر، از پایه | They built the company *from the ground up*. | شرکت را از صفر ساختند.
+niche | بازار خاص، حوزه‌ی تخصصی | Farhad found his *niche* selling saffron to restaurants. | فرهاد جای خودش را در فروش زعفران به رستوران‌ها پیدا کرد.
+proof of concept | اثبات عملی ایده | The small test was a *proof of concept* for investors. | آن آزمایش کوچک برای سرمایه‌گذارها اثبات عملی ایده بود.
+arguably | می‌شود گفت، به احتمال زیاد | This is *arguably* the best kebab in town. | می‌شود گفت این بهترین کباب شهر است.
+in all likelihood | به احتمال قوی | *In all likelihood*, prices will rise next year. | به احتمال قوی، سال آینده قیمت‌ها بالا می‌روند.
+bring to the table | آورده داشتن، چیزی برای ارائه داشتن | What skills do you *bring to the table*? | تو چه مهارت‌هایی برای ارائه داری؟
+tap into | بهره گرفتن از، دست یافتن به | The new show *taps into* our love of the eighties. | سریال جدید از عشق ما به دهه‌ی هشتاد بهره می‌گیرد.
+foot traffic | رفت‌وآمد عابران | Shops near the station get more *foot traffic*. | مغازه‌های نزدیک ایستگاه رهگذر بیشتری دارند.
+promising | امیدوارکننده، آینده‌دار | The first results look *promising*. | نتایج اولیه امیدوارکننده به نظر می‌رسند.
+envision | تصور کردن، در ذهن مجسم کردن | I *envision* a school where every child feels safe. | مدرسه‌ای را مجسم می‌کنم که در آن هر بچه‌ای احساس امنیت کند.
+get off the ground | راه افتادن، پا گرفتن | Without her uncle's help, the bakery never *got off the ground*. | بدون کمک عمویش، نانوایی هرگز پا نگرفت.
+@grammar | با احتیاط یا با اطمینان؟
+وقتی ایده‌ای را ارائه می‌دهی، باید بدانی کجا محکم حرف بزنی و کجا نرم.
+نرم (`hedging`):
+`This could increase sales.` (این ممکن است فروش را بالا ببرد.)
+`It seems to be feasible.` (به نظر عملی می‌آید.)
+`Prices are likely to rise.` (احتمال دارد قیمت‌ها بالا بروند.)
+محکم:
+`I'm convinced that it will work.` (مطمئنم جواب می‌دهد.)
+`There is no doubt that people want this.` (شکی نیست که مردم این را می‌خواهند.)
+در فارسی می‌گوییم «احتمال دارد که او بیاید»؛ برای همین خیلی‌ها می‌گویند `He is probably to come` ✗. طبیعی: `He is likely to come.` یا `He'll probably come.` ✓
+دام دیگر: زیاد `maybe` گفتن. در جلسه‌ی کاری `might`، `could` و `likely` حرفه‌ای‌ترند.
+قانون طلایی: درباره‌ی واقعیت محکم باش، درباره‌ی آینده محتاط.
+@drill
+The project is likely ___ six months. | to take | taking | takes | الگو این است: `be likely to` + فعل ساده.
+It seems ___ a good investment. | to be | being | is | بعد از `seem`، شکل `to` + فعل می‌آید.
+There is no doubt ___ people love old cinemas. | that | what | if to | بعد از `there is no doubt` کلمه‌ی `that` می‌آید.
+This ___ well be the best solution. | might | must to | is | `might well` یعنی «به احتمال زیاد» و بعد از آن فعل ساده می‌آید.
+I'm convinced ___ this will work. | that | to | of | قبل از جمله‌ی کامل `that` می‌آید؛ `of` فقط قبل از اسم.
+Costs will ___ go up after Nowruz. | probably | likely to | possible | جای `probably` بین `will` و فعل است.
+We tend ___ the cost of repairs. | to underestimate | underestimating | underestimate | `tend to` + فعل ساده یعنی «معمولاً این‌طوریم که».
+It is ___ that the city will help us. | possible | possibly | possibility | بعد از `it is` صفت می‌آید: `possible`.
+@scene | Thirty Seconds | سی ثانیه
+Grace: Close the door, Mina. Sit down. | در رو ببند، مینا. بشین.
+Mina: Grace, I can explain the newspaper. | گریس، می‌تونم ماجرای روزنامه رو توضیح بدم.
+Grace: I helped you with your numbers quietly. Now our biggest client reads about us in the paper. What would you do in my place? | من بی‌سروصدا توی حساب‌وکتابت کمکت کردم. حالا بزرگ‌ترین مشتریمون داره توی روزنامه درباره‌ی ما می‌خونه. تو جای من بودی چی کار می‌کردی؟
+Mina: In all likelihood, I'd fire me. But first, I'd let me pitch an idea. | به احتمال قوی، خودم رو اخراج می‌کردم. ولی قبلش می‌ذاشتم ایده‌ام رو ارائه بدم.
+Grace: You have thirty seconds. | سی ثانیه وقت داری.
+Mina: The investors don't want just a cinema. So build around it, like the old bazaar in my city: small shops, a café, a warm place in the middle. | سرمایه‌گذارها فقط سینما نمی‌خوان. پس دورش بسازیم، مثل بازار قدیمی شهر من: مغازه‌های کوچیک، یه کافه، یه جای گرم اون وسط.
+Mina: Places like that bring foot traffic. That's arguably worth more than another glass tower. | این‌جور جاها رهگذر میارن. می‌شه گفت این باارزش‌تر از یه برج شیشه‌ای دیگه‌ست.
+Grace: Hmm. And the money? | هوم. و پولش؟
+Mina: Three revenue streams: tickets, rent, and events. Weddings, concerts, school shows. | سه تا منبع درآمد: بلیت، اجاره و مراسم. عروسی، کنسرت، برنامه‌ی مدرسه‌ها.
+Grace: I'm skeptical. It could work, but "could" doesn't convince a man like Bennett. | من مرددم. ممکنه جواب بده، ولی «ممکنه» آدمی مثل بنت رو قانع نمی‌کنه.
+Mina: That's why I need you. You know what it costs to build. | برای همین به شما نیاز دارم. شما می‌دونید ساختن چقدر خرج داره.
+Grace: You're asking me to risk my company for an old cinema? | داری از من می‌خوای شرکتم رو برای یه سینمای قدیمی به خطر بندازم؟
+Mina: I'm asking you to envision it. The lights on, people in the street, and Harbor Studio's name on the plans. | ازتون می‌خوام مجسمش کنید. چراغ‌های روشن، مردم توی خیابون، و اسم هاربر استودیو پای نقشه‌ها.
+Grace: That was longer than thirty seconds. | این بیشتر از سی ثانیه شد.
+Mina: So I'm fired? | پس اخراجم؟
+Grace: No. It's a promising idea, and I hate that. Cancel my afternoon. | نه. ایده‌ی امیدوارکننده‌ایه و این حرصم رو درمیاره. قرارهای بعدازظهرم رو لغو کن.
+Grace: And don't get too excited. In the end, you'll have to pitch this to Mr. Bennett himself. | و زیاد هم ذوق نکن. آخرش باید همین رو به خود آقای بنت ارائه بدی.
+@questions
+What is Mina's idea? | Keep the cinema and build around it | Move the cinema to another street | Build a glass tower
+How does Grace feel about the idea at first? | Doubtful | Delighted | Bored
+What happens to Mina's job? | She keeps it | She is fired | She quits
+@culture | Tea before business | اول چای، بعد کار
+In Iran, a business meeting often starts with tea and small talk. | در ایران جلسه‌ی کاری اغلب با چای و احوال‌پرسی شروع می‌شود.
+You ask about someone's family before you ask about the price. | قبل از این‌که قیمت را بپرسی، حال خانواده‌ی طرف را می‌پرسی.
+Some of my clients here prefer to get straight to the numbers. | بعضی از مشتری‌های من این‌جا ترجیح می‌دهند یک‌راست بروند سر ارقام.
+So I give them the numbers first, and then I offer them tea. | پس من اول ارقام را می‌گویم و بعد چای تعارف می‌کنم.

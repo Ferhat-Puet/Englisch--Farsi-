@@ -1,0 +1,67 @@
+# Bigger numbers, dates, money | عددهای بزرگ‌تر، تاریخ و پول | 🔢 | daily
+@words
+hundred | صد | There are two *hundred* people in this village. | در این روستا دویست نفر زندگی می‌کنند.
+thousand | هزار | The car costs five *thousand* dollars. | این ماشین پنج هزار دلار قیمت دارد.
+million | میلیون | Nearly two *million* people live in this city. | نزدیک دو میلیون نفر در این شهر زندگی می‌کنند.
+first | اول، اولین | Farvardin is the *first* month of the Iranian year. | فروردین اولین ماه سال ایرانی است.
+second | دوم، دومین | Our apartment is on the *second* floor. | آپارتمان ما در طبقه‌ی دوم است.
+third | سوم، سومین | March is the *third* month of the year. | مارس سومین ماه سال است.
+date | تاریخ | What is the *date* today? | امروز چه تاریخی است؟
+birthday | روز تولد | Sara's *birthday* is on May tenth. | تولد سارا دهم ماه مه است.
+anniversary | سالگرد | Today is our tenth wedding *anniversary*. | امروز دهمین سالگرد ازدواج ماست.
+century | قرن | This house is more than a *century* old. | این خانه بیشتر از یک قرن قدمت دارد.
+coin | سکه | There are some *coins* on the haft-sin table. | روی سفره‌ی هفت‌سین چندتا سکه هست.
+salary | حقوق | I get my *salary* on the first of the month. | حقوقم را اول ماه می‌گیرم.
+rent | اجاره | We pay the *rent* every month. | ما هر ماه اجاره می‌دهیم.
+spend | خرج کردن | They *spend* a lot of money on clothes. | آن‌ها پول زیادی خرج لباس می‌کنند.
+save | پس‌انداز کردن | I want to *save* money for a trip to Kermanshah. | می‌خواهم برای سفر به کرمانشاه پول پس‌انداز کنم.
+borrow | قرض گرفتن | Can I *borrow* ten dollars from you? | می‌توانم ده دلار از تو قرض بگیرم؟
+lend | قرض دادن | Can you *lend* me your umbrella? | می‌شود چترت را به من قرض بدهی؟
+percent | درصد | Ten *percent* of one hundred is ten. | ده درصدِ صد می‌شود ده.
+half | نصف، نیم | You eat one *half*, and I eat the other. | یک نصفه را تو بخور، نصفه‌ی دیگر را من.
+twice | دوبار، دو برابر | I call my mother *twice* a week. | من هفته‌ای دوبار به مادرم زنگ می‌زنم.
+@grammar | چندم؟ عددهای ترتیبی و تاریخ
+در فارسی به عدد «ـُم» می‌چسبانیم: پنج، پنجم. انگلیسی معمولاً `-th` می‌گذارد:
+`four` ← `fourth` (چهارم)، `ten` ← `tenth` (دهم)
+
+سه‌تای اول بی‌قاعده‌اند: `first` (اول)، `second` (دوم)، `third` (سوم). این‌ها در عددهای بزرگ هم برمی‌گردند: `twenty-first` = بیست‌ویکم.
+املای این‌ها فرق می‌کند: `fifth`، `ninth`، `twelfth`.
+
+در تاریخ آمریکایی اول ماه می‌آید و بعد روز:
+`May 3` را می‌خوانیم `May third` = سوم ماه مه.
+قبل از تاریخ `on` می‌آید: `on May third`. ولی قبل از ماه یا سالِ تنها `in` می‌آید: `in May`، `in 2010`.
+
+دو اشتباه رایج: نگو `May three`، بگو `May third`. و مواظب `5/3` باش؛ در آمریکا یعنی سوم مه، نه پنجم مارس!
+
+`two hundred` هم s نمی‌گیرد: نه `two hundreds`.
+@drill
+My birthday is on June ___. | second | two | twoth | روزِ ماه را با عدد ترتیبی می‌گوییم: second.
+The meeting is ___ March fifth. | on | in | at | قبل از تاریخ کامل on می‌آید.
+This is her ___ job. Before it, she had no job. | first | one | third | قبلش شغلی نداشت، پس این اولین (first) است.
+The house costs three hundred ___ dollars. | thousand | thousands | thousandth | بعد از عدد، thousand نشانه‌ی جمع نمی‌گیرد.
+We live on the ___ floor. | fifth | five | fiveth | برای طبقه عدد ترتیبی لازم است و املای درستش fifth است.
+Nowruz is ___ March. | in | on | at | برای ماهِ تنها in می‌گوییم.
+Today is the ___ of April. | twenty-third | twenty-three | twenty-threeth | سه در عددهای بزرگ هم third می‌شود: twenty-third.
+December is the ___ month of the year. | twelfth | twelve | twelveth | برای «دوازدهم» می‌گوییم twelfth؛ به املایش دقت کن.
+@scene | The number on the key | عدد روی کلید
+Mina: Jack, can you lend me a lamp? I want to look at this key. | جک، می‌شود یک چراغ به من قرض بدهی؟ می‌خواهم این کلید را نگاه کنم.
+Jack: Sure. Let's clean it first. Look, there is a number under the "A". | حتماً. بیا اول تمیزش کنیم. ببین، زیر «A» یک عدد هست.
+Leo: One, nine, two, four. Is it the price? Two thousand dollars? | یک، نه، دو، چهار. قیمتش است؟ دو هزار دلار؟
+Jack: No, Leo. I think it is a date. The year 1924. | نه لئو. فکر کنم تاریخ است. سال ۱۹۲۴.
+Mina: So the key is a century old! | پس این کلید یک قرن قدمت دارد!
+Leo: Let's sell it and save the money for my birthday! | بیایید بفروشیمش و پولش را برای تولد من پس‌انداز کنیم!
+Mina: When is your birthday? | تولدت کِی است؟
+Leo: On March twenty-first. | بیست‌ویکم مارس.
+Mina: Really? That is around Nowruz, our New Year! You get a coin from me. | واقعاً؟ نزدیک نوروز است، سال نوی ما! یک سکه از من عیدی می‌گیری.
+Jack: And half of my cookie, but we don't sell the key. | و نصف کلوچه‌ی من را، ولی کلید را نمی‌فروشیم.
+Leo: Fine. What is that on the back? A second number? | باشد. پشتش چیست؟ یک عدد دوم؟
+Mina: No, it is a picture. A small sun! | نه، یک نقش است. یک خورشید کوچک!
+@questions
+What does the number 1924 mean? | سالی در گذشته | قیمت کلید | شماره‌ی خانه
+When is Leo's birthday? | بیست‌ویکم مارس | دوازدهم مه | سوم ژوئن
+What is on the back of the key? | یک خورشید کوچک | یک عدد دیگر | اسم یک خیابان
+@culture | A new note for the new year | اسکناس نو برای سال نو
+Our New Year, Nowruz, starts on the first day of spring. | سال نوی ما، نوروز، با اولین روز بهار شروع می‌شود.
+Older people give money to the children. We call it "eidi". | بزرگ‌ترها به بچه‌ها پول می‌دهند. به آن «عیدی» می‌گوییم.
+The bills are often new and clean. | اسکناس‌ها خیلی وقت‌ها نو و تمیزند.
+Some families keep them between the pages of a book. | بعضی خانواده‌ها آن‌ها را لای صفحه‌های یک کتاب می‌گذارند.

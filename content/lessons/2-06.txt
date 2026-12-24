@@ -1,0 +1,72 @@
+# Yesterday | دیروز | 📅 | daily
+@words
+yesterday | دیروز | It was very cold *yesterday*. | دیروز خیلی سرد بود.
+last night | دیشب | Where were you *last night*? | دیشب کجا بودی؟
+the day before yesterday | پریروز | We were in the mountains *the day before yesterday*. | پریروز توی کوه بودیم.
+ago | پیش، قبل | I was in Tehran two years *ago*. | دو سال پیش تهران بودم.
+be born | به دنیا آمدن | My daughter *was born* in April. | دخترم در آوریل به دنیا آمد.
+childhood | کودکی | My *childhood* in Kermanshah was happy and simple. | کودکی من در کرمانشاه شاد و ساده بود.
+alone | تنها | She was *alone* at home all day. | او تمام روز توی خانه تنها بود.
+together | با هم | We were *together* on Yalda night. | شب یلدا همه با هم بودیم.
+crowded | شلوغ | The bus was *crowded* this morning. | امروز صبح اتوبوس شلوغ بود.
+boring | خسته‌کننده، کسل‌کننده | The film was long and *boring*. | فیلم طولانی و کسل‌کننده بود.
+moment | لحظه | It was a beautiful *moment* for all of us. | برای همه‌ی ما لحظه‌ی قشنگی بود.
+party | مهمانی، جشن | There were fifty people at the *party*. | پنجاه نفر توی مهمانی بودند.
+guest | مهمان | Our *guests* were from Iran. | مهمان‌هایمان اهل ایران بودند.
+wedding | عروسی | Shirin's *wedding* was in a big garden. | عروسی شیرین توی یک باغ بزرگ بود.
+surprise | غافلگیری، سورپرایز | The cake was a *surprise* for my mother. | کیک برای مادرم سورپرایز بود.
+memory | خاطره، حافظه | That summer is my best *memory*. | آن تابستان بهترین خاطره‌ی من است.
+terrible | افتضاح، وحشتناک | The food in that hotel was *terrible*. | غذای آن هتل افتضاح بود.
+wonderful | فوق‌العاده، عالی | Thank you for a *wonderful* evening. | بابت این شب فوق‌العاده ممنونم.
+at first | اولش، در ابتدا | *At first* I was shy, but then it was easy. | اولش خجالتی بودم، ولی بعد آسان شد.
+closed | بسته، تعطیل | All the stores were *closed* on Sunday. | یکشنبه همه‌ی فروشگاه‌ها تعطیل بودند.
+@grammar | بودم، بودی، بود: was و were
+گذشته‌ی `am` / `is` / `are` فقط دو شکل دارد؛ از فارسی هم آسان‌تر!
+
+`I` / `he` / `she` / `it` ← `was`
+`you` / `we` / `they` ← `were`
+
+`I was tired.` = خسته بودم.
+`They were at home.` = آن‌ها خانه بودند.
+
+منفی: `wasn't` و `weren't`
+`She wasn't alone.` = او تنها نبود.
+
+سؤال، با جابه‌جایی:
+`Were you at work?` = سر کار بودی؟
+
+«بود» به معنی «وجود داشت» هم می‌شود `there was` (مفرد) یا `there were` (جمع):
+`There were many guests.` = مهمان‌های زیادی بودند.
+
+اشتباه رایج: برای `you` هم `were` لازم است، حتی اگر فقط یک نفر باشد. نگو `You was`، بگو `You were`.
+و یادت باشد «من به دنیا آمدم» می‌شود `I was born`، نه `I born`.
+@drill
+I ___ very tired last night. | was | were | am | گذشته‌ی I am می‌شود I was.
+We ___ at a wedding yesterday. | were | was | are | yesterday یعنی گذشته، و با we می‌گوییم were.
+___ you at home the day before yesterday? | Were | Was | Are | برای you در گذشته همیشه were می‌آید.
+The museum ___ open yesterday, so we went home. | wasn't | weren't | isn't | موزه مفرد است و جمله در گذشته است: wasn't.
+There ___ many guests at the party last night. | were | was | are | guests جمع است و گذشته است، پس there were.
+My mother ___ born in Kermanshah. | was | is | were | «به دنیا آمد» می‌شود was born.
+They ___ alone yesterday. I was with them. | weren't | wasn't | aren't | من کنارشان بودم، پس تنها نبودند؛ they در گذشته با weren't می‌آید.
+Where ___ Farhad an hour ago? | was | were | is | ago یعنی گذشته و فرهاد مفرد است: was.
+@scene | The street was full of light | خیابان پر از نور بود
+Jack: Hi, Mina. Where were you last night? Your windows were dark. | سلام مینا. دیشب کجا بودی؟ پنجره‌هایت تاریک بودند.
+Mina: I was upstairs with Mrs. Finch. It was a surprise! | بالا پیش خانم فینچ بودم. غافلگیر شدم!
+Jack: With Mrs. Finch? She is always alone. | پیش خانم فینچ؟ او که همیشه تنهاست.
+Mina: At first she was very quiet. But the tea was wonderful, like in Kermanshah. | اولش خیلی ساکت بود. ولی چایش عالی بود، مثل چای کرمانشاه.
+Jack: So the evening wasn't boring? | پس شب کسل‌کننده‌ای نبود؟
+Mina: No! She was full of memories. Thirty years ago, this street was crowded every night. | نه! پر از خاطره بود. سی سال پیش این خیابان هر شب شلوغ بود.
+Jack: Crowded? Here? | شلوغ؟ اینجا؟
+Mina: Yes, and all the lamps were on. Then the key was in my hand, and she was so sad. | آره، و همه‌ی چراغ‌ها روشن بودند. بعد کلید توی دستم بود و او خیلی غمگین شد.
+Jack: Was she angry? | عصبانی بود؟
+Mina: No. But a moment later, I was outside and her door was closed. | نه. ولی یک لحظه بعد من بیرون بودم و درِ خانه‌اش بسته بود.
+@questions
+Where was Mina last night? | پیش خانم فینچ | پیش جک | توی کافه
+How was the street thirty years ago? | شلوغ و روشن | تاریک و خالی | بسته و خطرناک
+When was Mrs. Finch suddenly sad? | وقتی کلید توی دست مینا بود | وقتی چای تمام شد | وقتی جک آمد
+@culture | The longest night | بلندترین شب سال
+Yalda is the longest night of the year. | یلدا بلندترین شب سال است.
+When I was a child, we were always at my grandparents' home. | بچه که بودم، همیشه خانه‌ی پدربزرگ و مادربزرگم بودیم.
+There were pomegranates, watermelon and nuts on the table. | روی میز انار و هندوانه و آجیل بود.
+There were old stories and poems by Hafez until late at night. | تا دیروقت قصه‌های قدیمی و شعر حافظ به راه بود.
+Nobody was alone on that night. | آن شب هیچ‌کس تنها نبود.

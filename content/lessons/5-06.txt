@@ -1,0 +1,71 @@
+# Investigations | تحقیق و جست‌وجو | 🔍 | film
+@words
+shady | مشکوک، ناجور | He makes money from some *shady* business. | او از کاری مشکوک پول درمی‌آورد.
+track down | ردِ کسی یا چیزی را پیدا کردن | It took me weeks to *track down* my old classmate. | هفته‌ها طول کشید تا رد هم‌کلاسی قدیمی‌ام را پیدا کنم.
+archive | آرشیو، بایگانی | The newspaper keeps its old photos in an *archive*. | روزنامه عکس‌های قدیمی‌اش را در آرشیو نگه می‌دارد.
+analyze | تحلیل کردن، بررسی کردن | The police are still *analyzing* the phone calls. | پلیس هنوز دارد تماس‌های تلفنی را بررسی می‌کند.
+expose | برملا کردن، رسوا کردن | The reporter wants to *expose* the mayor's lies. | خبرنگار می‌خواهد دروغ‌های شهردار را برملا کند.
+identity | هویت | The singer kept her real *identity* secret. | آن خواننده هویت واقعی‌اش را مخفی نگه داشت.
+disguise | تغییر قیافه، لباس مبدل | The beard and glasses were just a *disguise*. | ریش و عینک فقط برای تغییر قیافه بود.
+examine | معاینه کردن، با دقت بررسی کردن | Shirin *examined* the old carpet under a bright light. | شیرین فرش قدیمی را زیر نور زیاد با دقت بررسی کرد.
+add up | با هم جور درآمدن، منطقی بودن | Something is wrong; his story doesn't *add up*. | یک جای کار می‌لنگد؛ داستانش با هم جور درنمی‌آید.
+hunch | حس ششم، حدس قوی | I have a *hunch* that he is lying. | حسم می‌گوید که دارد دروغ می‌گوید.
+dig into | عمیقاً کندوکاو کردن در | The reporter started to *dig into* the politician's past. | خبرنگار شروع کرد به کندوکاو در گذشته‌ی آن سیاستمدار.
+put two and two together | از روی نشانه‌ها فهمیدن | Sara saw the ring and *put two and two together*. | سارا انگشتر را دید و از روی نشانه‌ها قضیه را فهمید.
+missing piece | تکه‌ی گم‌شده، حلقه‌ی گم‌شده | This letter could be the *missing piece* of the puzzle. | این نامه می‌تواند تکه‌ی گم‌شده‌ی معما باشد.
+in plain sight | جلوی چشم همه | The key was hidden *in plain sight* on the kitchen table. | کلید جلوی چشم همه، روی میز آشپزخانه پنهان بود.
+trail | رد پا، مسیر | The dogs followed the *trail* to the river. | سگ‌ها رد پا را تا رودخانه دنبال کردند.
+confirm | تأیید کردن | Can you *confirm* that you were at home that night? | می‌توانی تأیید کنی که آن شب خانه بودی؟
+handwriting | دست‌خط | I recognized my grandfather's *handwriting* in the old book of Hafez. | دست‌خط پدربزرگم را در کتاب قدیمی حافظ شناختم.
+anonymous | ناشناس، بی‌نام | The police received an *anonymous* phone call. | پلیس یک تماس تلفنی ناشناس دریافت کرد.
+jump to conclusions | زود قضاوت کردن | Don't *jump to conclusions* before you hear his side. | پیش از اینکه حرف او را بشنوی، زود قضاوت نکن.
+piece together | تکه‌تکه کنار هم گذاشتن و سر درآوردن | We slowly *pieced together* the story of the old house. | کم‌کم تکه‌های داستان آن خانه‌ی قدیمی را کنار هم گذاشتیم.
+@grammar | حدس زدن درباره‌ی گذشته: must have و دوستانش
+وقتی درباره‌ی گذشته مثل کارآگاه‌ها نتیجه می‌گیریم، از فعل کمکی `+ have + p.p.` استفاده می‌کنیم. هرچه مطمئن‌تر باشیم، کلمه عوض می‌شود:
+
+`She must have left early.` = حتماً زود رفته. (تقریباً مطمئنم)
+`She may / might / could have left early.` = شاید زود رفته باشد. (ممکن است)
+`She can't / couldn't have left early.` = امکان ندارد زود رفته باشد. (مطمئنم که نه)
+
+در فارسی «باید» هم اجبار را می‌رساند، هم حدس را: «باید رفته باشد». در انگلیسی برای گذشته این‌ها دو شکل جدا دارند:
+`He must have paid.` = حتماً پول داده است.
+`He had to pay.` = مجبور شد پول بدهد.
+
+دو اشتباه رایج:
+۱) نگو `must left` یا `must had left`. بعد از فعل کمکی همیشه `have` ساده می‌آید، حتی برای `he` و `she`.
+۲) برعکسِ `must have` در حدس زدن معمولاً `can't have` است، نه `mustn't have`.
+@drill
+The lights are off. They must ___ to bed. | have gone | had gone | went | حدس درباره‌ی گذشته: must + have + شکل سوم.
+She ___ have written this letter. She couldn't write English then! | can't | must | might | دلیل محکمی داریم که ممکن نیست، پس can't have.
+Farhad isn't answering. He ___ have left his phone at home, but I'm not sure. | might | can't | had to | مطمئن نیستیم، پس might have درست است.
+Somebody must have ___ the photo here on purpose. | left | leave | leaving | بعد از have شکل سوم فعل می‌آید: left.
+Dara must ___ forgotten the tea; I can't find it. | have | has | had | بعد از must همیشه have ساده می‌آید، حتی برای he.
+The ground is wet. It ___ rained last night. | must have | must | had to | نشانه داریم و درباره‌ی گذشته حدس می‌زنیم: must have + شکل سوم.
+He can't have ___ the money; he was with me all day. | taken | took | take | شکل سوم take می‌شود taken.
+We missed the last bus, so we ___ walk home yesterday. | had to | must have | must | اینجا اجبار در گذشته است، نه حدس؛ پس had to.
+@scene | The blue bird | پرنده‌ی آبی
+Leo: OK, Detective Mina. Let's examine the photo again. | خب، کارآگاه مینا. بیا عکس رو دوباره با دقت نگاه کنیم.
+Mina: I've put my sister on speaker. Sahar, can you hear us? | خواهرم رو گذاشتم روی بلندگو. سحر، صدامون رو می‌شنوی؟
+Sahar: Loud and clear. I've dug into the online archives, like you asked. | واضح و بلند. همون‌طور که خواستی، آرشیوهای اینترنتی رو زیرورو کردم.
+Mina: And? Did you find a trace of her? | خب؟ ردی ازش پیدا کردی؟
+Sahar: Nothing after the night of the premiere. The trail ends there. She must have changed her name. | بعد از شب اولین نمایش هیچی. ردش همون‌جا گم می‌شه. حتماً اسمش رو عوض کرده.
+Leo: Or she might have moved to another country! | یا شاید رفته یه کشور دیگه!
+Mina: Let's not jump to conclusions. Look at the window behind them. | زود نتیجه نگیریم. پنجره‌ی پشت سرشون رو ببین.
+Leo: Wait, that's your kitchen window! The photo was taken in this house! | صبر کن، این پنجره‌ی آشپزخونه‌ی توئه! عکس رو توی همین خونه گرفتن!
+Mina: So Eleanor must have known this building. It's starting to add up. | پس النور حتماً این ساختمون رو می‌شناخته. کم‌کم داره با هم جور درمیاد.
+Sahar: What's that in her hand? | اون چیه توی دستش؟
+Mina: A teacup. White, with a little blue bird. | یه فنجون چای. سفید، با یه پرنده‌ی آبیِ کوچیک.
+Leo: Hey! I've seen that cup before! | اِ! من اون فنجون رو قبلاً دیدم!
+Mina: Are you sure, Leo? Where? | مطمئنی لئو؟ کجا؟
+Leo: I don't remember! It's on the tip of my brain. | یادم نمیاد! همین‌جاست، نوک مغزم.
+Sahar: Think hard, little man. That cup could be the missing piece. | خوب فکر کن مرد کوچک. اون فنجون می‌تونه تکه‌ی گم‌شده باشه.
+Mina: And maybe it's been in plain sight this whole time. | و شاید تمام این مدت جلوی چشممون بوده.
+@questions
+Where was the photo taken? | in the house where Mina lives | in Jack's shop | in another country
+What does Leo recognize? | the teacup | the handwriting | the car
+What does Sahar think about Eleanor? | She must have changed her name. | She must have been a doctor. | She can't have been an actress.
+@culture | Reading a carpet | خواندن فرش
+Some Iranian weavers work without any drawing in front of them. | بعضی از بافنده‌های ایرانی بدون هیچ نقشه‌ای کار می‌کنند.
+They keep the pattern in their memory. | نقش را در حافظه‌شان نگه می‌دارند.
+If you examine such a carpet, you may find birds, goats or a tree of life. | اگر چنین فرشی را با دقت نگاه کنی، شاید پرنده، بز یا درخت زندگی پیدا کنی.
+It's a bit like detective work: every small picture is a trace of someone's life. | کمی شبیه کارآگاهی است: هر نقش کوچک ردی از زندگی یک نفر است.

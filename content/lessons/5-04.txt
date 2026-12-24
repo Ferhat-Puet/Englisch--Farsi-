@@ -1,0 +1,71 @@
+# Money and business growth | پول و رشد کسب‌وکار | 📈 | work
+@words
+revenue | درآمد (شرکت) | Our *revenue* was higher this summer than last year. | درآمد ما این تابستان بیشتر از پارسال بود.
+growth | رشد | Shirin is proud of the *growth* of her small company. | شیرین به رشد شرکت کوچکش افتخار می‌کند.
+decline | کاهش یافتن، افت کردن | Sales usually *decline* after the Nowruz holidays. | فروش معمولاً بعد از تعطیلات نوروز کم می‌شود.
+expand | گسترش دادن، گسترش یافتن | The bakery in Kermanshah wants to *expand* into three new cities. | شیرینی‌پزیِ کرمانشاه می‌خواهد کارش را به سه شهر جدید گسترش دهد.
+investor | سرمایه‌گذار | We found an *investor* who believes in our idea. | سرمایه‌گذاری پیدا کردیم که به ایده‌ی ما باور دارد.
+shareholder | سهام‌دار | Every *shareholder* received a letter about the sale. | هر سهام‌دار نامه‌ای درباره‌ی فروش دریافت کرد.
+sharply | به‌شدت، یک‌باره | Oil prices went up *sharply* last week. | قیمت نفت هفته‌ی پیش به‌شدت بالا رفت.
+gradually | به‌تدریج، کم‌کم | Business *gradually* got better after the winter. | کار بعد از زمستان کم‌کم بهتر شد.
+steady | ثابت، یکنواخت | After years of travel, she wanted a *steady* income. | بعد از سال‌ها سفر، درآمد ثابتی می‌خواست.
+funding | بودجه، تأمین مالی | The school lost its *funding* and had to close. | مدرسه بودجه‌اش را از دست داد و مجبور شد تعطیل شود.
+go bankrupt | ورشکست شدن | Many small shops *went bankrupt* that year. | آن سال خیلی از مغازه‌های کوچک ورشکست شدند.
+break even | سربه‌سر شدن (نه سود، نه ضرر) | We need fifty customers a day just to *break even*. | فقط برای اینکه سربه‌سر شویم، روزی پنجاه مشتری لازم داریم.
+forecast | پیش‌بینی | The sales *forecast* for next year looks good. | پیش‌بینی فروش سال آینده خوب به نظر می‌رسد.
+boost | تقویت کردن، بالا بردن | A nice window display can *boost* sales. | ویترین قشنگ می‌تواند فروش را بالا ببرد.
+shrink | کوچک شدن، آب رفتن | The market for printed newspapers continues to *shrink*. | بازار روزنامه‌های چاپی همچنان کوچک‌تر می‌شود.
+double | دو برابر شدن، دو برابر کردن | The price of tea has *doubled* in five years. | قیمت چای در پنج سال دو برابر شده است.
+recession | رکود اقتصادی | He lost his job during the *recession*. | او در دوره‌ی رکود کارش را از دست داد.
+cut costs | هزینه‌ها را کم کردن | We had to *cut costs*, so we moved to a smaller office. | باید هزینه‌ها را کم می‌کردیم، پس به دفتر کوچک‌تری رفتیم.
+startup | شرکت نوپا، استارتاپ | Two students built this *startup* in a garage. | دو دانشجو این شرکت نوپا را در یک گاراژ راه انداختند.
+take over | به دست گرفتن، تصاحب کردن | A bigger company wants to *take over* our business. | شرکت بزرگ‌تری می‌خواهد کسب‌وکار ما را تصاحب کند.
+@grammar | بالا و پایین رفتن اعداد: by یا to؟
+برای توصیف روندها این فعل‌ها را لازم داری: `rise / go up` (بالا رفتن)، `fall / drop / go down` (پایین آمدن).
+گذشته‌ی آن‌ها: `rose` و `fell`.
+
+`by` مقدار تغییر را می‌گوید: `Prices rose by 10%.` = قیمت‌ها ده درصد بالا رفت.
+`to` نقطه‌ی پایان را می‌گوید: `Prices rose to 50 dollars.` = قیمت‌ها به ۵۰ دلار رسید.
+`from … to …` شروع و پایان: `Sales fell from 200 to 150.` = فروش از ۲۰۰ به ۱۵۰ رسید.
+
+در فارسی می‌گوییم «ده درصد بالا رفت» و حرف اضافه‌ای نمی‌آوریم. برای همین خیلی‌ها `by` را با `to` قاطی می‌کنند. دقت کن، چون معنی کاملاً عوض می‌شود!
+
+قید بعد از فعل می‌آید: `Sales fell sharply.` ولی پیش از اسم، صفت لازم است: `a sharp fall`.
+با اسم از `in` استفاده کن: `a rise in prices` = افزایش قیمت‌ها.
+
+یک اشتباه دیگر: `raise` مفعول می‌خواهد (`They raised the rent.`)، اما `rise` نمی‌خواهد (`The rent rose.`).
+@drill
+Rent went up from 800 dollars ___ 900 dollars. | to | by | at | نقطه‌ی پایان با to می‌آید: from … to …
+Rent was 800 dollars and it rose ___ 100 dollars. | by | to | at | صد دلار مقدار تغییر است، پس by.
+Sales ___ sharply last month. | fell | felt | fall | گذشته‌ی fall می‌شود fell؛ felt گذشته‌ی feel است.
+There was a sharp rise ___ prices. | in | by | to | بعد از اسمِ rise، موضوعِ تغییر با in می‌آید.
+Before Nowruz, our sales increased ___. | gradually | gradual | gradualness | بعد از فعل قید لازم است: gradually.
+The owner ___ the rent last year. | raised | rose | risen | جمله مفعول دارد (the rent)، پس raise درست است.
+We had 40 customers and now we have 80, so the number has ___. | doubled | shrunk | declined | از ۴۰ به ۸۰ یعنی دو برابر شدن.
+We saw a ___ fall in revenue. | sharp | sharply | sharpen | پیش از اسمِ fall صفت می‌آید، نه قید.
+@scene | Grace's numbers | عددهای گریس
+Grace: Close the door, Mina. I need to show you something. | در رو ببند مینا. باید یه چیزی نشونت بدم.
+Mina: Are those our numbers? | اینا عددهای ماست؟
+Grace: Our revenue fell by thirty percent last year. | درآمدمون پارسال سی درصد افت کرد.
+Mina: Thirty percent? I thought we were expanding! | سی درصد؟ فکر می‌کردم داریم گسترش پیدا می‌کنیم!
+Grace: So did everyone. I've cut costs, but we barely break even. | همه همین فکر رو می‌کردن. هزینه‌ها رو کم کردم، ولی به‌زور سربه‌سر می‌شیم.
+Mina: And Mr. Bennett? | پس آقای بنت چی؟
+Grace: Half of our work comes from him. Without him, we could go bankrupt by summer. | نصف کارمون از طرف اونه. بدون اون ممکنه تا تابستون ورشکست بشیم.
+Mina: So if I say no to his project... | پس اگه پروژه‌اش رو رد کنم...
+Grace: Four people lose their jobs. I'm not saying this to push you. | چهار نفر کارشون رو از دست می‌دن. این رو نمی‌گم که بهت فشار بیارم.
+Mina: But it's a fact. | ولی واقعیته.
+Grace: There's one more thing. Look at his company's forecast. | یه چیز دیگه هم هست. پیش‌بینیِ شرکت اون رو ببین.
+Mina: Wait. His profits dropped sharply, too. | صبر کن. سود اون هم به‌شدت کم شده.
+Grace: Exactly. His investors want steady growth, and they're getting nervous. | دقیقاً. سرمایه‌گذارهاش رشد ثابت می‌خوان و دارن نگران می‌شن.
+Mina: So he needs Rosewood Plaza as much as we need him. | پس اون به رزوود پلازا همون‌قدر احتیاج داره که ما به اون.
+Grace: More. If this project fails, someone will take over his company. | بیشتر. اگه این پروژه شکست بخوره، یکی شرکتش رو تصاحب می‌کنه.
+Mina: Then he isn't just greedy, Grace. He's scared. | پس اون فقط طمع‌کار نیست، گریس. ترسیده.
+@questions
+What happened to Harbor Studio's revenue last year? | It fell by thirty percent. | It rose by thirty percent. | It stayed the same.
+Why is Mr. Bennett so important for Harbor Studio? | He gives them half of their work. | He owns the office building. | He is Grace's brother.
+What does Mina understand at the end? | Mr. Bennett is afraid of losing his company. | Mr. Bennett wants to buy Harbor Studio. | Grace has already found a new client.
+@culture | The price of patience | قیمت حوصله
+People sometimes ask me why handmade Persian carpets are so expensive. | گاهی از من می‌پرسند چرا فرش دستباف ایرانی این‌قدر گران است.
+I tell them that one carpet can take many months of work. | می‌گویم بافتن یک فرش گاهی ماه‌ها کار می‌برد.
+Every knot is tied by hand, one after another. | هر گره با دست زده می‌شود، یکی پس از دیگری.
+A machine can cut costs, but it can't give a carpet a story. | ماشین می‌تواند هزینه را کم کند، اما نمی‌تواند به فرش داستان بدهد.

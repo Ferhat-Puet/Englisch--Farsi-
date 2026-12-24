@@ -1,0 +1,70 @@
+# Success and failure | موفقیت و شکست | 🏆 | work
+@words
+hurdle | مانع، سد راه | Getting a visa was the first *hurdle*. | گرفتن ویزا اولین مانع بود.
+feat | شاهکار، کار بزرگ | Climbing that mountain in winter is an amazing *feat*. | بالا رفتن از آن کوه در زمستان واقعاً کار بزرگی است.
+triumph | پیروزی بزرگ | The concert was a personal *triumph* for the old singer. | آن کنسرت برای خواننده‌ی پیر پیروزی بزرگی بود.
+downfall | سقوط، نابودی | Greed was the cause of his *downfall*. | طمع باعث سقوطش شد.
+perseverance | پشتکار، استقامت | Learning a language takes *perseverance*. | یاد گرفتن زبان پشتکار می‌خواهد.
+fiasco | افتضاح، شکست کامل | The party was a *fiasco*: no music, no food, no guests. | مهمانی افتضاح بود: نه موسیقی، نه غذا، نه مهمان.
+stepping stone | پله‌ی ترقی، سکوی پرتاب | Her job in Tehran was a *stepping stone* to a bigger career. | کارش در تهران سکوی پرتابی به شغلی بزرگ‌تر بود.
+thrive | شکوفا شدن، رونق گرفتن | Some plants *thrive* without much water. | بعضی گیاهان بدون آب زیاد هم خوب رشد می‌کنند.
+fall short | کم آوردن، به هدف نرسیدن | Sales *fell short* of our goal this month. | فروش این ماه به هدفمان نرسید.
+resilience | تاب‌آوری، سرسختی | After the earthquake, the villagers showed great *resilience*. | روستاییان بعد از زلزله تاب‌آوری زیادی از خود نشان دادند.
+learning curve | روند یادگیری، دوره‌ی جا افتادن | The new system has a steep *learning curve*. | یاد گرفتن سیستم جدید اولش سخت است.
+bounce back | دوباره سر پا شدن | He lost his job but *bounced back* quickly. | کارش را از دست داد، ولی زود سر پا شد.
+against all odds | برخلاف همه‌ی انتظارها | *Against all odds*, the tiny team won the cup. | برخلاف همه‌ی انتظارها، آن تیم کوچک جام را برد.
+approval | تأیید، موافقت | We can't start without the city's *approval*. | بدون موافقت شهرداری نمی‌توانیم شروع کنیم.
+implementation | اجرا، پیاده‌سازی | The idea is good, but the *implementation* will be hard. | ایده خوب است، ولی اجرایش سخت خواهد بود.
+stumbling block | سنگ جلوی پا، مانع | Money was the main *stumbling block*. | مانع اصلی پول بود.
+rise to the occasion | از پس موقعیت سخت برآمدن | The new captain *rose to the occasion* and led them to victory. | کاپیتان تازه از پس کار برآمد و آن‌ها را به پیروزی رساند.
+track record | سابقه، کارنامه | She has an excellent *track record* in sales. | او در فروش کارنامه‌ی درخشانی دارد.
+trial and error | آزمون و خطا | I learned to bake bread by *trial and error*. | نان پختن را با آزمون و خطا یاد گرفتم.
+backfire | نتیجه‌ی معکوس دادن | His plan to scare us *backfired*. | نقشه‌اش برای ترساندن ما نتیجه‌ی معکوس داد.
+@grammar | از فعل به اسم: زبان گزارش و جلسه
+در انگلیسیِ کاری، خیلی وقت‌ها به جای فعل، اسم می‌آید. در فارسی هم رسمی می‌گوییم «تصمیم‌گیری انجام شد».
+`We decided quickly.` ← `Our quick decision saved the project.` (تصمیم سریع ما پروژه را نجات داد.)
+`They approved the plan.` ← `the approval of the plan` (تصویب طرح)
+`Prices grew.` ← `the growth in prices` (رشد قیمت‌ها)
+پسوندهای مهم:
+`-tion / -sion`: `decide → decision`، `implement → implementation`
+`-ment`: `improve → improvement`، `achieve → achievement`
+`-al`: `approve → approval`، `refuse → refusal`
+`-ure`: `fail → failure`
+دقت کن: قید فعل، صفتِ اسم می‌شود: `improve greatly ← a great improvement`.
+اشتباه رایج: فارسی‌زبان‌ها صفت یا فعل را جای اسم می‌گذارند: `I wish you success` ✓ ولی `I wish you successful` ✗.
+زیاده‌روی نکن: یک اسم در جمله قوی است، چهار اسم پشت سر هم خسته‌کننده.
+@drill
+We are waiting for the bank's ___. | decision | decide | decisive | بعد از `'s` اسم لازم داریم: `decision`.
+There has been a great ___ in her English. | improvement | improve | improved | بعد از `a great` اسم می‌آید: `improvement`.
+We wish you every ___ in your new job. | success | succeed | successful | بعد از `every` اسم می‌آید: `success`.
+His ___ to sign the contract surprised us. | refusal | refuse | refused | بعد از `his` اسم می‌آید: `refusal`.
+The ___ of the project took six months. | implementation | implement | implemented | بین `the` و `of` اسم لازم است.
+___ is part of learning, so don't be afraid of it. | Failure | Fail | Failed | فاعل جمله اسم است: `failure`.
+The report shows strong ___ in online sales. | growth | grow | grew | بعد از صفت `strong` اسم می‌آید: `growth`.
+They reacted quickly. Their ___ reaction saved the bazaar. | quick | quickly | quickness | کنار اسم، قید به صفت تبدیل می‌شود: `quick reaction`.
+@scene | Five to Four | پنج به چهار
+Councilwoman: You've had two weeks. Who will present the plan? | دو هفته وقت داشتید. کی طرح رو ارائه می‌ده؟
+Mina: I will. The plan has three phases, a clear budget, and the approval of a film fund in London. | من. این طرح سه مرحله داره، یه بودجه‌ی روشن، و تأیید یه صندوق فیلم توی لندن.
+Councilwoman: Ms. Mina, small cinemas are closing everywhere. Why should this one thrive? | خانم مینا، سینماهای کوچیک همه‌جا دارن تعطیل می‌شن. چرا این یکی باید رونق بگیره؟
+Mina: Because it isn't just a cinema. It's the heart of a street, and I've seen a street like that work for centuries. | چون فقط یه سینما نیست. قلب یه خیابونه، و من خیابونی مثل این رو دیدم که قرن‌ها زنده مونده.
+Councilwoman: And the owner? Mr. Bennett, do you support the demolition? | و مالک؟ آقای بنت، شما از تخریب حمایت می‌کنید؟
+Mr. Bennett: I did. I have a long track record of tearing things down. | می‌کردم. من سابقه‌ی درازی توی خراب کردن دارم.
+Mr. Bennett: Then I found my mother's old cinema tickets, every one of them. I'd like to build something for once. | بعد بلیت‌های قدیمی سینمای مادرم رو پیدا کردم، تک‌تکشون رو. می‌خوام یه بار هم که شده چیزی بسازم.
+Pike: This is a fiasco! My client owns half of that project! | این افتضاحه! نصف اون پروژه مال موکل منه!
+Grace: Your client's man broke into an old lady's home, Mr. Pike. Detective Ross is waiting outside. Do you still want to talk about ownership? | آدم موکل شما وارد خونه‌ی یه خانم مسن شده، آقای پایک. کارآگاه راس بیرون منتظره. هنوز می‌خواید درباره‌ی مالکیت حرف بزنید؟
+Pike: Perhaps my client would consider selling. | شاید موکلم فروش رو در نظر بگیره.
+Councilwoman: Then that hurdle is gone. Those in favor of protecting the Aurora? One, two, three, four… | پس این مانع هم برداشته شد. موافقان حفاظت از آرورا؟ یک، دو، سه، چهار…
+Olivia: Four. It's not enough. | چهار. کافی نیست.
+Councilwoman: Five. I'm voting too. Five to four. The Aurora stays. | پنج. من هم رأی می‌دم. پنج به چهار. آرورا می‌مونه.
+Leo: YES! Against all odds! His plan backfired! | آره! برخلاف همه‌ی انتظارها! نقشه‌اش نتیجه‌ی معکوس داد!
+Grace: You really rose to the occasion, Mina. I want you as my partner. Your name on the door, next to mine. | واقعاً از پسش براومدی، مینا. می‌خوام شریکم بشی. اسمت روی در، کنار اسم من.
+Mina: Grace, I don't know what to say. Oh, a message from Harriet. "Come and work with us in London." | گریس، نمی‌دونم چی بگم. اِ، یه پیام از هریت. «بیا لندن با ما کار کن.»
+@questions
+Why does Mr. Bennett change his mind? | He found something that belonged to his mother | He needs more money | Mr. Pike asked him to
+Who gives the deciding fifth vote? | The councilwoman | Mr. Bennett | Grace
+What two offers does Mina get? | A partnership and a job in London | A house and a car | A film role and a prize
+@culture | A name inside every computer | نامی در دل هر کامپیوتر
+Every phone and computer runs on algorithms. | همه‌ی گوشی‌ها و کامپیوترها با الگوریتم کار می‌کنند.
+The word comes from the name of al-Khwarizmi, a scholar whose name points to Khwarazm in Central Asia. | این کلمه از نام خوارزمی می‌آید؛ دانشمندی که نامش به خوارزم در آسیای میانه اشاره دارد.
+His book on solving equations also gave us the word "algebra." | کتاب او درباره‌ی حل معادله‌ها کلمه‌ی `algebra` (جبر) را هم به ما داد.
+When my computer fails, I tell it to show some respect for its roots. | وقتی کامپیوترم خراب می‌شود، به او می‌گویم کمی به ریشه‌هایش احترام بگذارد.

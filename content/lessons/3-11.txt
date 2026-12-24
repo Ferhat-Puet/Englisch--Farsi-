@@ -1,0 +1,73 @@
+# City life | زندگی شهری | 🏙️ | daily
+@words
+downtown | مرکز شهر | She works in a big office *downtown*. | او در یک اداره‌ی بزرگ در مرکز شهر کار می‌کند.
+suburb | حومه‌ی شهر | They moved to a quiet *suburb* with good schools. | به یک حومه‌ی آرام با مدرسه‌های خوب رفتند.
+crowd | جمعیت، ازدحام | I lost my brother in the *crowd*. | برادرم را در جمعیت گم کردم.
+pedestrian | عابر پیاده | This old bridge is only for *pedestrians*. | این پل قدیمی فقط برای عابران پیاده است.
+sidewalk | پیاده‌رو | Please don't ride your bike on the *sidewalk*. | لطفاً در پیاده‌رو دوچرخه‌سواری نکن.
+crosswalk | خط عابر پیاده | Cars must stop for people at the *crosswalk*. | ماشین‌ها باید پشت خط عابر برای مردم بایستند.
+rush hour | ساعت شلوغی | The trains are always full at *rush hour*. | قطارها در ساعت شلوغی همیشه پر هستند.
+traffic jam | ترافیک، راه‌بندان | We sat in a *traffic jam* for an hour. | یک ساعت توی ترافیک ماندیم.
+commute | رفت‌وآمد (به محل کار) | My daily *commute* takes forty minutes. | رفت‌وآمد روزانه‌ام چهل دقیقه طول می‌کشد.
+parking lot | پارکینگ | The *parking lot* behind the store is free. | پارکینگ پشت فروشگاه رایگان است.
+skyscraper | آسمان‌خراش | From the *skyscraper* you can see the whole city. | از آسمان‌خراش می‌شود تمام شهر را دید.
+construction | ساخت‌وساز | The street is closed because of *construction*. | خیابان به خاطر ساخت‌وساز بسته است.
+resident | ساکن | Every *resident* of the building got a letter. | همه‌ی ساکنان ساختمان یک نامه گرفتند.
+neighborhood | محله | In our *neighborhood*, everybody knew my grandmother. | در محله‌ی ما همه مادربزرگم را می‌شناختند.
+block | چهارراه (فاصله‌ی دو خیابان)، بلوک | The bakery is only one *block* from here. | نانوایی فقط یک چهارراه با اینجا فاصله دارد.
+alley | کوچه | As children, we played soccer in the *alley*. | بچه که بودیم توی کوچه فوتبال بازی می‌کردیم.
+mayor | شهردار | The *mayor* opened the new park on Saturday. | شهردار شنبه پارک جدید را افتتاح کرد.
+tear down | خراب کردن (ساختمان) | They want to *tear down* the old hospital. | می‌خواهند بیمارستان قدیمی را خراب کنند.
+public transportation | حمل‌ونقل عمومی | Farhad goes to work by *public transportation*. | فرهاد با وسایل نقلیه‌ی عمومی سر کار می‌رود.
+square | میدان | The children fed the birds in the town *square*. | بچه‌ها در میدان شهر به پرنده‌ها غذا دادند.
+@grammar | باید، شاید: must، may، might
+`must` دو کار می‌کند:
+۱. اجبار: `You must stop here.` = باید اینجا بایستی.
+۲. حدس مطمئن: `You must be tired.` = حتماً خسته‌ای.
+
+`might` و `may` یعنی «شاید، ممکن است»:
+`It might rain.` = شاید باران ببارد.
+`She may be at work.` = ممکن است سر کار باشد.
+
+این سه کلمه هیچ‌وقت `s`، `to` یا `do` نمی‌گیرند و فعلِ بعدشان ساده است:
+`He musts go` ❌ / `He must to go` ❌. درست: `He must go`.
+`He might comes` ❌. درست: `He might come`.
+
+در فارسی بعد از «باید» و «شاید» می‌گوییم «بروم، بروی، برود»، ولی در انگلیسی فعل برای همه یک شکل دارد.
+
+منفی: `You mustn't park here.` یعنی «نباید پارک کنی» (ممنوع است).
+`He might not come.` = شاید نیاید.
+
+و برای اجازه گرفتنِ مؤدبانه: `May I come in?` = اجازه هست بیایم تو؟
+@drill
+He isn't answering. He ___ be asleep. | might | mights | might to | بعد از might نه s می‌آید و نه to.
+Dara drove for twelve hours! He ___ be tired. | must | can't | mustn't | حدس مطمئن: must be.
+It ___ rain later, I'm not sure. | might | must to | is might | «شاید» = might + فعل ساده.
+You ___ park here. It's not allowed. | mustn't | don't must | not must | منفیِ must می‌شود mustn't.
+All cars ___ stop at a red light. | must | must to | musts | بعد از must فعل ساده می‌آید، بدون to.
+The story ___ be true, but nobody knows. | may | may to | mays | «ممکن است» = may + فعل ساده.
+___ I come in, please? | May | Am | Do | برای اجازه گرفتن: May I.
+She might ___ late tonight. | be | is | to be | بعد از might شکل ساده‌ی فعل می‌آید: be.
+@scene | Orange Marks | علامت‌های نارنجی
+Leo: Mom! There are two men on the sidewalk. They're measuring the street! | مامان! دو تا مرد توی پیاده‌رو هستند. دارند خیابان را اندازه می‌گیرند!
+Olivia: They must be Mr. Bennett's people. | حتماً آدم‌های آقای بنت هستند.
+Jack: They put orange marks on every door on this block. | روی همه‌ی درهای این تکه از خیابان علامت نارنجی زده‌اند.
+Olivia: And every resident got this letter. "Construction might begin next year." | و همه‌ی ساکنان این نامه را گرفته‌اند. «ساخت‌وساز ممکن است سال آینده شروع شود.»
+Mina: It also says, "We may tear down numbers 8 to 16." | این را هم نوشته: «ممکن است شماره‌های ۸ تا ۱۶ را خراب کنیم.»
+Leo: That's the café, our house and the Aurora! | یعنی کافه، خانه‌ی ما و آرورا!
+Mina: In Kermanshah, my old neighborhood had narrow alleys. Every house had a story. | در کرمانشاه محله‌ی قدیمی‌ام کوچه‌های باریکی داشت. هر خانه‌ای قصه‌ای داشت.
+Jack: This street has stories, too. They don't want a neighborhood. They want a parking lot. | این خیابان هم قصه دارد. آن‌ها محله نمی‌خواهند. پارکینگ می‌خواهند.
+Mrs. Finch: They mustn't touch the cinema. | نباید به سینما دست بزنند.
+Mina: Mrs. Finch! You must be cold out here. May I bring you some tea? | خانم فینچ! حتماً این بیرون سردتان است. اجازه هست برایتان چای بیاورم؟
+Mrs. Finch: I don't need tea, dear. I need them to stay away from that door. | چای لازم ندارم، عزیزم. لازم است از آن در دور بمانند.
+Olivia: But Mrs. Finch, you never come out in the daytime. Why today? | ولی خانم فینچ، شما که هیچ‌وقت روزها بیرون نمی‌آیید. چرا امروز؟
+Mrs. Finch: Because I heard the projector last night. | چون دیشب صدای پروژکتور را شنیدم.
+@questions
+What did the men put on the doors? | orange marks | new locks | letters from Jack
+What might happen to numbers 8 to 16? | They might be torn down. | They might become schools. | They might be painted blue.
+What did Mrs. Finch hear last night? | the projector | a car accident | Leo's music
+@culture | A Square Like a Living Room | میدانی مثل اتاق پذیرایی
+If you visit Isfahan, you must see Naqsh-e Jahan Square. | اگر به اصفهان بروی، حتماً باید میدان نقش جهان را ببینی.
+There is a palace on one side, two famous mosques, and a long bazaar around it. | یک طرفش کاخ است، دو مسجد معروف دارد و دور تا دورش بازار است.
+In the evening it gets crowded, but nobody is in a hurry. | عصرها شلوغ می‌شود، ولی کسی عجله ندارد.
+Families bring tea and a blanket, and you might get invited to sit down. | خانواده‌ها چای و زیرانداز می‌آورند و شاید تو را هم دعوت کنند بنشینی.

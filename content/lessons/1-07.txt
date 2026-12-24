@@ -1,0 +1,70 @@
+# Food and drink | خوردنی و نوشیدنی | 🍎 | daily
+@words
+food | غذا | Persian *food* is very good. | غذای ایرانی خیلی خوب است.
+water | آب | A glass of *water*, please. | یک لیوان آب، لطفاً.
+tea | چای | Mrs. Finch drinks *tea* every afternoon. | خانم فینچ هر روز بعدازظهر چای می‌خورد.
+coffee | قهوه | Olivia makes *coffee* in her café. | اولیویا در کافه‌اش قهوه درست می‌کند.
+milk | شیر | The baby drinks warm *milk*. | نوزاد شیر گرم می‌خورد.
+juice | آب‌میوه | I drink orange *juice* in the morning. | صبح‌ها آب پرتقال می‌خورم.
+bread | نان | I eat *bread* and cheese for breakfast. | برای صبحانه نان و پنیر می‌خورم.
+cheese | پنیر | Bread, *cheese* and tea are a Persian breakfast. | نان و پنیر و چای یک صبحانه‌ی ایرانی است.
+egg | تخم‌مرغ | I want one *egg* for breakfast. | برای صبحانه یک تخم‌مرغ می‌خواهم.
+rice | برنج | My mother makes *rice* with chicken. | مادرم برنج با مرغ درست می‌کند.
+chicken | مرغ | I don't like meat, but I like *chicken*. | گوشت دوست ندارم، ولی مرغ دوست دارم.
+meat | گوشت | My sister doesn't eat *meat* or fish. | خواهرم گوشت و ماهی نمی‌خورد.
+fish | ماهی | *Fish* live in water. | ماهی‌ها در آب زندگی می‌کنند.
+apple | سیب | An *apple* is a fruit. | سیب میوه است.
+fruit | میوه | Apples and oranges are *fruit*. | سیب و پرتقال میوه‌اند.
+vegetable | سبزی، سبزیجات | Eat your *vegetables*, Leo! | سبزیجاتت را بخور، لئو!
+sugar | شکر، قند | I drink my tea with *sugar*. | چایم را با شکر می‌خورم.
+like | دوست داشتن، خوش آمدن | I *like* tea, but I don't like coffee. | چای دوست دارم، ولی قهوه دوست ندارم.
+eat | خوردن | We *eat* dinner at eight. | ما ساعت هشت شام می‌خوریم.
+drink | نوشیدن، نوشیدنی | I *drink* two cups of coffee every morning. | هر روز صبح دو فنجان قهوه می‌خورم.
+@grammar | دوست دارم، دوست ندارم: I like / I don't like
+برای گفتن «دوست دارم» بگو `I like` و بعد اسم آن چیز را بیاور:
+`I like tea.` یعنی «چای دوست دارم.»
+
+برای منفی، `don't` را قبل از فعل بگذار:
+`I don't like coffee.` یعنی «قهوه دوست ندارم.»
+
+اشتباه رایج ما: `I no like coffee` یا `I not like coffee`. هر دو غلط است. در فارسی یک «نـ» به فعل می‌چسبد، ولی در انگلیسی کلمه‌ی `don't` لازم داری.
+
+مفعول بعد از فعل می‌آید، نه قبل از آن:
+`I like cheese.` نه `I cheese like.`
+
+چیزهای قابل شمارش را به طور کلی، جمع بگو:
+`I like apples.` یعنی «سیب دوست دارم.»
+ولی `rice` و `water` و `milk` جمع بسته نمی‌شوند:
+`I like rice.` یعنی «برنج دوست دارم.»
+
+سؤال: `Do you like tea?` یعنی «چای دوست داری؟»
+جواب: `Yes, I do.` یا `No, I don't.`
+@drill
+I ___ like coffee. | don't | no | not | منفیِ like با don't ساخته می‌شود.
+___ you like tea? | Do | Are | Is | سؤال با فعل like با Do شروع می‌شود.
+I ___. | like cheese | cheese like | am like cheese | فعل قبل از مفعول می‌آید و am لازم نیست.
+I like ___. | apples | a apple | apple | برای علاقه‌ی کلی، اسم قابل شمارش جمع می‌شود.
+Do you like Persian food? – Yes, I ___. | do | like do | am | جواب کوتاه با do است: Yes, I do.
+Do you like meat? – No, I ___. | don't | not | am not | جواب کوتاه منفی: No, I don't.
+I don't ___ sugar in my tea. | like | likes | liking | بعد از don't فعل ساده می‌آید.
+We like ___. | rice | rices | a rice | کلمه‌ی rice غیرقابل شمارش است: نه s می‌گیرد، نه a.
+@scene | Tea with Mrs. Finch | چای با خانم فینچ
+Mina: Hello, Mrs. Finch. I am Mina. This is your cup. | سلام خانم فینچ. من مینا هستم. این فنجون شماست.
+Mrs. Finch: Ah, my cup. Do you like tea? | آه، فنجونم. چای دوست داری؟
+Mina: I love tea! Thank you for the tea. | عاشق چای‌ام! ممنون بابت چای.
+Mrs. Finch: Good. Young people only drink coffee. | خوبه. جوون‌ها فقط قهوه می‌خورن.
+Mina: I don't like coffee. In Iran, we drink tea with sugar. | من قهوه دوست ندارم. ما در ایران چای رو با قند می‌خوریم.
+Mrs. Finch: Tea with sugar! And what do you eat? | چای با قند! و چی می‌خورید؟
+Mina: Rice and meat, bread and cheese. My grandmother's food is the best! | برنج و گوشت، نون و پنیر. غذای مادربزرگم بهترینه!
+Mrs. Finch: I like you, Mina. But don't eat in your kitchen at night. | ازت خوشم میاد، مینا. ولی شب‌ها توی آشپزخونه‌ات چیزی نخور.
+Mina: In my kitchen? Why? | توی آشپزخونه‌ام؟ چرا؟
+Mrs. Finch: Good night, dear. | شب بخیر، عزیزم.
+@questions
+مینا چه چیزی دوست ندارد؟ | قهوه | چای | میوه
+به گفته‌ی مینا، در ایران چای را با چه می‌خورند؟ | با قند | با شیر | با پنیر
+خانم فینچ درباره‌ی شب چه می‌گوید؟ | در آشپزخانه چیزی نخور | در را باز نکن | قهوه نخور
+@culture | Food from Kermanshah | غذاهای کرمانشاه
+Do you like Persian food? Try the food of my city! | غذای ایرانی دوست داری؟ غذاهای شهر مرا امتحان کن!
+Dandeh kabab is meat with the bone, cooked over a fire. | دنده‌کباب گوشت با استخوان است که روی آتش می‌پزد.
+Khoresh-e khalal has meat and thin pieces of almond. | خورش خلال گوشت و خلال بادام دارد.
+We eat it with rice. I love it! | آن را با برنج می‌خوریم. من عاشقش هستم!

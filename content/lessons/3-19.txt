@@ -1,0 +1,72 @@
+# Everyday phrasal verbs II | فعل‌های چندکلمه‌ای ۲ | 🧩 | film
+@words
+figure out | سر درآوردن از، فهمیدن | I can't *figure out* how this door opens. | سر درنمی‌آورم این در چطور باز می‌شود.
+clean up | تمیز و مرتب کردن | Guests are coming, so help me *clean up* the living room. | مهمان می‌آید، پس کمکم کن پذیرایی را مرتب کنم.
+put away | سر جایش گذاشتن، جمع کردن | *Put away* your phone, we're having dinner. | گوشی‌ات را بگذار کنار، داریم شام می‌خوریم.
+call off | لغو کردن | They had to *call off* the picnic because of the rain. | به خاطر باران مجبور شدند پیک‌نیک را لغو کنند.
+bring up | مطرح کردن، پیش کشیدن | Please don't *bring up* politics at dinner. | لطفاً سر شام بحث سیاست را پیش نکش.
+point out | اشاره کردن به، گوشزد کردن | She *pointed out* a mistake in the invoice. | او به اشتباهی در فاکتور اشاره کرد.
+set up | راه انداختن، برپا کردن | We *set up* the haft-sin table together. | سفره‌ی هفت‌سین را با هم چیدیم.
+take apart | از هم باز کردن، پیاده کردن | He likes to *take apart* old radios. | دوست دارد رادیوهای قدیمی را از هم باز کند.
+put together | سر هم کردن | It took us three hours to *put together* the bed. | سر هم کردن تخت سه ساعت طول کشید.
+hand over | تحویل دادن | He *handed over* the keys and left. | کلیدها را تحویل داد و رفت.
+drop off | رساندن، پیاده کردن | I *drop off* my son at school at eight. | ساعت هشت پسرم را به مدرسه می‌رسانم.
+turn down | رد کردن، کم کردن (صدا) | Why did you *turn down* such a good job? | چرا کار به این خوبی را رد کردی؟
+let down | ناامید کردن، تنها گذاشتن | I don't want to *let down* my parents. | نمی‌خواهم پدر و مادرم را ناامید کنم.
+fill out | پر کردن (فرم) | Please *fill out* this form with a blue pen. | لطفاً این فرم را با خودکار آبی پر کنید.
+cross out | خط زدن | *Cross out* the wrong answer and try again. | جواب غلط را خط بزن و دوباره امتحان کن.
+look up | پیدا کردن (در لغت‌نامه یا اینترنت) | I *look up* new words on my phone. | کلمه‌های جدید را با گوشی‌ام پیدا می‌کنم.
+put off | عقب انداختن، پشت گوش انداختن | He always *puts off* going to the dentist. | همیشه دندان‌پزشکی رفتن را پشت گوش می‌اندازد.
+think over | خوب فکر کردن درباره‌ی | Take a day to *think over* our offer. | یک روز وقت بگذار و به پیشنهادمان خوب فکر کن.
+plug in | به برق زدن | Did you *plug in* the lamp? | چراغ را به برق زدی؟
+pay back | پس دادن (پول) | Farhad promised to *pay back* the money by Nowruz. | فرهاد قول داد پول را تا نوروز پس بدهد.
+@grammar | دور بینداز یا بیندازش دور؟
+بعضی فعل‌های دوکلمه‌ای جداشدنی‌اند. مفعول می‌تواند بعد از هر دو کلمه یا وسطشان بیاید:
+`Throw away the box.` = `Throw the box away.` = جعبه را دور بینداز.
+
+ولی اگر مفعول ضمیر باشد (`it, them, me, him`)، حتماً وسط می‌آید:
+`Throw it away.` ✅
+`Throw away it.` ❌
+
+`Turn it down, please.` = لطفاً کمش کن.
+`Write them down.` = یادداشتشان کن.
+`Don't let me down.` = ناامیدم نکن.
+
+این اشتباه رایج ماست، چون در فارسی ضمیر به آخر می‌چسبد: «دور انداختمش». پس `it` را هم آخر می‌گذاریم. در انگلیسی یادت باشد: ضمیر، وسطِ ساندویچ!
+
+همه‌ی فعل‌ها جدا نمی‌شوند. مثلاً `look for`، `count on` و `look into` همیشه کنار هم می‌مانند:
+`I'm looking for it.` ✅ / `I'm looking it for.` ❌
+
+هر فعل جدید را با `it` تمرین کن: `figure it out, put it off, plug it in`.
+@drill
+The music is too loud. Please ___. | turn it down | turn down it | it turn down | ضمیر it وسط می‌آید: turn it down.
+Don't throw ___! It's my favorite old cup. | it away | away it | it from away | ضمیر وسط می‌آید: throw it away.
+I don't know this word. I'll ___ on my phone. | look it up | look up it | look it upon | ضمیر وسط می‌آید: look it up.
+They ___ because of the snow. | called off the wedding | called of the wedding | called it off the wedding | فعل call off است و it کنار مفعول اصلی تکرار نمی‌شود.
+Here are the forms. Please ___. | fill them out | fill out them | fill out they | ضمیر them وسط می‌آید.
+Sara lent me ten dollars. I must ___ tomorrow. | pay her back | pay back her | pay she back | ضمیر her وسط می‌آید.
+Your shoes are everywhere! Put ___. | them away | away them | they away | ضمیر them وسط می‌آید: put them away.
+I can't find my keys. Can you help me ___? | look for them | look them for | look for they | فعل look for جدا نمی‌شود.
+@scene | Under the Mountain | زیر کوه
+Jack: With one arm, I can't put this projector together. Don't let me down, you two! | با یک دست نمی‌توانم این پروژکتور را سر هم کنم. شما دو تا ناامیدم نکنید!
+Leo: First we take it apart! Is it plugged in? | اول از هم بازش می‌کنیم! به برق است؟
+Mina: No. Wait, don't throw that lid away. There's something inside it. | نه. صبر کن، آن در قوطی را دور نینداز. تویش چیزی نوشته.
+Leo: It's a sentence! "The light sleeps under Farhad's mountain." | یک جمله است! «نور زیر کوه فرهاد خوابیده.»
+Jack: I've never figured that out. I always thought it was only a line from the film. | هیچ‌وقت ازش سر درنیاوردم. همیشه فکر می‌کردم فقط جمله‌ای از فیلم است.
+Mina: Farhad's mountain is Bisotun! I grew up with it. I can draw it with my eyes closed. | کوه فرهاد بیستون است! من با آن بزرگ شدم. چشم‌بسته هم می‌توانم بکشمش.
+Leo: Draw it for us! | برایمان بکشش!
+Mina: Like this. Steep like a wall, with a sharp top, and... Look at the metal plate on the projector! | این‌جوری. مثل دیوار صاف بالا می‌رود، نوکش تیز است و... صفحه‌ی فلزی روی پروژکتور را ببینید!
+Jack: I'd like to point out that those are only scratches. | باید بگویم که آن‌ها فقط خط و خش است.
+Mina: No, it's the same mountain. Leo, hand over the screwdriver. I'm taking this plate off. | نه، همان کوه است. لئو، پیچ‌گوشتی را بده. دارم این صفحه را برمی‌دارم.
+Leo: There's an envelope under it! | زیرش یک پاکت هست!
+Jack: Maybe we should put this off until tomorrow. | شاید بهتر است بگذاریمش برای فردا.
+Mina: Put it off? Jack, your hand is shaking. | برای فردا؟ جک، دستت دارد می‌لرزد.
+@questions
+Why does Jack need help with the projector? | He can only use one arm. | He has lost his tools. | He is afraid of the dark.
+How does Mina solve the riddle? | She knows the shape of Bisotun. | She calls her grandmother. | She finds a map in a book.
+What is under the metal plate? | an envelope | a key | the last reel
+@culture | Roofs Like Stairs | پشت‌بام‌هایی مثل پله
+In the Kurdish mountains of Hawraman, people figured out a smart way to build. | در کوه‌های کردنشین هورامان، مردم راه هوشمندانه‌ای برای خانه‌سازی پیدا کردند.
+They set up their stone villages on the side of the mountain, like stairs. | روستاهای سنگی‌شان را مثل پله روی دامنه‌ی کوه بنا کردند.
+The roof of one house is the yard of the house above it. | پشت‌بام هر خانه حیاط خانه‌ی بالایی است.
+So if you drop something off your balcony, your neighbor can hand it back. | پس اگر چیزی از ایوانت بیفتد، همسایه می‌تواند پسش بدهد.

@@ -1,0 +1,76 @@
+# Time | زمان | ⏳ | daily
+@words
+era | دوران، عصر | These photos are from another *era*. | این عکس‌ها مال دوران دیگری است.
+meanwhile | در همین حین | I'll make the tea. *Meanwhile*, you can cut the cake. | من چای درست می‌کنم. در همین حین تو می‌توانی کیک را ببری.
+for the time being | فعلاً، عجالتاً | You can sleep in my room *for the time being*. | فعلاً می‌توانی در اتاق من بخوابی.
+timeless | ماندگار، همیشه تازه | The songs my mother sings are *timeless*. | ترانه‌هایی که مادرم می‌خواند همیشه تازه‌اند.
+countdown | شمارش معکوس | The *countdown* to Nowruz has started. | شمارش معکوس تا نوروز شروع شده است.
+run out of time | وقت کم آوردن | I *ran out of time* and left two questions blank. | وقت کم آوردم و دو سؤال را خالی گذاشتم.
+in no time | در یک چشم به هم زدن، خیلی زود | Take this medicine and you'll be fine *in no time*. | این دارو را بخور، خیلی زود خوب می‌شوی.
+kill time | وقت را گذراندن، وقت‌کشی کردن | We played cards to *kill time* at the airport. | در فرودگاه برای گذراندن وقت ورق بازی کردیم.
+ahead of schedule | جلوتر از برنامه | The builders finished two weeks *ahead of schedule*. | کارگرها دو هفته جلوتر از برنامه تمام کردند.
+overnight | یک‌شبه | Nobody becomes a star *overnight*. | هیچ‌کس یک‌شبه ستاره نمی‌شود.
+at the last minute | در لحظه‌ی آخر | They changed the plan *at the last minute*. | در لحظه‌ی آخر برنامه را عوض کردند.
+for good | برای همیشه | Shirin left the city *for good*. | شیرین برای همیشه از شهر رفت.
+once in a while | هر از گاهی | We still meet for lunch *once in a while*. | هنوز هر از گاهی برای ناهار همدیگر را می‌بینیم.
+procrastinate | امروز و فردا کردن، پشت گوش انداختن | I always *procrastinate* when I have to clean the oven. | هر وقت باید فر را تمیز کنم، امروز و فردا می‌کنم.
+lifetime | طول عمر، یک عمر | It was the trip of a *lifetime*. | سفری بود که آدم یک بار در عمرش می‌رود.
+in the meantime | در این فاصله | Your car will be ready at six. *In the meantime*, take mine. | ماشینت ساعت شش حاضر است. در این فاصله مال من را بردار.
+time flies | زمان مثل باد می‌گذرد | *Time flies* when you're having fun. | وقتی خوش می‌گذرد، زمان مثل باد می‌رود.
+any minute now | همین الان‌ها، هر لحظه ممکن است | The guests will be here *any minute now*. | مهمان‌ها همین الان‌هاست که برسند.
+the other day | چند روز پیش | I saw your cousin in the bazaar *the other day*. | چند روز پیش پسرخاله‌ات را در بازار دیدم.
+around the clock | شبانه‌روز | The nurses work *around the clock*. | پرستارها شبانه‌روز کار می‌کنند.
+@grammar | تا آن وقت: by، until و آینده‌ی کامل
+«تا» در فارسی یک کلمه است، در انگلیسی دو تا!
+
+`until` = کاری تا آن لحظه ادامه دارد:
+`I'll wait until six.` = تا ساعت شش منتظر می‌مانم.
+
+`by` = کاری حداکثر تا آن لحظه انجام می‌شود:
+`I'll finish by six.` = تا ساعت شش تمامش می‌کنم. (شاید زودتر)
+
+`by the time` + جمله = تا وقتی که:
+`By the time you arrive, dinner will be ready.` = تا تو برسی، شام حاضر است.
+بعد از `by the time` برای آینده زمان حال می‌آید، نه `will`.
+
+آینده‌ی کامل، `will have + p.p.`: کاری که تا لحظه‌ای در آینده تمام شده است:
+`By Friday, I will have read the book.` = تا جمعه کتاب را خوانده‌ام.
+
+در گذشته هم همین‌طور، ولی با `had`:
+`By the time we arrived, the film had started.` = تا رسیدیم، فیلم شروع شده بود.
+
+اشتباه رایج فارسی‌زبان‌ها: `Send it until Friday`. فرستادن یک لحظه است، پس بگو `Send it by Friday`.
+@drill
+Please send me the file ___ Friday at the latest. | by | until | since | حداکثر تا جمعه انجام می‌شود، پس by.
+The shop is open ___ nine o'clock. | until | by | by the time | باز بودن تا ساعت نه ادامه دارد، پس until.
+By the time you ___, the tea will be ready. | arrive | will arrive | arriving | بعد از by the time برای آینده زمان حال می‌آید.
+By next June, we ___ the house. | will have finished | have finished | finished | کاری که تا لحظه‌ای در آینده تمام می‌شود: will have + p.p.
+By the time the police came, the thief ___. | had escaped | will have escaped | escapes | در گذشته، کار زودتر با had + p.p. می‌آید.
+I'll stay here ___ my mother comes back from Kermanshah. | until | by | during | ماندن ادامه دارد تا او برگردد: until.
+Will you ___ eaten by eight? | have | had | be | در سؤال آینده‌ی کامل: Will you have + p.p.
+By Nowruz, Sara will have ___ ten new songs. | learned | learn | learning | بعد از will have شکل سوم فعل می‌آید.
+@scene | Three weeks | سه هفته
+Mina: Three weeks, Sahar! By the time I finish the plan, I'll have forgotten how to sleep. | سه هفته، سحر! تا این طرح رو تموم کنم، خوابیدن یادم رفته.
+Sahar: Breathe. What do you need to have by the end? | نفس بکش. آخرش باید چی داشته باشی؟
+Mina: Numbers, drawings, and a story that touches people. | عدد و رقم، نقشه، و داستانی که به دل مردم بشینه.
+Sahar: You already have the story. Shirin and Farhad are timeless. | داستانش رو که داری. شیرین و فرهاد هیچ‌وقت کهنه نمی‌شن.
+Mina: Eleanor doesn't want anyone to know. Not yet. | النور نمی‌خواد کسی بدونه. فعلاً نه.
+Sahar: Then work on the drawings in the meantime. Grandma never finished a carpet overnight. | پس در این فاصله روی نقشه‌ها کار کن. مادربزرگ هیچ فرشی رو یک‌شبه تموم نکرد.
+Mina: No. She worked around the clock before Nowruz and then said, "Time flies!" | نه. پیش از نوروز شبانه‌روز کار می‌کرد، بعد می‌گفت: «زمان چه زود می‌گذره!»
+Sahar: Have you talked to Jack? | با جک حرف زدی؟
+Mina: Not yet. I keep procrastinating. | هنوز نه. هی امروز و فردا می‌کنم.
+Sahar: Mina! You'll run out of time there, too. | مینا! اونجا هم وقت کم میاری ها.
+Mina: The other day I saw him on a ladder. He was cleaning a street lamp. | چند روز پیش دیدمش بالای نردبون. داشت یه چراغ خیابون رو تمیز می‌کرد.
+Sahar: Which one? | کدومش رو؟
+Mina: The one in front of my window. It's the only lamp that works once in a while. | اونی که جلوی پنجره‌ی منه. تنها چراغیه که هر از گاهی روشن می‌شه.
+Sahar: And who do you think has been fixing it for you all this time? | فکر می‌کنی تمام این مدت کی داشته برات درستش می‌کرده؟
+Mina: Oh... I have to go. Right now! | وای... من باید برم. همین الان!
+@questions
+What does Mina keep putting off? | talking to Jack | calling her sister | paying the rent
+What did Mina see Jack do? | clean a street lamp | paint her window | carry a carpet
+Why can't Mina use Eleanor's story yet? | Eleanor doesn't want anyone to know. | Nobody believes the story. | Mr. Bennett has forbidden it.
+@culture | From sour to sweet | از غوره تا حلوا
+We have an old saying about patience and unripe grapes. | ما ضرب‌المثلی قدیمی درباره‌ی صبر و غوره داریم.
+"If you are patient, you can make halva from sour grapes." | «گر صبر کنی، ز غوره حلوا سازی.»
+Halva is a soft, sweet dessert, so that takes some time! | حلوا دسری نرم و شیرین است، پس این کار کمی زمان می‌برد!
+In English, people say, "Good things come to those who wait." | در انگلیسی می‌گویند: «چیزهای خوب نصیب کسانی می‌شود که صبر می‌کنند.»

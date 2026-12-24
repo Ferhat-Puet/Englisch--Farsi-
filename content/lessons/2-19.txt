@@ -1,0 +1,70 @@
+# Everyday phrasal verbs I | فعل‌های دوتکه‌ای روزمره ۱ | 🧩 | film
+@words
+look for | دنبال … گشتن | I'm *looking for* my glasses. | دارم دنبال عینکم می‌گردم.
+find out | فهمیدن، پی بردن | How did you *find out* about the party? | چطور از مهمانی باخبر شدی؟
+turn on | روشن کردن | *Turn on* the light, please. It's dark. | لطفاً چراغ را روشن کن. تاریک است.
+turn off | خاموش کردن | Don't forget to *turn off* the oven. | یادت نرود فر را خاموش کنی.
+pick up | برداشتن، دنبال کسی رفتن | Farhad *picked up* the coin from the floor. | فرهاد سکه را از روی زمین برداشت.
+slow down | آهسته‌تر رفتن، سرعت کم کردن | *Slow down*! There are children on the street. | آهسته‌تر! توی خیابان بچه هست.
+watch out | مواظب بودن | *Watch out*! The samovar is very hot. | مواظب باش! سماور خیلی داغ است.
+give up | تسلیم شدن، دست کشیدن | Don't *give up*! You can do it. | تسلیم نشو! از پسش برمی‌آیی.
+come back | برگشتن | She *came back* from Kermanshah last night. | او دیشب از کرمانشاه برگشت.
+go away | دور شدن، رفتن | *Go away* and leave me alone! | برو و مرا تنها بگذار!
+look after | مراقبت کردن از | Can you *look after* my cat this weekend? | می‌شود این آخر هفته مراقب گربه‌ام باشی؟
+run out of | تمام کردن (چیزی) | The guests are here, and we *ran out of* tea! | مهمان‌ها آمده‌اند و چایمان تمام شده!
+throw away | دور انداختن | Don't *throw away* those old photos! | آن عکس‌های قدیمی را دور نینداز!
+write down | یادداشت کردن | *Write down* my number before you go. | قبل از رفتن شماره‌ام را یادداشت کن.
+grow up | بزرگ شدن | I *grew up* in Kermanshah, near the mountains. | من در کرمانشاه، نزدیک کوه‌ها بزرگ شدم.
+turn around | برگشتن، چرخیدن | *Turn around* slowly and look at me. | آرام برگرد و به من نگاه کن.
+get in | سوار شدن (ماشین)، وارد شدن | *Get in* the car! We're late. | سوار ماشین شو! دیرمان شده.
+get out | بیرون رفتن، پیاده شدن | There's a fire! Everybody *get out*! | آتش‌سوزی شده! همه بروید بیرون!
+stand up | بلند شدن، ایستادن | We *stand up* when my grandmother comes in. | وقتی مادربزرگم وارد می‌شود، بلند می‌شویم.
+break down | خراب شدن (ماشین، دستگاه) | Our car *broke down* on the road to Tehran. | ماشینمان توی راه تهران خراب شد.
+@grammar | یک فعل، یک کلمه‌ی کوچک، یک معنی تازه
+فارسی پر از فعل‌هایی مثل «برداشتن»، «برگشتن» و «درآوردن» است؛ تکه‌ی کوچک اول معنی را عوض می‌کند. انگلیسی هم همین کار را می‌کند، فقط کلمه‌ی کوچک بعد از فعل می‌آید. معنی تازه را همیشه نمی‌شود از تکه‌ها حدس زد:
+
+`look` = نگاه کردن
+`look for` = دنبال چیزی گشتن
+`look after` = مراقبت کردن
+
+`I'm looking for my keys.` = دنبال کلیدهایم می‌گردم.
+`Turn on the lamp.` = چراغ را روشن کن.
+`She gave up.` = او تسلیم شد.
+
+در گذشته فقط خود فعل عوض می‌شود، نه کلمه‌ی کوچک:
+`He came back.` = او برگشت.
+
+اشتباه رایج، جا انداختن کلمه‌ی کوچک است: `I'm looking my keys` یا `Turn the light`. بدون آن، جمله ناقص است یا معنی دیگری می‌دهد.
+
+توی فیلم‌ها این فعل‌ها همه‌جا هستند. هر کدام را مثل یک کلمه‌ی کامل حفظ کن.
+@drill
+It's dark. Please turn ___ the light. | on | for | after | روشن کردن می‌شود turn on.
+I'm looking ___ my phone. I can't find it. | for | after | up to | دنبال چیزی گشتن: look for.
+Grandma looks ___ the children when we work. | after | off | down | مراقبت کردن: look after.
+Don't give ___! You are almost there. | up | off | away to | تسلیم شدن: give up.
+It's cold. Put ___ your jacket. | on | off | up | پوشیدن: put on. چون سرد است، باید بپوشی.
+We ran out ___ bread, so Farhad went to the bakery. | of | off | from | تمام کردن چیزی: run out of.
+She ___ back home last night. | came | come | comes | دیشب گذشته است و فقط فعل عوض می‌شود: came back.
+This milk is bad. Throw it ___. | away | on | after | دور انداختن: throw away.
+@scene | The key goes in | کلید می‌رود تو
+Leo: Here is the door! Mina, pick up the lamp! | در اینجاست! مینا، چراغ را بردار!
+Mina: I can't turn it on. We ran out of batteries! | روشن نمی‌شود. باتری‌مان تمام شده!
+Olivia: I have my phone. Watch out, Leo, the stones are wet. | من گوشی‌ام را دارم. مواظب باش لئو، سنگ‌ها خیس‌اند.
+Mina: OK. I found the lock. The key goes in! | خب. قفل را پیدا کردم. کلید می‌رود تو!
+Leo: Turn it! Turn it! | بچرخانش! بچرخانش!
+Mina: It doesn't move. The lock is too old. | تکان نمی‌خورد. قفل خیلی قدیمی است.
+Jack: Don't give up. It only needs some oil. I'll come back with my tools. | تسلیم نشو. فقط کمی روغن لازم دارد. می‌روم و با ابزارهایم برمی‌گردم.
+Olivia: Shh! I have to turn off the phone. A car is coming. | هیس! باید گوشی را خاموش کنم. یک ماشین دارد می‌آید.
+Mina: Someone is getting out. A long black coat! It's the man with the camera! | یک نفر دارد پیاده می‌شود. پالتوی بلند مشکی! همان مردِ عکاس است!
+Leo: He is looking for something. | دارد دنبال چیزی می‌گردد.
+Mina: Oh no. Now I can see his face. It's Mr. Bennett! | وای نه. حالا صورتش را می‌بینم. آقای بنت است!
+@questions
+Why can't Mina turn on the lamp? | چون باتری تمام شده | چون چراغ گم شده | چون شکسته است
+What does the lock need? | کمی روغن | یک کلید تازه | آب گرم
+Who is the man in the black coat? | آقای بنت | تام | دکتر رید
+@culture | Sugar over their heads | قند بالای سر عروس و داماد
+I grew up with big, happy weddings. | من با عروسی‌های بزرگ و شاد بزرگ شدم.
+The bride and groom sit in front of a mirror and two candles. | عروس و داماد جلوی آینه و شمعدان می‌نشینند.
+Women hold a white cloth over them and rub sugar over it. | خانم‌ها پارچه‌ی سفیدی بالای سرشان می‌گیرند و قند می‌سابند.
+We wish them a sweet life together. | برایشان یک زندگی شیرین آرزو می‌کنیم.
+Then everyone stands up and dances! | بعد همه بلند می‌شوند و می‌رقصند!

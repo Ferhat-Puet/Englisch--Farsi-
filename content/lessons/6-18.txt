@@ -1,0 +1,69 @@
+# Collocations that sound natural | هم‌نشینی‌های طبیعی | 🧩 | daily
+@words
+make an effort | تلاش کردن، همت کردن | He *made an effort* to speak Kurdish with my grandmother. | سعی کرد با مادربزرگم کردی حرف بزند.
+make ends meet | دخل و خرج را جور کردن | She has two jobs just to *make ends meet*. | دو جا کار می‌کند تا فقط دخل و خرجش جور شود.
+make a fuss | شلوغش کردن، قشقرق راه انداختن | It's only a small cut; don't *make a fuss*. | فقط یک بریدگی کوچک است؛ شلوغش نکن.
+make do with | با چیزی سر کردن، ساختن با | We have no milk, so we'll *make do with* water. | شیر نداریم، پس با آب سر می‌کنیم.
+make room for | جا باز کردن برای | Could you move a bit and *make room for* Sara? | می‌شود کمی جابه‌جا شوی و برای سارا جا باز کنی؟
+do the trick | کارساز بودن، مشکل را حل کردن | A little salt should *do the trick*. | کمی نمک باید کار را درست کند.
+do wonders | معجزه کردن | A week by the sea will *do wonders* for you. | یک هفته کنار دریا برایت معجزه می‌کند.
+do justice to | حق مطلب را ادا کردن | Photos don't *do justice to* the mountains at sunset. | عکس‌ها حق مطلب را درباره‌ی کوه‌ها هنگام غروب ادا نمی‌کنند.
+do business with | معامله و همکاری کردن با | It's a pleasure to *do business with* you. | همکاری با شما مایه‌ی خوشحالی است.
+take for granted | قدر چیزی را ندانستن، بدیهی دانستن | We *take for granted* the people who love us most. | قدر کسانی را که بیشتر از همه دوستمان دارند نمی‌دانیم.
+take turns | نوبتی کاری را انجام دادن | The kids *took turns* on the swing. | بچه‌ها نوبتی تاب‌سواری کردند.
+take pride in | افتخار کردن به | He *takes pride in* his garden. | او به باغچه‌اش افتخار می‌کند.
+take its toll | اثر بد گذاشتن، از پا انداختن | Years of night work *took their toll* on his health. | سال‌ها شب‌کاری به سلامتش آسیب زد.
+take advantage of | استفاده کردن از، سوءاستفاده کردن از | Let's *take advantage of* the sunshine and eat outside. | بیا از آفتاب استفاده کنیم و بیرون غذا بخوریم.
+have a word with | چند کلمه خصوصی حرف زدن با | Can I *have a word with* you in private? | می‌شود چند کلمه خصوصی با هم حرف بزنیم؟
+have second thoughts | مردد شدن، پشیمان شدن | She's *having second thoughts* about the wedding. | درباره‌ی عروسی دودل شده است.
+have a blast | کلی خوش گذراندن | We *had a blast* at Dara's birthday party. | در تولد دارا کلی به ما خوش گذشت.
+have what it takes | توانایی لازم را داشتن | Do you think I *have what it takes* to be a teacher? | فکر می‌کنی توانایی معلم شدن را دارم؟
+get a grip | خودت را جمع‌وجور کردن | *Get a grip*! It's only a spider. | خودت را جمع‌وجور کن! فقط یک عنکبوت است.
+get the hang of | قلق چیزی را یاد گرفتن | You'll soon *get the hang of* the new machine. | به‌زودی قلق دستگاه جدید دستت می‌آید.
+@grammar | `make` یا `do`؟ `take` یا `have`؟
+فارسی تقریباً برای همه‌چیز «کردن» دارد: تلاش کردن، کار کردن، اشتباه کردن. انگلیسی «کردن» را بین چند فعل تقسیم می‌کند.
+`make`: چیزی به وجود می‌آید: `make a mistake` (اشتباه کردن)، `make a decision` (تصمیم گرفتن)، `make noise` (سروصدا کردن)
+`do`: کار، وظیفه، فعالیت: `do the dishes` (ظرف شستن)، `do business` (تجارت کردن)
+`take`: برداشتن و تجربه‌ی زمان‌دار: `take a photo` (عکس گرفتن)، `take a shower` (دوش گرفتن)، `take a break` (استراحت کردن)
+`have`: داشتن تجربه: `have lunch` (ناهار خوردن)، `have a dream` (خواب دیدن)
+`get`: شدن و به دست آوردن: `get angry` (عصبانی شدن)، `get a job` (کار پیدا کردن)
+اشتباه‌های رایج فارسی‌زبان‌ها:
+`I did a mistake` ✗ ← `I made a mistake` ✓
+`I saw a dream` ✗ ← `I had a dream` ✓
+راهش قانون نیست، عادت است: همیشه فعل و اسم را با هم یاد بگیر.
+@drill
+I ___ a strange dream last night. | had | saw | did | در فارسی خواب «می‌بینیم»، ولی در انگلیسی `have a dream` می‌گویند.
+Everyone ___ mistakes. | makes | does | takes | با `mistake` فعل `make` می‌آید.
+Can you ___ a photo of us in front of Taq-e Bostan? | take | make | do | عکس گرفتن `take a photo` است.
+Whose turn is it to ___ the dishes? | do | make | take | کارهای خانه بیشتر با `do` می‌آیند.
+We need to ___ a decision today. | make | do | get | تصمیم گرفتن `make a decision` است.
+Farhad ___ angry when he heard the news. | got | made | did | عصبانی شدن `get angry` است.
+Let's ___ a break and drink some tea. | take | do | make | استراحت کردن `take a break` است.
+Could you ___ me a favor? | do | make | take | لطف کردن در حق کسی `do someone a favor` است.
+@scene | Second Thoughts | دودلی
+Olivia: Two days until opening night! Who's making room for the piano? | دو روز تا شب افتتاحیه! کی داره برای پیانو جا باز می‌کنه؟
+Jack: Me, apparently. Leo, let's take turns. I push, you shout. | ظاهراً من. لئو، بیا نوبتی کار کنیم. من هل می‌دم، تو داد بزن.
+Leo: I have what it takes! PUSH! | من واسه این کار ساخته شدم! هل بده!
+Mina: The curtain is stuck again. | پرده دوباره گیر کرده.
+Mr. Bennett: Let me. When something got stuck, my mother used to kick it. There, that did the trick. | بذار من. هر وقت چیزی گیر می‌کرد، مادرم یه لگد بهش می‌زد. بفرما، درست شد.
+Mina: You're really getting the hang of this, Mr. Bennett. | واقعاً داره قلق کار دستتون میاد، آقای بنت.
+Mr. Bennett: I haven't had such a blast in years. Please don't tell my lawyers. | سال‌ها بود این‌قدر بهم خوش نگذشته بود. لطفاً به وکیل‌هام نگید.
+Olivia: Mina, can I have a word with you? You haven't answered Grace or London. | مینا، می‌شه چند کلمه باهات حرف بزنم؟ هنوز نه به گریس جواب دادی، نه به لندن.
+Mina: I know. I've made three lists. They all end in a headache. | می‌دونم. سه تا فهرست نوشتم. آخر هر سه تاش سردرده.
+Olivia: And Jack? Does he know about London? | و جک؟ خبر داره از لندن؟
+Mina: He saw the letter. He just said, "It's a great city," and repaired my window again. | نامه رو دید. فقط گفت «شهر فوق‌العاده‌ایه» و دوباره پنجره‌ام رو تعمیر کرد.
+Olivia: Oh, honey. Don't take that man for granted. | وای، عزیزم. قدر این مرد رو بدون.
+Sahar: Mina! It's Eleanor. She's packing a suitcase. | مینا! النور. داره چمدون می‌بنده.
+Mina: What? Eleanor, are you having second thoughts? | چی؟ النور، پشیمون شدید؟
+Mrs. Finch: I can't do it, dear. They all remember a young woman. They'll see an old one. | نمی‌تونم، عزیزم. همه‌شون یه زن جوون رو یادشونه. یه پیرزن می‌بینن.
+Mina: They'll see the woman who came down the stairs. | زنی رو می‌بینن که از پله‌ها اومد پایین.
+Mrs. Finch: There's something I never told you. The last reel isn't what you think it is. | یه چیزی هست که هیچ‌وقت بهتون نگفتم. حلقه‌ی آخر اون چیزی نیست که فکر می‌کنید.
+@questions
+How does Mr. Bennett fix the curtain? | He kicks it | He calls a worker | He buys a new one
+What hasn't Mina done yet? | Decided about her two offers | Told Jack about London | Found a piano
+Why does Eleanor want to leave? | She is afraid of what people will see | She got a job in London | She is angry with Leo
+@culture | We eat everything | ما همه‌چیز را می‌خوریم
+In Persian, we don't "catch" a cold; we "eat" one. | در فارسی سرما را «نمی‌گیریم»؛ آن را «می‌خوریم».
+We also eat the ground when we fall, and we eat sorrow when we worry. | وقتی می‌افتیم زمین هم می‌خوریم، و وقتی نگرانیم غصه می‌خوریم.
+Once I told a client, "I ate the ground," and she offered me a glass of water. | یک بار به مشتری‌ای گفتم «زمین را خوردم» و او یک لیوان آب به من تعارف کرد.
+That day I learned that words have friends, and every language chooses them differently. | آن روز یاد گرفتم که کلمه‌ها دوستانی دارند و هر زبان آن‌ها را جور دیگری انتخاب می‌کند.

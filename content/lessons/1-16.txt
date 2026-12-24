@@ -1,0 +1,72 @@
+# Town and transport | شهر و رفت‌وآمد | 🚌 | daily
+@words
+street | خیابان | There are two cafés on my *street*. | در خیابان من دو کافه هست.
+road | جاده، راه | The *road* to Kermanshah goes through the mountains. | جاده‌ی کرمانشاه از میان کوه‌ها می‌گذرد.
+corner | گوشه، نبش | The café is on the *corner* of two streets. | کافه نبش دو خیابان است.
+station | ایستگاه | The train is at the *station*. | قطار در ایستگاه است.
+bus | اتوبوس | The *bus* stops in front of my house. | اتوبوس جلوی خانه‌ام می‌ایستد.
+train | قطار | I read a book on the *train* to New York. | در قطارِ نیویورک کتاب می‌خوانم.
+taxi | تاکسی | It is late. Let's call a *taxi*. | دیر است. بیا تاکسی بگیریم.
+car | ماشین | My father drives an old *car*. | پدرم یک ماشین قدیمی می‌راند.
+bike | دوچرخه | Dara goes to school on his *bike*. | دارا با دوچرخه‌اش به مدرسه می‌رود.
+walk | پیاده رفتن، راه رفتن | I don't take the bus. I *walk* to work. | سوار اتوبوس نمی‌شوم. پیاده سر کار می‌روم.
+bank | بانک | I need money. Where is the *bank*? | پول لازم دارم. بانک کجاست؟
+park | پارک | On Friday, our family has lunch in the *park*. | جمعه‌ها خانواده‌ی ما در پارک ناهار می‌خورد.
+hospital | بیمارستان | Sara is a doctor in a big *hospital*. | سارا در بیمارستان بزرگی دکتر است.
+left | چپ | I write with my right hand, not my *left* hand. | با دست راستم می‌نویسم، نه با دست چپم.
+right | راست، درست | Yes, you are *right*. Today is Tuesday. | بله، حق با توست. امروز سه‌شنبه است.
+straight | مستقیم، صاف | Go *straight*. Don't turn left or right. | مستقیم برو. نه چپ برو، نه راست.
+stop | ایستادن، بس کردن، ایستگاه | *Stop* the car! There is a child on the road. | ماشین را نگه دار! یک بچه در جاده است.
+turn | پیچیدن، چرخیدن | *Turn* left at the bank. | دم بانک بپیچ به چپ.
+near | نزدیکِ | I live *near* the station. It is two minutes from here. | نزدیک ایستگاه زندگی می‌کنم. از اینجا دو دقیقه راه است.
+far | دور | Iran is very *far* from America. | ایران از آمریکا خیلی دور است.
+@grammar | دستور و آدرس دادن
+برای دستور یا راهنمایی، در فارسی «بـ» می‌آوریم: «برو»، «بپیچ». در انگلیسی فقط فعل ساده را بگو:
+`Go straight.` یعنی «مستقیم برو.»
+`Turn left.` یعنی «بپیچ به چپ.»
+`Stop here.` یعنی «اینجا نگه دار.»
+
+کلمه‌ی `you` لازم نیست و `to` هم نمی‌آید: `To go straight` غلط است.
+
+برای «نکن»، اول `Don't` بیاور:
+`Don't turn right.` یعنی «به راست نپیچ.»
+اشتباه رایج ما: `No turn right.`
+
+با `please` مؤدبانه می‌شود:
+`Please wait here.` یعنی «لطفاً اینجا صبر کن.»
+
+چند عبارت مهم برای آدرس:
+`on the left` یعنی «سمت چپ»
+`on the corner` یعنی «سر نبش»
+`Take the bus.` یعنی «با اتوبوس برو.»
+
+سؤال مؤدبانه:
+`Excuse me, where is the station?` یعنی «ببخشید، ایستگاه کجاست؟»
+@drill
+___ straight, please. | Go | Goes | To go | دستور با فعل ساده می‌آید.
+___ turn right! | Don't | No | Not | دستور منفی با Don't شروع می‌شود.
+___ left at the bank. | Turn | Turning | To turn | فعل ساده بدون to و ing.
+The station is ___ the right. | on | in | from | عبارت ثابت on the right است.
+___ the bus to the park. | Take | Takes | Taking | دستور s و ing نمی‌گیرد.
+Please ___ here. | stop | stops | to stop | بعد از please هم فعل ساده می‌آید.
+Don't ___ on the road, Dara! | walk | walking | to walk | بعد از Don't فعل ساده می‌آید.
+Excuse me, ___ the hospital? | where is | is where | where | کلمه‌ی پرسشی اول می‌آید، بعد is.
+@scene | The building on the corner | ساختمان سر نبش
+Mina: Jack, I want to go to the market. Is it far? | جک، می‌خوام برم بازار. دوره؟
+Jack: No, it is near. Walk with me. Go straight, then turn left at the bank. | نه، نزدیکه. با من پیاده بیا. مستقیم برو، بعد دم بانک بپیچ به چپ.
+Mina: And the bus? Where is the stop? | و اتوبوس؟ ایستگاهش کجاست؟
+Jack: Over there, on the right, near the park. | اونجا، سمت راست، نزدیک پارک.
+Mina: Stop, Jack! The old building on the corner. What is it? | وایسا جک! اون ساختمون قدیمی سر نبش. چیه؟
+Jack: It is nothing. Come, turn left here. | چیزی نیست. بیا، اینجا بپیچ به چپ.
+Mina: But look at the door! It is very big. And there is no name. | ولی درش رو ببین! خیلی بزرگه. اسمی هم نداره.
+Jack: Please don't stop here, Mina. The market closes at five. | لطفاً اینجا واینسا مینا. بازار ساعت پنج می‌بنده.
+Mina: Jack, are you afraid of a building? | جک، از یه ساختمون می‌ترسی؟
+@questions
+مینا می‌خواهد کجا برود؟ | بازار | بیمارستان | بانک
+ایستگاه اتوبوس کجاست؟ | سمت راست، نزدیک پارک | سمت چپ، دم بانک | جلوی بازار
+جک درباره‌ی ساختمان سر نبش چه می‌گوید؟ | می‌گوید چیزی نیست | می‌گوید کافه است | می‌گوید خانه‌ی پدرش است
+@culture | To the mountains! | به‌سوی کوه!
+In Kermanshah, the mountains are very near the city. | در کرمانشاه کوه‌ها خیلی نزدیک شهرند.
+On Friday morning, many people go there and walk. | جمعه صبح خیلی‌ها به آنجا می‌روند و پیاده‌روی می‌کنند.
+Take water, bread and cheese with you. | آب و نان و پنیر با خودت ببر.
+And don't forget the tea! | و چای یادت نرود!

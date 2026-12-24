@@ -1,0 +1,69 @@
+# Meetings | جلسه‌ها | 🗂️ | work
+@words
+agenda | دستور جلسه | The first item on the *agenda* is the new kitchen. | اولین مورد دستور جلسه آشپزخانه‌ی جدید است.
+agree | موافق بودن | I *agree* with you about the color. | درباره‌ی رنگ با تو موافقم.
+disagree | مخالف بودن | My sister and I often *disagree* about money. | من و خواهرم اغلب سر پول اختلاف نظر داریم.
+brainstorm | ایده‌پردازی کردن | Let's *brainstorm* names for the new café. | بیایید برای اسم کافه‌ی جدید ایده بدهیم.
+suggestion | پیشنهاد | Does anyone have a better *suggestion*? | کسی پیشنهاد بهتری دارد؟
+discuss | بحث کردن درباره‌ی | We need to *discuss* the price with the client. | باید درباره‌ی قیمت با مشتری صحبت کنیم.
+topic | موضوع | At our family lunch, food is always the first *topic*. | در ناهار خانوادگی ما، اولین موضوع همیشه غذاست.
+on the same page | هم‌نظر، هماهنگ | Let's talk again, so we are all *on the same page*. | بیایید دوباره حرف بزنیم تا همه هماهنگ باشیم.
+attend | شرکت کردن در، حضور داشتن | More than fifty people *attended* the meeting. | بیش از پنجاه نفر در جلسه شرکت کردند.
+interrupt | حرف کسی را قطع کردن | Please don't *interrupt* me when I'm speaking. | لطفاً وقتی حرف می‌زنم حرفم را قطع نکن.
+summarize | خلاصه کردن | Can you *summarize* the report in two minutes? | می‌توانی گزارش را در دو دقیقه خلاصه کنی؟
+make sense | منطقی بودن، معنی داشتن | Sorry, your plan doesn't *make sense* to me. | ببخشید، نقشه‌ات به نظرم منطقی نیست.
+target | هدف (قابل‌اندازه‌گیری) | Our *target* is ten new clients this year. | هدف ما امسال ده مشتری جدید است.
+priority | اولویت | Safety is our first *priority*. | ایمنی اولین اولویت ماست.
+deadline | مهلت، ضرب‌الاجل | The *deadline* is two days before Nowruz. | مهلتش دو روز قبل از نوروز است.
+concern | نگرانی، دغدغه | My biggest *concern* is the time. | بزرگ‌ترین نگرانی من زمان است.
+take notes | یادداشت برداشتن | Could you *take notes* during the meeting? | می‌شود در جلسه یادداشت برداری؟
+good point | نکته‌ی خوبی است | That's a *good point*, I didn't think of that. | نکته‌ی خوبی است، به فکرم نرسیده بود.
+absolutely | کاملاً، قطعاً | You are *absolutely* right about the lights. | درباره‌ی چراغ‌ها کاملاً حق با توست.
+consider | در نظر گرفتن، بررسی کردن | We should *consider* both plans before we decide. | قبل از تصمیم گرفتن باید هر دو نقشه را در نظر بگیریم.
+@grammar | موافقم، مخالفم: agree و disagree
+در فارسی می‌گوییم «موافق هستم»، برای همین خیلی‌ها می‌گویند `I am agree` ❌. در انگلیسی `agree` خودش فعل است و `am / is / are` نمی‌خواهد:
+`I agree with you.` = با تو موافقم.
+`She doesn't agree.` = او موافق نیست.
+`Do you agree?` = موافقی؟
+
+با آدم `with` می‌آید و با موضوع `about`: `I agree with Grace about the price.`
+
+برای مخالفت، انگلیسی‌زبان‌ها در محیط کار اول کمی نرم حرف می‌زنند، بعد `but` می‌آورند:
+`I see your point, but it's too expensive.` = منظورت را می‌فهمم، ولی خیلی گران است.
+`I'm not sure I agree.` = مطمئن نیستم موافق باشم.
+`I'm afraid I disagree.` = متأسفانه مخالفم.
+
+برای موافقت قوی: `Absolutely!`، `Good point!`، `Exactly!`
+
+یادت باشد: `discuss` حرف اضافه نمی‌خواهد. `discuss about the plan` ❌. درست: `discuss the plan`.
+@drill
+I ___ with you. | agree | am agree | agreeing | agree خودش فعل است و am نمی‌خواهد.
+Sara ___ with the plan. | doesn't agree | isn't agree | not agrees | منفیِ فعل agree با doesn't ساخته می‌شود.
+___ you agree with me? | Do | Are | Is | سؤال با فعل agree با Do شروع می‌شود.
+I agree ___ Grace. | with | from | by | با شخص همیشه agree with می‌گوییم.
+We need to ___ tomorrow. | discuss the price | discuss about the price | discuss on the price | discuss بدون حرف اضافه می‌آید.
+I see your point, ___ I think it's too risky. | but | because | or | برای مخالفت محترمانه، بعد از تأیید but می‌آید.
+In my ___, the first plan is better. | opinion | agree | think | «به نظر من» = in my opinion.
+I'm afraid I ___. The price is too high. | disagree | am disagree | disagreeing | disagree فعل است و am نمی‌خواهد.
+@scene | The Big Project | پروژه‌ی بزرگ
+Grace: Thank you all for attending. Mina will take notes. | ممنون که همه آمدید. مینا یادداشت برمی‌دارد.
+Mr. Bennett: There is only one topic on my agenda: a street. | در دستور جلسه‌ی من فقط یک موضوع هست: یک خیابان.
+Mina: A street? Not a house? | یک خیابان؟ نه یک خانه؟
+Mr. Bennett: A whole street. My goal is a hundred new apartments. | یک خیابان کامل. هدفم صد آپارتمان نو است.
+Grace: That's a big goal. What is your first priority? | هدف بزرگی است. اولین اولویت شما چیست؟
+Mr. Bennett: Speed. The old buildings must go. I hope you agree. | سرعت. ساختمان‌های قدیمی باید بروند. امیدوارم موافق باشید.
+Mina: I see your point, but in my city, people are proud of old buildings. | منظورتان را می‌فهمم، ولی در شهر من مردم به ساختمان‌های قدیمی افتخار می‌کنند.
+Mr. Bennett: Good point. We can discuss the details later. | نکته‌ی خوبی است. جزئیات را بعداً بررسی می‌کنیم.
+Grace: May I suggest something? Mina could draw a first plan. | می‌شود پیشنهادی بدهم؟ مینا می‌تواند یک نقشه‌ی اولیه بکشد.
+Mr. Bennett: Absolutely. That's why I asked for her. | قطعاً. برای همین او را خواستم.
+Mina: Sorry, I have to interrupt. Which street is it? | ببخشید، باید حرفتان را قطع کنم. کدام خیابان؟
+Mr. Bennett: You know it well, Mina. It's Rosewood Street. | خوب می‌شناسی‌اش، مینا. خیابان رزوود.
+@questions
+What does Mr. Bennett want to build? | a hundred apartments | one large house | a new cinema
+What is Mr. Bennett's first priority? | speed | old buildings | a low price
+What does Mina learn at the end of the meeting? | The project is on her own street. | Grace is leaving the office. | Mr. Bennett doesn't want her.
+@culture | A House of Blue Tiles | خانه‌ای از کاشی‌های آبی
+In Kermanshah there is a building called Tekyeh Moaven al-Molk. | در کرمانشاه بنایی هست به اسم تکیه‌ی معاون‌الملک.
+People have met there for ceremonies for generations. | نسل‌هاست که مردم برای مراسم در آن جمع می‌شوند.
+Its walls are covered with painted tiles, and the tiles tell stories. | دیوارهایش پر از کاشی‌های نقاشی‌شده است و کاشی‌ها قصه می‌گویند.
+In my opinion, you need a whole morning to see all the details. | به نظر من برای دیدن همه‌ی جزئیاتش یک صبح کامل لازم است.

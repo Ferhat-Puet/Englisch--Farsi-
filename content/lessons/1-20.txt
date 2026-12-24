@@ -1,0 +1,69 @@
+# Little words from films | کلمه‌های کوچک فیلم‌ها | 🎬 | film
+@words
+come on | زود باش، بی‌خیال، یالا | *Come on*, Leo! Try again! You can do it! | زود باش لئو! دوباره امتحان کن! تو می‌توانی!
+wait | صبر کردن، منتظر ماندن | *Wait* for me! I need my shoes. | منتظرم بمان! کفشم را لازم دارم.
+really | واقعاً، جدی؟ | You speak three languages? *Really*? | سه زبان بلدی؟ جدی؟
+of course | البته، معلوم است | Can I sit here? – *Of course*! | می‌شود اینجا بنشینم؟ – البته!
+okay | باشه، خوب، روبه‌راه | Are you *okay*? You look tired. | حالت خوب است؟ خسته به نظر می‌رسی.
+let's go | بزن بریم، برویم | The taxi is here. *Let's go*! | تاکسی آمد. بزن بریم!
+maybe | شاید | *Maybe* Farhad is at home, but I don't think so. | شاید فرهاد خانه باشد، ولی فکر نمی‌کنم.
+be careful | مواظب باش | *Be careful*! The tea is very hot. | مواظب باش! چای خیلی داغ است.
+what happened | چی شد؟، چه اتفاقی افتاد؟ | You look sad. *What happened*? | ناراحت به نظر می‌رسی. چی شده؟
+nothing | هیچ‌چیز، هیچی | What is in the box? – *Nothing*. | در جعبه چیست؟ – هیچی.
+hurry up | عجله کن، بجنب | *Hurry up*, Dara! The bus is coming! | بجنب دارا! اتوبوس دارد می‌آید!
+no way | امکان ندارد، عمراً | You know that actor? *No way*! | آن بازیگر را می‌شناسی؟ امکان ندارد!
+I don't know | نمی‌دانم | Where is Jack? – *I don't know*. | جک کجاست؟ – نمی‌دانم.
+never mind | بی‌خیال، مهم نیست | What do you want to say? – *Never mind*. | چه می‌خواهی بگویی؟ – بی‌خیال.
+trust me | به من اعتماد کن | *Trust me*. I know this city. | به من اعتماد کن. من این شهر را می‌شناسم.
+I'm coming | دارم می‌آیم، الان می‌آیم | Dinner is ready! – *I'm coming*! | شام حاضر است! – الان می‌آیم!
+who | چه کسی، کی | *Who* is that man? – He is my boss. | آن مرد کیست؟ – رئیسم است.
+what | چه، چی | *What* is your name? | اسمت چیست؟
+why | چرا | *Why* is Shirin sad? – Because her sister is far away. | چرا شیرین ناراحت است؟ – چون خواهرش دور است.
+leave me alone | تنهایم بگذار، ولم کن | I am angry. *Leave me alone*! | عصبانی‌ام. ولم کن!
+@grammar | چی، کجا، کی، چرا: سؤال با what, where, who, why
+در فیلم‌ها این چهار کلمه را مدام می‌شنوی:
+`What` یعنی «چی»، `Where` یعنی «کجا»، `Who` یعنی «چه کسی»، `Why` یعنی «چرا».
+
+در فارسی کلمه‌ی پرسشی می‌تواند وسط جمله بماند: «تو کجا هستی؟» در انگلیسی اول می‌آید و بعدش فعل کمکی:
+`Where are you?` یعنی «کجایی؟»
+`What do you want?` یعنی «چی می‌خواهی؟»
+`Why is he here?` یعنی «چرا او اینجاست؟»
+
+اشتباه رایج ما: `Why you are sad?` جای `are` و `you` را عوض کن: `Why are you sad?`
+
+با فعل‌های معمولی `do` یا `does` لازم است: `Where does she live?`
+
+وقتی `who` خودش فاعل است، `do` نمی‌آید:
+`Who knows?` یعنی «کی می‌داند؟»
+
+جواب `Why` با `Because` شروع می‌شود:
+`Because I love films.` یعنی «چون عاشق فیلمم.»
+@drill
+___ is that man? – He is my boss. | Who | What | Where | درباره‌ی یک شخص می‌پرسیم، پس Who.
+___ are you? – I'm in the kitchen. | Where | Who | Why | جواب یک جاست، پس Where.
+___ are you sad? – Because my family is far away. | Why | What | Where | جواب با Because است، پس Why.
+___ do you want? – A cup of tea. | What | Who | Why | جواب یک چیز است، پس What.
+Why ___ late? | are you | you are | you | در سؤال are قبل از you می‌آید.
+Where ___ Sara live? | does | is | do | سارا یعنی she و فعل live با does سؤالی می‌شود.
+What ___ you want? | do | are | does | با you و فعل معمولی do لازم است.
+___ this? – It's an old key. | What is | What does | What are | کلمه‌ی this مفرد است: What is this?
+@scene | One light | یک چراغ
+Leo: Mina, hurry up! Come on! We are waiting! | مینا، بجنب! زود باش! منتظریم!
+Mina: I'm coming! What happened? | دارم میام! چی شده؟
+Olivia: Nothing bad! You have an interview, so we have a cake! | چیز بدی نیست! تو مصاحبه داری، ما هم کیک داریم!
+Mina: Really? For me? But why? I don't have the job! | جدی؟ برای من؟ آخه چرا؟ هنوز که استخدام نشدم!
+Jack: Trust me, Mina. Grace likes you. | به من اعتماد کن مینا. گریس ازت خوشش میاد.
+Mina: Maybe. But I am a little afraid. | شاید. ولی یه کم می‌ترسم.
+Leo: Wait! Look at the street! Look at the lamp! | صبر کنید! خیابون رو ببینید! چراغ رو ببینید!
+Olivia: No way! There is a light! | امکان نداره! روشن شده!
+Mina: But those lamps don't work. Who is there? | ولی اون چراغ‌ها که کار نمی‌کنن. کی اونجاست؟
+Jack: I don't know. Be careful, Mina... Okay, let's go! | نمی‌دونم. مواظب باش مینا... خب، بزن بریم!
+@questions
+چرا دوستان مینا کیک دارند؟ | چون مینا مصاحبه‌ی کاری دارد | چون تولد لئو است | چون جک می‌خواهد برود
+مینا چه احساسی دارد؟ | کمی می‌ترسد | عصبانی است | گرسنه است
+در خیابان چه اتفاقی می‌افتد؟ | یک چراغ روشن می‌شود | توفان می‌آید | گریس می‌رسد
+@culture | Little words from home | کلمه‌های کوچک خانه
+Persian has beautiful little words, too. | فارسی هم کلمه‌های کوچک زیبایی دارد.
+When someone helps us, we say, "Dastet dard nakone." | وقتی کسی کمکمان می‌کند، می‌گوییم «دستت درد نکنه».
+What does it mean? "May your hand not hurt." | یعنی چه؟ May your hand not hurt.
+Why do I love it? Because it is a thank you with a heart. | چرا دوستش دارم؟ چون تشکری است که دل دارد.

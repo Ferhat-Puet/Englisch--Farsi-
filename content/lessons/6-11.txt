@@ -1,0 +1,70 @@
+# Idioms II | اصطلاح‌ها ۲ | 🏀 | film
+@words
+drop the ball | گند زدن، از زیر مسئولیت در رفتن | I *dropped the ball* and forgot to call the client. | کوتاهی کردم و یادم رفت به مشتری زنگ بزنم.
+the ball is in your court | نوبت توست، تصمیم با توست | I've made my offer, so *the ball is in your court*. | من پیشنهادم را داده‌ام، پس حالا نوبت توست.
+touch base | تماس کوتاه گرفتن، هماهنگ شدن | Let's *touch base* on Friday about the contract. | جمعه درباره‌ی قرارداد یک هماهنگی کوتاه بکنیم.
+call it a day | کار را برای امروز تمام کردن | We're all tired, so let's *call it a day*. | همه خسته‌ایم، پس برای امروز بس است.
+call the shots | رئیس بودن، تصمیم گرفتن | In our family, my grandmother *calls the shots*. | در خانواده‌ی ما حرف اول و آخر را مادربزرگم می‌زند.
+level playing field | شرایط برابر برای همه | Small shops don't have a *level playing field* with big chains. | مغازه‌های کوچک با فروشگاه‌های زنجیره‌ای بزرگ شرایط برابری ندارند.
+move the goalposts | قاعده را وسط کار عوض کردن | Every time we agree, they *move the goalposts*. | هر بار که توافق می‌کنیم، شرط‌ها را عوض می‌کنند.
+throw in the towel | تسلیم شدن، دست کشیدن | The exam was hard, but Sara didn't *throw in the towel*. | امتحان سخت بود، ولی سارا دست نکشید.
+down to the wire | تا آخرین لحظه | The election went *down to the wire*. | انتخابات تا آخرین لحظه نامعلوم ماند.
+jump the gun | عجله کردن، زودتر از موقع دست به کار شدن | Don't *jump the gun*; wait for the doctor's answer. | عجله نکن؛ منتظر جواب دکتر بمان.
+out of left field | کاملاً غیرمنتظره | His question came *out of left field*. | سؤالش کاملاً غیرمنتظره بود.
+step up to the plate | پا پیش گذاشتن، مسئولیت پذیرفتن | When Dad got sick, my brother *stepped up to the plate*. | وقتی بابا مریض شد، برادرم پا پیش گذاشت.
+cut corners | از کار زدن، سرهم‌بندی کردن | The builder *cut corners*, and now the roof leaks. | بنّا سرهم‌بندی کرد و حالا سقف چکه می‌کند.
+back to the drawing board | دوباره از اول شروع کردن | The client hated it, so it's *back to the drawing board*. | مشتری اصلاً نپسندید، پس باید از اول شروع کنیم.
+learn the ropes | فوت‌وفن کار را یاد گرفتن | It takes a few weeks to *learn the ropes* here. | چند هفته طول می‌کشد تا این‌جا فوت‌وفن کار را یاد بگیری.
+get the ball rolling | کار را راه انداختن | Dara asked the first question to *get the ball rolling*. | دارا برای راه افتادن بحث اولین سؤال را پرسید.
+hit it out of the park | گل کاشتن، ترکوندن | Your presentation was perfect. You *hit it out of the park*! | ارائه‌ات بی‌نقص بود. گل کاشتی!
+saved by the bell | در لحظه‌ی آخر نجات یافتن | The phone rang before I had to answer. *Saved by the bell*! | قبل از این‌که مجبور شوم جواب بدهم، تلفن زنگ زد. به‌موقع نجات پیدا کردم!
+long shot | تیری در تاریکی، احتمال خیلی کم | It's a *long shot*, but let's ask her anyway. | احتمالش خیلی کم است، ولی به هر حال از او بپرسیم.
+pull your weight | سهم کار خود را انجام دادن | Everyone here has to *pull their weight*. | این‌جا هر کسی باید سهم خودش از کار را انجام بدهد.
+@grammar | اصطلاح‌ها یخ‌زده‌اند
+اصطلاح یک بسته‌ی آماده است: کلمه‌هایش را نمی‌شود عوض کرد. در فارسی هم می‌گویی «زیرآب کسی را زدن»، نه «زیرآب کسی را کوبیدن».
+چه چیزی عوض می‌شود؟
+۱. زمان فعل: `He drops / dropped the ball.` (کوتاهی می‌کند / کرد.)
+۲. ضمیر ملکی: `pull my / your / her weight` (سهم کارم / کارت / کارش را انجام دادن)
+چه چیزی عوض نمی‌شود؟
+۱. اسم و تعداد: `cut corners` ✓ ولی `cut a corner` در این معنی ✗
+۲. حرف تعریف: `call it a day` ✓ ولی `call it the day` ✗
+۳. حرف اضافه: `out of left field` ✓ ولی `from the left field` ✗
+اشتباه رایج: ترجمه‌ی مستقیم. «توپ توی زمین توست» خوشبختانه تقریباً همان `The ball is in your court` است، ولی «حوله را انداختن» در فارسی معنایی ندارد و «تسلیم شدن» است.
+ترفند: هر اصطلاح را با یک جمله‌ی واقعی از زندگی خودت حفظ کن.
+@drill
+It's six o'clock. Let's call it ___. | a day | the day | one day | عبارت ثابت `call it a day` است.
+They keep moving the ___. | goalposts | gates | doors | `move the goalposts` یعنی شرط‌ها را وسط کار عوض کردن.
+Don't jump the ___; we don't have the results yet. | gun | knife | wall | `jump the gun` یعنی عجله کردن، مثل دونده‌ای که زودتر می‌دود.
+Shirin always pulls ___ weight in the team. | her | the | a | ضمیر ملکی با فاعل هماهنگ می‌شود.
+I have no exact number, but I can give you a ___ figure. | ballpark | football | playground | `ballpark figure` یعنی رقم تقریبی.
+The engineers ___ corners, and the bridge fell down. | cut | broke | dropped | `cut corners` یعنی از کیفیت کار زدن.
+The offer came out of ___ field. Nobody expected it. | left | right | wrong | عبارت ثابت `out of left field` است.
+The first design failed, so it's back to the drawing ___. | board | table | paper | عبارت ثابت `back to the drawing board` است.
+@scene | Saved by the Bell | نجات در لحظه‌ی آخر
+Olivia: Five days until the vote. I need sleep, and I need a ballpark figure for the new seats. | پنج روز تا رأی‌گیری مونده. خواب لازم دارم، و یه رقم تقریبی برای صندلی‌های نو.
+Jack: Around nine thousand, if I repair them myself. | حدود نه هزار تا، اگه خودم تعمیرشون کنم.
+Mina: Don't cut corners, Jack. People have to sit on them. | سرهم‌بندی نکن، جک. مردم قراره روشون بشینن.
+Jack: Me? I've never cut a corner in my life. I'm offended. | من؟ من توی عمرم از کار نزدم. بهم برخورد.
+Grace: Sorry I'm late. I was busy losing an employee. | ببخشید دیر کردم. مشغول از دست دادن یه کارمند بودم.
+Mina: Kevin? What happened? | کوین؟ چی شد؟
+Grace: It was a long shot, but I told him the reel was in a locker at the train station. | تیری در تاریکی بود، ولی بهش گفتم حلقه توی یه کمد امانات توی ایستگاه قطاره.
+Olivia: But we don't know where it is! | ولی ما که نمی‌دونیم کجاست!
+Grace: Exactly. An hour later, a man in a gray suit was opening lockers. | دقیقاً. یه ساعت بعد، یه مرد با کت‌وشلوار خاکستری داشت در کمدها رو باز می‌کرد.
+Jack: That's brilliant. So Kevin was calling Crane all along. | نابغه‌ای. پس کوین تمام این مدت به کرین زنگ می‌زده.
+Mina: Wait. If Crane's man was searching, then Crane doesn't have the reel either! | صبر کنید. اگه آدم کرین داشته می‌گشته، پس حلقه پیش کرین هم نیست!
+Olivia: Wow. That came out of left field. So Crane really dropped the ball. | واو. این یکی اصلاً به فکرم نرسیده بود. پس کرین بدجوری گند زده.
+Jack: So who has it? | پس پیش کیه؟
+Grace: No idea. But he'll move the goalposts again, so don't throw in the towel now. | نمی‌دونم. ولی باز هم قاعده‌ی بازی رو عوض می‌کنه، پس الان جا نزنید.
+Mina: My brain has stopped working. Can we call it a day? | مغزم دیگه کار نمی‌کنه. می‌شه برای امروز بس کنیم؟
+Grace: First tell me who's writing the final speech. | اول بگو کی متن سخنرانی آخر رو می‌نویسه.
+Olivia: Mina, your sister's calling. Saved by the bell! | مینا، خواهرت داره زنگ می‌زنه. در لحظه‌ی آخر نجات پیدا کردی!
+Sahar: Mina! Are you sitting down? I put a video of you online last night. Two million people have seen it! | مینا! نشستی؟ دیشب یه ویدیو ازت گذاشتم توی اینترنت. دو میلیون نفر دیدنش!
+@questions
+How did Grace catch Kevin? | She gave him false information | She read his emails | She followed him home
+What does Mina understand? | Crane doesn't have the reel | Grace has the reel | The reel is at the station
+Why is Sahar excited? | Her video of Mina is a hit | She found the reel | She sold two million tickets
+@culture | An old game on horseback | یک بازی قدیمی بر پشت اسب
+In English, many idioms come from baseball, which nobody played in my childhood. | در انگلیسی خیلی از اصطلاح‌ها از بیسبال می‌آیند که در بچگی من کسی بازی نمی‌کرد.
+Persian has its own old game: chogan, a kind of polo. | فارسی بازی قدیمی خودش را دارد: چوگان، که بر پشت اسب بازی می‌شود و شبیه پولو است.
+Our poets compared a helpless lover to the ball in that game. | شاعران ما عاشقِ درمانده را به گوی این بازی تشبیه می‌کردند.
+So when I hear "the ball is in your court," I feel at home. | پس وقتی می‌شنوم «توپ توی زمین توست»، احساس غریبی نمی‌کنم.

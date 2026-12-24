@@ -1,0 +1,68 @@
+# Workplace politics | سیاست‌بازی در محل کار | 🗂️ | review
+@words
+office politics | سیاست‌بازی اداری، زیرآب‌زنی اداری | I love my work, but I hate *office politics*. | عاشق کارم هستم، ولی از سیاست‌بازی‌های اداری متنفرم.
+read between the lines | منظور پنهان را فهمیدن | He says he's fine, but *read between the lines*. | می‌گوید خوب است، ولی حرف نگفته‌اش را هم بشنو.
+throw under the bus | قربانی کردن، تقصیر را گردن کسی انداختن | His partner was *thrown under the bus* to save the company. | شریکش را قربانی کردند تا شرکت را نجات دهند.
+take credit for | به نام خود تمام کردن | Kevin always *takes credit for* my ideas. | کوین همیشه ایده‌های من را به نام خودش تمام می‌کند.
+scapegoat | سپر بلا، کسی که تقصیر گردنش می‌افتد | They needed a *scapegoat*, so they blamed the intern. | به یک سپر بلا نیاز داشتند، پس تقصیر را گردن کارآموز انداختند.
+micromanage | در ریزترین کارها دخالت کردن | Please don't *micromanage* me; I know my job. | لطفاً در ریز کارهایم دخالت نکن؛ کارم را بلدم.
+passive-aggressive | پرخاشگر منفعل، نیش‌دار و غیرمستقیم | She left a *passive-aggressive* note on the fridge. | یادداشتی نیش‌دار روی یخچال گذاشت.
+hidden agenda | نیت پنهان، هدف پشت پرده | He's too friendly; he must have a *hidden agenda*. | زیادی مهربان است؛ حتماً نیت پنهانی دارد.
+favoritism | پارتی‌بازی، تبعیض | People complained about *favoritism* in the team. | افراد از پارتی‌بازی در تیم شکایت داشتند.
+through the grapevine | از این و آن، دهان‌به‌دهان | I heard *through the grapevine* that Sara got engaged. | از این و آن شنیدم که سارا نامزد کرده.
+in the loop | در جریان، باخبر | Please keep me *in the loop* while I'm on vacation. | لطفاً در مدتی که مرخصی هستم مرا در جریان بگذار.
+per my last email | همان‌طور که در ایمیل قبلی گفتم | *Per my last email*, the deadline was yesterday. | همان‌طور که در ایمیل قبلی گفتم، مهلت دیروز بود.
+with all due respect | با کمال احترام | *With all due respect*, I think you're wrong. | با کمال احترام، فکر می‌کنم اشتباه می‌کنید.
+going forward | از این به بعد | *Going forward*, all meetings will start at nine. | از این به بعد همه‌ی جلسه‌ها ساعت نه شروع می‌شوند.
+power struggle | جنگ قدرت | There's a *power struggle* between the two brothers. | بین آن دو برادر جنگ قدرت است.
+undermine | تضعیف کردن، زیر پای کسی را خالی کردن | Don't *undermine* your sister in front of the kids. | جلوی بچه‌ها خواهرت را تضعیف نکن.
+suck up to | چاپلوسی کسی را کردن | He *sucks up to* the boss every morning. | هر روز صبح چاپلوسی رئیس را می‌کند.
+chain of command | سلسله‌مراتب | In the army, you must respect the *chain of command*. | در ارتش باید به سلسله‌مراتب احترام بگذاری.
+tread carefully | با احتیاط رفتار کردن | It's a sensitive topic, so *tread carefully*. | موضوع حساسی است، پس با احتیاط جلو برو.
+pull strings | پارتی‌بازی کردن، از آشنا استفاده کردن | Her father *pulled strings* to get her the job. | پدرش از آشناهایش استفاده کرد تا آن شغل را برایش جور کند.
+@grammar | خواندنِ بین خطوط
+ایرانی‌ها استاد حرف غیرمستقیم‌اند: وقتی می‌گوییم «قابل ندارد»، همه می‌دانند باید پول داد! محیط کار انگلیسی‌زبان هم تعارف خودش را دارد:
+`That's an interesting idea.` یعنی اغلب: قانع نشده‌ام.
+`I'll keep it in mind.` یعنی اغلب: احتمالاً کاری نمی‌کنم.
+`Correct me if I'm wrong, but…` یعنی: مطمئنم حق با من است.
+`With all due respect, …` یعنی: الان مخالفت می‌کنم.
+`Per my last email` یعنی: ایمیلم را نخوانده‌ای!
+سرنخ‌های زبانی: `not exactly`، `a bit`، `I'm not sure that…` و `perhaps` معمولاً یک «نه»ی نرم را می‌پوشانند.
+`I'm not sure that's the best option.` (به نظرم گزینه‌ی خوبی نیست.)
+اشتباه رایج: فارسی‌زبان‌ها جمله را لفظی می‌فهمند و از `interesting` خوشحال می‌شوند. به لحن و قدم بعدی گوش کن: اگر سؤال و تاریخ مشخص نیامد، جواب احتمالاً «نه» است.
+@drill
+"I'll keep it in mind," the boss said, and changed the subject. He probably ___ the idea. | won't use | loves | has already bought | عوض کردن موضوع یعنی علاقه‌ای ندارد.
+"Per my last email, the file is attached." The writer is ___. | annoyed | in love | half asleep | این عبارت یعنی «قبلاً گفته بودم» و کمی دلخوری دارد.
+"With all due respect, that won't work." The speaker ___. | disagrees | agrees | is saying goodbye | این عبارت مقدمه‌ی مؤدبانه‌ی مخالفت است.
+"It's not exactly cheap." It is ___. | expensive | free | cheap | `not exactly` منفیِ نرم است: یعنی گران است.
+"I'm not sure that's the best option, Dara." She thinks the option is ___. | bad | perfect | the only one | «مطمئن نیستم» این‌جا یک «نه»ی مؤدبانه است.
+"Perhaps we could look at this again?" The speaker wants to ___ it. | change | celebrate | sign | درخواست بازبینی یعنی هنوز راضی نیست.
+"Correct me if I'm wrong, but the meeting was at nine." The speaker is ___ about the time. | fairly sure | completely lost | joking | کسی که این را می‌گوید معمولاً مطمئن است.
+"You're a bit late." It was 10:30, and the meeting began at 9. "A bit" is ___. | an understatement | the exact truth | a compliment | یک ساعت و نیم «کمی» نیست؛ عمداً کوچک‌نمایی شده.
+@scene | Kind Regards | با احترام
+Kevin: Morning, Mina! Love your shoes. So, any news about that old film? | صبح بخیر، مینا! عاشق کفش‌هات شدم. راستی، خبری از اون فیلم قدیمی نیست؟
+Mina: Funny. I never told you about a film, Kevin. | جالبه. من هیچ‌وقت درباره‌ی فیلم چیزی بهت نگفتم، کوین.
+Kevin: Oh, you know. I heard it through the grapevine. | خب، می‌دونی دیگه. از این و اون شنیدم.
+Grace: Mina, my office. Kevin, your deadline was yesterday. | مینا، بیا دفترم. کوین، مهلت کارت دیروز بود.
+Grace: Read this. "Dear Grace, per my last email, we would hate to see your studio lose business." | این رو بخون. «گریس عزیز، همان‌طور که در ایمیل قبلی گفتم، دلمان نمی‌خواهد شاهد از دست رفتن مشتری‌های استودیوی شما باشیم.»
+Mina: That sounds polite. | مؤدبانه به نظر میاد.
+Grace: Read between the lines. "Going forward, we trust you will choose your team wisely. Kind regards." | منظور پشتش رو بخون. «اطمینان داریم از این پس تیمتان را هوشمندانه انتخاب می‌کنید. با احترام.»
+Mina: He wants you to fire me. | می‌خواد من رو اخراج کنید.
+Grace: He wants a scapegoat. And he has somebody in this office who keeps him in the loop. | اون یه سپر بلا می‌خواد. و یکی رو توی این دفتر داره که در جریان نگهش می‌داره.
+Mina: Kevin. He knew about the film. | کوین. از فیلم خبر داشت.
+Grace: He's been sucking up to every rich client all year. Tread carefully, though. We need proof. | یه ساله داره چاپلوسی هر مشتری پولداری رو می‌کنه. ولی با احتیاط برو جلو. مدرک لازم داریم.
+Mina: So what will you write back? | خب چی جواب می‌دید؟
+Grace: "Dear sir, with all due respect, my team is excellent." | «آقای محترم، با کمال احترام، تیم من عالی است.»
+Mina: You're not throwing me under the bus? | من رو قربانی نمی‌کنید؟
+Grace: Not today. Now look at the signature. | امروز نه. حالا امضاش رو نگاه کن.
+Mina: Martin Crane. Not Mr. Bennett. | مارتین کرین. نه آقای بنت.
+Grace: Exactly. I called Bennett. He's never seen this email. There's a power struggle, Mina, and he's losing it. | دقیقاً. به بنت زنگ زدم. اصلاً این ایمیل رو ندیده بود. اون‌جا جنگ قدرته، مینا، و بنت داره می‌بازه.
+@questions
+Why is Mina suspicious of Kevin? | He knows about the film | He wears new shoes | He wrote the email
+What does the email really mean? | Grace should fire Mina | Grace's work is excellent | Crane wants to buy the studio
+What does Grace learn from Mr. Bennett? | He didn't know about the email | He wrote the email himself | He is moving away
+@culture | "After you" at the office | «اول شما» در محل کار
+At my first job abroad, I said "No, thank you" to coffee and waited for them to ask again. | در اولین کارم در خارج، به تعارف قهوه گفتم «نه، ممنون» و منتظر ماندم دوباره تعارف کنند.
+They never did, because here one "no" is enough. | هیچ‌وقت نکردند، چون این‌جا یک «نه» کافی است.
+Back home, we call this polite dance taarof. | ما در وطن به این رقص مؤدبانه «تعارف» می‌گوییم.
+Now I drink my coffee the first time, and I offer things twice. | حالا همان بار اول قهوه‌ام را می‌خورم، ولی خودم هر چیزی را دو بار تعارف می‌کنم.

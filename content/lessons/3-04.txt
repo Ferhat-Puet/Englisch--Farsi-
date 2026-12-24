@@ -1,0 +1,70 @@
+# Health and habits | سلامتی و عادت‌ها | 🥗 | daily
+@words
+habit | عادت | Drinking water in the morning is a good *habit*. | آب خوردن در صبح عادت خوبی است.
+health | سلامتی | Your *health* is more important than your job. | سلامتی‌ات از کارت مهم‌تر است.
+unhealthy | ناسالم | Sitting all day at a desk is *unhealthy*. | تمام روز پشت میز نشستن ناسالم است.
+diet | رژیم غذایی | The doctor says my *diet* has too much salt. | دکتر می‌گوید رژیم غذایی‌ام زیادی نمک دارد.
+weight | وزن | The nurse checked my *weight* and my height. | پرستار وزن و قدم را اندازه گرفت.
+lose weight | لاغر شدن، وزن کم کردن | He walks every day because he wants to *lose weight*. | هر روز پیاده‌روی می‌کند چون می‌خواهد وزن کم کند.
+junk food | غذای ناسالم، هله‌هوله | Teenagers often eat too much *junk food*. | نوجوان‌ها اغلب زیادی هله‌هوله می‌خورند.
+fresh air | هوای تازه | Let's go outside, I need some *fresh air*. | بیا برویم بیرون، هوای تازه لازم دارم.
+energy | انرژی | I have no *energy* after work. | بعد از کار هیچ انرژی‌ای ندارم.
+stress | استرس، فشار عصبی | Too much *stress* can make you ill. | استرس زیاد می‌تواند تو را مریض کند.
+muscle | عضله، ماهیچه | I pulled a *muscle* in my leg. | عضله‌ی پایم گرفت.
+sweat | عرق کردن | I always *sweat* when I climb the stairs. | وقتی از پله‌ها بالا می‌روم همیشه عرق می‌کنم.
+stretch | کشش دادن، کش آمدن | *Stretch* your back after sitting for an hour. | بعد از یک ساعت نشستن، کمرت را بکش.
+avoid | دوری کردن از، پرهیز کردن از | Try to *avoid* strong tea in the evening. | سعی کن عصرها از چای پررنگ پرهیز کنی.
+cut down on | کم کردن (مصرف) | I put three sugars in my tea, so I must *cut down on* sugar. | سه تا قند با چایم می‌خورم، پس باید قند را کم کنم.
+skip | جا انداختن، نخوردن یا نرفتن | Don't *skip* breakfast before a long day. | قبل از یک روز طولانی صبحانه را حذف نکن.
+nap | چرت | After the Friday family lunch, Grandpa takes a *nap*. | بعد از ناهار خانوادگی جمعه، پدربزرگ چرت می‌زند.
+vitamin | ویتامین | Oranges are full of *vitamin* C. | پرتقال پر از ویتامین C است.
+regularly | مرتب، به‌طور منظم | People who exercise *regularly* sleep better. | کسانی که مرتب ورزش می‌کنند بهتر می‌خوابند.
+in shape | خوش‌فرم، سرحال | She swims every morning to stay *in shape*. | هر روز صبح شنا می‌کند تا روی فرم بماند.
+@grammar | زیادی یا کافی؟ too much و enough
+`too` یعنی «زیادی، بیش از حد» و همیشه یعنی مشکلی هست:
+`too much` + اسم غیرقابل‌شمارش: `too much sugar` = قند زیادی
+`too many` + اسم جمع: `too many cookies` = کلوچه‌ی زیادی
+`too` + صفت: `too tired` = زیادی خسته
+
+`enough` یعنی «کافی» و جایش مهم است:
+قبل از اسم: `enough time` = وقت کافی
+بعد از صفت: `old enough` = به اندازه‌ی کافی بزرگ
+
+`I drink too much coffee.` = زیادی قهوه می‌خورم.
+`You don't sleep enough.` = به اندازه‌ی کافی نمی‌خوابی.
+`The soup isn't hot enough.` = سوپ به اندازه‌ی کافی داغ نیست.
+
+اشتباه رایج ۱: چون در فارسی «کافی» قبل از صفت می‌آید، می‌گوییم `enough big` ❌. درست: `big enough`.
+اشتباه رایج ۲: `too` همان «خیلی» نیست. برای تعریف کردن `very` بگو: `The food is very good.` نه `too good`.
+@drill
+I drink ___ tea. | too much | too many | too | چای غیرقابل‌شمارش است: too much.
+There are ___ people in this room. | too many | too much | enough much | people جمع است: too many.
+This bag isn't ___ for my laptop. | big enough | enough big | too much big | enough بعد از صفت می‌آید.
+We don't have ___ to finish today. | enough time | time too much | too time | enough قبل از اسم می‌آید.
+I'm ___ to cook tonight. | too tired | too much tired | tired too | قبل از صفت فقط too می‌آید، نه too much.
+You eat too ___ sweets. | many | much | enough | sweets جمع و قابل‌شمارش است: many.
+He isn't ___ to drive. He's fifteen. | old enough | enough old | too much old | صفت + enough: old enough.
+There is too ___ salt in this soup. | much | many | lot | نمک غیرقابل‌شمارش است: much.
+@scene | Not Enough Sleep | خواب ناکافی
+Grace: Mina, is that your fourth coffee? That's too much. | مینا، این چهارمین قهوه‌ات است؟ خیلی زیاد است.
+Mina: I know. It's a bad habit. I haven't slept enough lately. | می‌دانم. عادت بدی است. این اواخر به اندازه‌ی کافی نخوابیده‌ام.
+Grace: Too much stress at work? | استرس کار زیاد است؟
+Mina: No, no. I'm just... busy in the evenings. | نه، نه. فقط... شب‌ها کار دارم.
+Grace: You skipped lunch again. Have you lost weight? And why is there dust in your hair? | باز هم ناهار نخوردی. لاغر شده‌ای؟ چرا توی موهایت خاک است؟
+Mina: Oh! I'm cleaning. I need to stay in shape. | وای! دارم خانه‌تکانی می‌کنم. باید روی فرم بمانم.
+Grace: Well, get some fresh air, and take a nap on Sunday. You need energy. | خب، کمی هوای تازه بخور و یکشنبه یک چرت بزن. انرژی لازم داری.
+Mina: I will. Is everything okay? You look worried, too. | چشم. همه چیز روبه‌راه است؟ تو هم نگران به نظر می‌رسی.
+Grace: Mr. Bennett called. He has a new project for us, a very big one. | آقای بنت زنگ زد. یک پروژه‌ی جدید برای ما دارد، خیلی بزرگ.
+Mina: That's wonderful! Do we have enough people for it? | چه عالی! برایش به اندازه‌ی کافی آدم داریم؟
+Grace: We have you. He asked for you, Mina. | تو را داریم. خواسته تو انجامش بدهی، مینا.
+Mina: For me? Where is the project? | من؟ پروژه کجاست؟
+Grace: He didn't say. He only said, "Mina knows the street very well." | نگفت. فقط گفت: «مینا آن خیابان را خیلی خوب می‌شناسد.»
+@questions
+What is Mina's bad habit? | too much coffee | too much junk food | too many naps
+Why is there dust in Mina's hair? | She is cleaning in the evenings. | She fell on the street. | She painted the office.
+What did Mr. Bennett say about Mina? | She knows the street very well. | She drinks too much coffee. | She is too young.
+@culture | A Walk by the Water Lilies | قدم زدن کنار نیلوفرها
+In Kermanshah, a good walk is the best medicine. | در کرمانشاه یک پیاده‌روی خوب بهترین دواست.
+Near the city there is a small lake called Sarab-e Niloufar. | نزدیک شهر دریاچه‌ی کوچکی هست به اسم سراب نیلوفر.
+In the warm months, water lilies cover part of the water. | در ماه‌های گرم، نیلوفرهای آبی بخشی از آب را می‌پوشانند.
+We walk a little, sit down on a blanket, and eat too much. | کمی قدم می‌زنیم، روی زیرانداز می‌نشینیم و زیادی می‌خوریم.

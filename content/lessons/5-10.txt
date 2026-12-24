@@ -1,0 +1,69 @@
+# Confessions | اعتراف‌ها | 🕯️ | review
+@words
+confess | اعتراف کردن | Farhad *confessed* that he had broken the window. | فرهاد اعتراف کرد که پنجره را او شکسته است.
+guilt | احساس گناه، عذاب وجدان | Sara couldn't sleep because of her *guilt*. | سارا از عذاب وجدان خوابش نمی‌برد.
+unforgivable | نابخشودنی | What he did to his brother was *unforgivable*. | کاری که با برادرش کرد نابخشودنی بود.
+burden | بار، سنگینی | A secret like that is a heavy *burden*. | چنین رازی بار سنگینی است.
+conscience | وجدان | My *conscience* is clear; I did nothing wrong. | وجدانم راحت است؛ کار بدی نکردم.
+get it off your chest | حرف دل را زدن و سبک شدن | Tell me about it and *get it off your chest*. | برایم تعریف کن و خودت را سبک کن.
+sacrifice | فداکاری، از چیزی گذشتن | My parents made many *sacrifices* for us. | پدر و مادرم خیلی برای ما فداکاری کردند.
+haunt | رها نکردن (فکر، خاطره)، مدام به سراغ آمدن | That terrible night still *haunts* him. | آن شب وحشتناک هنوز رهایش نمی‌کند.
+take the blame | تقصیر را گردن گرفتن | Dara *took the blame* for his little brother. | دارا تقصیر برادر کوچکش را گردن گرفت.
+live a lie | با دروغ زندگی کردن | I can't *live a lie* any longer. | دیگر نمی‌توانم با دروغ زندگی کنم.
+forgiveness | بخشش | He wrote a long letter and asked for *forgiveness*. | نامه‌ی بلندی نوشت و طلب بخشش کرد.
+deserve | سزاوار بودن، حق کسی بودن | You worked hard, and you *deserve* a vacation. | سخت کار کردی و حقت است به تعطیلات بروی.
+second chance | فرصت دوباره | Everyone needs a *second chance* sometimes. | هر کسی گاهی به فرصت دوباره نیاز دارد.
+make amends | جبران کردن | She baked sweets for Nowruz to *make amends*. | برای جبران، شیرینی نوروز پخت.
+own up to | گردن گرفتن، پذیرفتن | A real friend *owns up to* his mistakes. | دوست واقعی اشتباه‌هایش را گردن می‌گیرد.
+pretend | وانمود کردن | The children *pretended* to be asleep. | بچه‌ها وانمود کردند که خواب‌اند.
+from the bottom of my heart | از ته دل | I want to thank you *from the bottom of my heart*. | می‌خواهم از ته دل از شما تشکر کنم.
+no matter what | هر اتفاقی هم بیفتد | I'll love you *no matter what*. | هر اتفاقی هم بیفتد، دوستت خواهم داشت.
+deep down | ته دل | *Deep down*, he knew she was right. | ته دلش می‌دانست که حق با اوست.
+sooner or later | دیر یا زود | *Sooner or later*, everyone will find out. | دیر یا زود همه می‌فهمند.
+@grammar | شرطی ترکیبی: گذشته‌ای که هنوز اثر دارد
+گاهی چیزی در گذشته اتفاق نیفتاده، ولی نتیجه‌اش به همین الان مربوط است. آن وقت دو نوع شرطی را ترکیب می‌کنیم:
+
+`If + had + p.p.` (گذشته) و بعد `would + فعل ساده` (حال):
+`If I had studied medicine, I would be a doctor now.` = اگر پزشکی خوانده بودم، الان دکتر بودم.
+`If she hadn't left, she would still be famous.` = اگر نرفته بود، هنوز مشهور بود.
+
+برعکسش هم ممکن است؛ یک ویژگی همیشگی که روی گذشته اثر گذاشته:
+`If I were braver, I would have told you.` = اگر آدم شجاع‌تری بودم، بهت گفته بودم.
+
+در فارسی هر دو طرف جمله شبیه هم‌اند: «اگر نرفته بود، الان اینجا بود». برای همین فارسی‌زبان‌ها معمولاً می‌گویند `would have been here now`.
+راه ساده: دنبال `now, today, still` بگرد. اگر نتیجه مال الان است، `would` + فعل ساده؛ اگر مال گذشته است، `would have` + p.p.
+@drill
+If I had slept last night, I ___ so tired now. | wouldn't be | wouldn't have been | won't be | نتیجه مربوط به الان (now) است: would + فعل ساده.
+If she ___ the truth years ago, she would be free today. | had told | would tell | has told | علت در گذشته است، پس بعد از if شکل had + p.p. می‌آید.
+If Farhad had stayed in Kermanshah, he ___ near his family now. | would live | would have lived | will live | نتیجه حال است (now)، پس would live.
+If I ___ braver, I would have spoken to her yesterday. | were | am | would be | ویژگی خیالیِ همیشگی بعد از if با were می‌آید.
+If you hadn't helped me then, I ___ here today. | wouldn't be | wouldn't have be | am not | today نشان می‌دهد نتیجه مربوط به حال است.
+We would still have the house if he ___ it. | hadn't sold | wouldn't have sold | doesn't sell | فروش در گذشته بوده: hadn't sold.
+If Sara weren't so honest, she ___ to us last week. | would have lied | would lied | will have lied | نتیجه مربوط به هفته‌ی گذشته است: would have + p.p.
+If they had saved some money, they ___ rich now. | would be | would been | had been | نتیجه در زمان حال است: would be.
+@scene | The woman upstairs | زن طبقه‌ی بالا
+Mina: Mrs. Finch? May I come in? I brought back your cake plate. | خانم فینچ؟ می‌تونم بیام تو؟ بشقاب کیکتون رو آوردم.
+Mrs. Finch: Of course, dear. The tea is ready. | البته عزیزم. چای حاضره.
+Mina: That cup. It has a little blue bird. | اون فنجون. یه پرنده‌ی آبیِ کوچیک داره.
+Mrs. Finch: I've had it for more than thirty years. | بیشتر از سی ساله که دارمش.
+Mina: I know. I've seen it in a photo, in Eleanor Voss's hand. | می‌دونم. توی یه عکس دیدمش، توی دست النور واس.
+Mrs. Finch: Ah. So the bird gave me away. | آه. پس پرنده لوم داد.
+Mina: You don't have to pretend with me. No matter what you did. | لازم نیست پیش من وانمود کنین. هر کاری هم که کرده باشین.
+Mrs. Finch: Deep down, I hoped you'd ask. It's time I got it off my chest. I am Eleanor. | ته دلم امیدوار بودم بپرسی. وقتشه حرف دلم رو بزنم. من النورم.
+Mina: All this time... right above my kitchen. | تمام این مدت... درست بالای آشپزخونه‌ی من.
+Mrs. Finch: I never stole a cent. My conscience is clear. But I let the world believe it, and Jack's father knew why. | من یه سنت هم ندزدیدم. وجدانم راحته. ولی گذاشتم دنیا باور کنه، و پدر جک می‌دونست چرا.
+Mina: So that was the promise. Jack was protecting you! | پس اون قول این بود. جک داشت از شما محافظت می‌کرد!
+Mrs. Finch: Don't be too hard on him. If he had talked, I would be in some other town now, hiding again. | خیلی بهش سخت نگیر. اگه حرف زده بود، من الان توی یه شهر دیگه بودم و باز قایم شده بودم.
+Mina: I called him a liar. That was unforgivable. | من بهش گفتم دروغگو. نابخشودنی بود.
+Mrs. Finch: You can make amends, dear. I've been living a lie for thirty years. | تو می‌تونی جبران کنی عزیزم. من سی ساله که با دروغ زندگی می‌کنم.
+Mina: Why did you do it? Who were you hiding from? | چرا این کار رو کردین؟ از کی قایم می‌شدین؟
+Mrs. Finch: From a man called Victor Crane. Sit down. It's a long story. | از مردی به اسم ویکتور کرین. بشین. قصه‌اش درازه.
+@questions
+How does Mina know who Mrs. Finch really is? | She recognizes the cup from the photo. | Jack finally tells her. | She finds her passport.
+Why does Mina feel bad? | She was unfair to Jack. | She broke the cup. | She stole some money.
+What does Mrs. Finch say about the stolen money? | She never took it. | She gave it to Jack's father. | She still has it upstairs.
+@culture | The moon behind the cloud | ماه پشت ابر
+When a secret comes out, Iranians say, "The moon doesn't stay behind the cloud." | وقتی رازی فاش می‌شود، ایرانی‌ها می‌گویند: «ماه پشت ابر نمی‌ماند.»
+It means that sooner or later, the truth will shine. | یعنی دیر یا زود حقیقت می‌درخشد.
+In English, people simply say, "The truth will come out." | در انگلیسی خیلی ساده می‌گویند: «حقیقت بیرون می‌آید.»
+I love that our version is a small picture of the night sky. | این را دوست دارم که مالِ ما تصویر کوچکی از آسمان شب است.

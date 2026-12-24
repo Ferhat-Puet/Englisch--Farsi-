@@ -1,0 +1,72 @@
+# Phrasal verbs for emotion and conflict | فعل‌های عبارتیِ احساس و کشمکش | 💥 | film
+@words
+break down | از پا درآمدن و گریه کردن، خراب شدن | She *broke down* when she heard the news. | وقتی خبر را شنید، از پا درآمد و گریه کرد.
+blow up | از عصبانیت منفجر شدن، منفجر شدن | My father *blew up* when he saw the car. | پدرم ماشین را که دید، از عصبانیت منفجر شد.
+stand up to | جلوی کسی ایستادن | Someone has to *stand up to* that man. | یکی باید جلوی آن مرد بایستد.
+back off | عقب کشیدن، دست برداشتن | *Back off* and leave my brother alone! | برو عقب و دست از سر برادرم بردار!
+take on | به عهده گرفتن، به مبارزه رفتن با | You can't *take on* so much work alone. | نمی‌توانی این‌همه کار را تنها به عهده بگیری.
+get to | اعصاب کسی را خرد کردن، اثر گذاشتن بر | Don't let his jokes *get to* you. | نگذار شوخی‌هایش اعصابت را خرد کند.
+work out | درست شدن، به نتیجه رسیدن، ورزش کردن | Don't worry, everything will *work out*. | نگران نباش، همه‌چیز درست می‌شود.
+pick on | گیر دادن به، اذیت کردن | The older boys always *picked on* Dara at school. | پسرهای بزرگ‌تر همیشه در مدرسه دارا را اذیت می‌کردند.
+lash out | ناگهان پریدن به کسی | He *lashes out* at people when he's tired. | وقتی خسته است به آدم‌ها می‌پرد.
+open up | سفره‌ی دل را باز کردن، باز شدن | It took him months to *open up* to me. | ماه‌ها طول کشید تا سفره‌ی دلش را برایم باز کند.
+fall apart | از هم پاشیدن | Without Grandma, this family would *fall apart*. | بدون مادربزرگ این خانواده از هم می‌پاشد.
+crack up | از خنده روده‌بر شدن | We *cracked up* when the cat stole the kebab. | وقتی گربه کباب را دزدید، از خنده روده‌بر شدیم.
+shut out | به خود راه ندادن، بیرون نگه داشتن | After the divorce, Farhad *shut out* all his friends. | فرهاد بعد از طلاق هیچ‌کدام از دوستانش را به خود راه نداد.
+go off | به صدا درآمدن (زنگ)، منفجر شدن | My alarm *went off* at five in the morning. | ساعتم پنج صبح زنگ زد.
+storm out | با عصبانیت بیرون زدن | She threw the papers down and *stormed out*. | کاغذها را پرت کرد و با عصبانیت بیرون زد.
+let out | از خود درآوردن (جیغ، آه)، بیرون دادن | Shirin *let out* a scream when the lights went off. | وقتی چراغ‌ها خاموش شد، شیرین جیغ کشید.
+pull through | جان سالم به در بردن، از سر گذراندن | He was very ill, but he *pulled through*. | خیلی مریض بود، اما از سر گذراند.
+come around | نظرش برگشتن، کوتاه آمدن، سر زدن | Give your parents time, they'll *come around*. | به پدر و مادرت وقت بده، نظرشان برمی‌گردد.
+drift apart | کم‌کم از هم دور شدن | We were best friends, but we *drifted apart*. | بهترین دوست هم بودیم، اما کم‌کم از هم دور شدیم.
+push around | زور گفتن به | A good boss doesn't *push around* the new people. | رئیس خوب به تازه‌واردها زور نمی‌گوید.
+@grammar | یک فعل، چند معنی
+فعل‌های عبارتی معمولاً یک معنی ملموس دارند و یک معنی احساسی. اگر اولی را تصور کنی، دومی یادت می‌ماند.
+
+`break down`: `The car broke down.` = ماشین خراب شد. / `She broke down.` = از پا درآمد و گریه کرد.
+`blow up`: `The bomb blew up.` = بمب منفجر شد. / `He blew up at me.` = از عصبانیت سر من منفجر شد.
+`turn down`: `Turn down the music.` = صدا را کم کن. / `She turned down the offer.` = پیشنهاد را رد کرد.
+`work out`: `I work out.` = ورزش می‌کنم. / `It worked out.` = درست شد.
+
+از کجا بفهمی؟ به فاعل و مفعول نگاه کن: ماشین گریه نمی‌کند!
+
+نکته‌ی ضمیر: در فعل‌های جداشدنی ضمیر وسط می‌آید: `Turn it down`، نه `Turn down it`.
+ولی فعل‌هایی که با حرف اضافه تمام می‌شوند جدا نمی‌شوند: `Stand up to him`، `Don't pick on her`.
+
+اشتباه رایج فارسی‌زبان‌ها: انداختن کلمه‌ی کوچک. `He broke` یعنی «شکست»؛ `He broke down` چیز دیگری است.
+@drill
+The offer was bad, so she turned ___. | it down | down it | it | ضمیر وسط فعل جداشدنی می‌آید: turned it down.
+Our car broke ___ on the road to Kermanshah. | down | up | off | خراب شدن ماشین break down است.
+You have to stand up ___ him. | to | at | for to | جلوی کسی ایستادن: stand up to someone.
+Why do you always pick ___? | on me | me on | on I | این فعل جدا نمی‌شود: pick on me.
+We had problems at first, but everything worked ___ in the end. | out | on | off | «درست شدن» می‌شود work out.
+The fire alarm ___ off, and everybody ran outside. | went | made | took | به صدا درآمدن زنگ می‌شود go off.
+He was so angry that he ___ out and forgot his coat. | stormed | storm | storming | گذشته است: stormed out یعنی با عصبانیت بیرون زد.
+Nobody can push ___ in her own shop. | Sara around | around to Sara | Sara to | زور گفتن به کسی: push someone around.
+@scene | Bennett blows up | بنت منفجر می‌شود
+Mr. Bennett: What do you mean, you've already decided? It's my company! | یعنی چی که تصمیم گرفتین؟ این شرکت منه!
+Mina: Grace, is he on the phone with his investors? | گریس، داره با سرمایه‌گذارهاش حرف می‌زنه؟
+Grace: For an hour. First he tried to calm them, and then he blew up. | یه ساعته. اول سعی کرد آرومشون کنه، بعد منفجر شد.
+Mr. Bennett: No! You back off! You can't push me around like this! | نه! شما برین عقب! نمی‌تونین این‌جوری به من زور بگین!
+Mina: I've never heard anyone stand up to them. | تا حالا نشنیده بودم کسی جلوشون وایسه.
+Mr. Bennett: What are you two looking at? | شما دو تا به چی نگاه می‌کنین؟
+Grace: Don't lash out at us, please. We're not the enemy. | به ما نپرین لطفاً. ما که دشمن نیستیم.
+Mr. Bennett: You're right. I'm sorry. They got to me. | حق با شماست. ببخشید. اعصابم رو خرد کردن.
+Mina: What did they say? | چی گفتن؟
+Mr. Bennett: That I'm too soft. They want to tear the Aurora down as soon as possible. | که من زیادی نرمم. می‌خوان هرچه زودتر آئورورا رو خراب کنن.
+Mina: And you? What do you want? | شما چی؟ شما چی می‌خواین؟
+Mr. Bennett: When my father's business fell apart, my mother broke down every night. Except Saturdays. | وقتی کار پدرم از هم پاشید، مادرم هر شب گریه می‌کرد. به‌جز شنبه‌ها.
+Mina: Because on Saturdays you went to the Aurora. | چون شنبه‌ها می‌رفتین آئورورا.
+Mr. Bennett: She laughed there. I'd forgotten that. | اونجا می‌خندید. این رو یادم رفته بود.
+Mina: Then help us. We can take them on together. | پس کمکمون کنین. با هم می‌تونیم به جنگشون بریم.
+Mr. Bennett: It's too late to open up old wounds. I have to go. | برای باز کردن زخم‌های کهنه دیر شده. باید برم.
+Grace: He didn't turn you down, Mina. He just stormed out. That's different. | ردت نکرد مینا. فقط با عصبانیت بیرون زد. این فرق داره.
+@questions
+Who does Mr. Bennett shout at on the phone? | his investors | his mother | the contractor
+Why were Saturdays special for Mr. Bennett's mother? | They went to the Aurora, and she laughed. | She visited her sister. | She worked in a café.
+What do the investors want? | to tear down the cinema quickly | to restore the cinema | to give Mina more time
+@culture | A garden to calm down in | باغی برای آرام شدن
+A traditional Persian garden has straight paths, tall trees and running water. | باغ سنتی ایرانی راه‌های صاف، درخت‌های بلند و آب روان دارد.
+Often two water channels cross and divide the garden into four parts. | خیلی وقت‌ها دو جوی آب از هم می‌گذرند و باغ را چهار قسمت می‌کنند.
+We call this plan "chahar bagh", or "four gardens". | به این طرح «چهارباغ» می‌گوییم.
+When life gets to me, I close my eyes and listen to that water. | وقتی زندگی اعصابم را خرد می‌کند، چشم‌هایم را می‌بندم و به صدای آن آب گوش می‌دهم.

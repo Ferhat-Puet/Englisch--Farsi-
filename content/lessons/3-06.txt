@@ -1,0 +1,69 @@
+# Telling a story | قصه گفتن | 🔦 | film
+@words
+suddenly | ناگهان | *Suddenly*, all the lights went out. | ناگهان همه‌ی چراغ‌ها خاموش شد.
+while | وقتی که، در حالی که | Someone called *while* I was making tea. | وقتی داشتم چای درست می‌کردم کسی زنگ زد.
+once upon a time | یکی بود یکی نبود | *Once upon a time*, there was a poor king. | یکی بود یکی نبود، پادشاه فقیری بود.
+scene | صحنه | The last *scene* of the movie made me cry. | صحنه‌ی آخر فیلم اشکم را درآورد.
+character | شخصیت | My favorite *character* in the story is the old doctor. | شخصیت محبوبم در داستان دکتر پیر است.
+plot | طرح داستان، ماجرا | The actors were good, but the *plot* was boring. | بازیگرها خوب بودند، ولی داستان خسته‌کننده بود.
+ending | پایان (داستان) | My grandmother's stories always had a happy *ending*. | قصه‌های مادربزرگم همیشه پایان خوشی داشتند.
+hero | قهرمان | In this film, the *hero* is a small girl. | در این فیلم قهرمان یک دختر کوچولو است.
+villain | آدم بدِ داستان | The *villain* in the film always wore a black coat. | آدم بدِ فیلم همیشه پالتوی سیاه می‌پوشید.
+weird | عجیب‌وغریب | I had a *weird* dream about a talking fish. | خواب عجیبی درباره‌ی یک ماهی سخنگو دیدم.
+appear | ظاهر شدن، پیدا شدن | A man *appeared* at the window. | مردی جلوی پنجره ظاهر شد.
+disappear | ناپدید شدن | The cookies always *disappear* when Dara is in the kitchen. | هر وقت دارا در آشپزخانه است، شیرینی‌ها غیب می‌شوند.
+hide | پنهان شدن، پنهان کردن | The cat likes to *hide* under the bed. | گربه دوست دارد زیر تخت قایم شود.
+shadow | سایه | He was afraid of his own *shadow*. | او از سایه‌ی خودش هم می‌ترسید.
+silence | سکوت | After his words, there was a long *silence*. | بعد از حرف‌های او سکوتی طولانی برقرار شد.
+whisper | پچ‌پچ کردن، آهسته گفتن | Don't *whisper*, I want to hear it, too. | پچ‌پچ نکن، من هم می‌خواهم بشنوم.
+scream | جیغ زدن | Shirin saw a mouse and started to *scream*. | شیرین موشی دید و شروع کرد به جیغ زدن.
+footstep | صدای پا، قدم | We heard *footsteps* on the stairs at midnight. | نصفه‌شب از پله‌ها صدای پا شنیدیم.
+realize | فهمیدن، پی بردن | At the station, I *realized* that I had no ticket. | در ایستگاه فهمیدم که بلیت ندارم.
+flashlight | چراغ‌قوه | Take a *flashlight*, it's dark down there. | چراغ‌قوه بردار، آن پایین تاریک است.
+@grammar | داشتم می‌رفتم که…: گذشته‌ی استمراری
+برای صحنه‌ی داستان، کاری که در آن لحظه «داشت اتفاق می‌افتاد»، می‌گوییم `was / were` + فعل با `-ing`.
+این درست مثل «داشتم می‌خوردم» در فارسی است.
+
+`I was sleeping.` = خواب بودم.
+`They were waiting outside.` = بیرون منتظر بودند.
+`What were you doing?` = داشتی چه کار می‌کردی؟
+
+معمولاً یک کار بلند داریم و یک اتفاق کوتاه که وسطش می‌افتد. کار بلند: `was -ing`. اتفاق کوتاه: گذشته‌ی ساده.
+`I was cooking when the phone rang.` = داشتم آشپزی می‌کردم که تلفن زنگ زد.
+`While we were walking, it started to rain.` = وقتی داشتیم راه می‌رفتیم، باران گرفت.
+
+اشتباه رایج: جا انداختن `was`: `I sleeping when…` ❌. درست: `I was sleeping when…`
+
+یادت باشد: `I / he / she / it` با `was` و `you / we / they` با `were`.
+برای کارهای پشت سر هم، گذشته‌ی ساده کافی است: `He came in, sat down and cried.`
+@drill
+I ___ when you called. | was sleeping | sleeping | am sleeping | کار بلند در گذشته: was + ing.
+They ___ TV when the lights went out. | were watching | was watching | watching | با they همیشه were می‌آید.
+Sara was walking home when she ___ a scream. | heard | hears | hearing | اتفاق کوتاه وسط داستان: گذشته‌ی ساده.
+What ___ you doing at nine last night? | were | was | did | با you و doing کلمه‌ی were می‌آید.
+___ I was making tea, the phone rang. | While | During | Until | قبل از جمله‌ی کامل while می‌آید؛ during قبل از اسم است.
+It ___ when we left the house. | was raining | is raining | raining | صحنه‌ی گذشته: was raining.
+He opened the door, ___ in, and sat down. | came | was coming | comes | کارهای پشت سر هم: گذشته‌ی ساده.
+We ___ listening, so we didn't understand. | weren't | wasn't | didn't | منفی با we و listening می‌شود weren't.
+@scene | The Night the Lights Went Out | شبی که چراغ‌ها خاموش شد
+Leo: Tell us the story, Jack! Why did the Aurora close? | قصه‌اش را تعریف کن، جک! آرورا چرا بسته شد؟
+Jack: It was a winter night. Snow was falling, and people were waiting to see "The Last Light". | یک شب زمستانی بود. برف می‌بارید و مردم منتظر دیدن «آخرین نور» بودند.
+Leo: What was the plot? Did it have a villain? | داستانش چی بود؟ آدم بد هم داشت؟
+Jack: It had a king. And the hero was a poor man. He was cutting a road through a mountain for a woman he loved. | یک پادشاه داشت. قهرمانش هم مرد فقیری بود که به عشق زنی داشت توی کوه راه می‌کند.
+Mina: Wait. A man, a mountain and a queen? I know this story! It's Farhad and Shirin! | صبر کن. یک مرد، یک کوه و یک ملکه؟ من این قصه را بلدم! فرهاد و شیرین است!
+Leo: How do you know it? | تو از کجا بلدی؟
+Mina: It's from my home. The mountain is called Bisotun. My grandmother told me the story while she was cooking. | مال دیار من است. اسم کوهش بیستون است. مادربزرگم وقتی آشپزی می‌کرد برایم تعریف می‌کرد.
+Jack: Well, that night, everyone was watching the fourth reel. Suddenly, the lights went out. | خب، آن شب همه داشتند حلقه‌ی چهارم را می‌دیدند. ناگهان چراغ‌ها خاموش شد.
+Leo: Did people scream? | مردم جیغ زدند؟
+Jack: No, there was only silence. Then someone noticed that the last reel wasn't there. Nobody saw the ending. | نه، فقط سکوت بود. بعد یکی متوجه شد حلقه‌ی آخر نیست. هیچ‌کس پایانش را ندید.
+Mina: That's weird. How do you know all these details? | عجیب است. تو این همه جزئیات را از کجا می‌دانی؟
+Jack: My father was working here that night. | پدرم آن شب داشت اینجا کار می‌کرد.
+@questions
+Why does Mina know the story of the film? | It is an old story from her home. | She saw the film as a child. | Jack told her last week.
+What happened during the fourth reel? | The lights went out. | A fire started. | The snow stopped.
+Who was working at the cinema that night? | Jack's father | Leo's father | Mr. Bennett
+@culture | Stories in Stone | قصه‌هایی از سنگ
+When I was a child, I thought that stones could tell stories. | بچه که بودم، فکر می‌کردم سنگ‌ها می‌توانند قصه بگویند.
+In Persepolis, near Shiraz, they really do. | در تخت جمشید، نزدیک شیراز، واقعاً همین‌طور است.
+On the walls you can see people from many lands. They are bringing gifts to the king. | روی دیوارها مردمی از سرزمین‌های گوناگون را می‌بینی که دارند برای پادشاه هدیه می‌آورند.
+Each group is wearing its own clothes, so you can guess where they come from. | هر گروه لباس خودش را پوشیده و می‌توانی حدس بزنی از کجا آمده‌اند.

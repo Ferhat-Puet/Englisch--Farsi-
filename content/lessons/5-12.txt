@@ -1,0 +1,74 @@
+# Fame and cinema | شهرت و سینما | 🎬 | film
+@words
+celebrity | آدم مشهور، سلبریتی | A *celebrity* was eating at the next table. | یک آدم مشهور سر میز بغلی غذا می‌خورد.
+fame | شهرت | *Fame* didn't make her happy. | شهرت او را خوشبخت نکرد.
+premiere | اولین نمایش، افتتاحیه‌ی فیلم | The whole family came to the *premiere* of his film. | تمام خانواده به اولین نمایش فیلمش آمدند.
+red carpet | فرش قرمز | She walked down the *red carpet* in her mother's dress. | با لباس مادرش روی فرش قرمز راه رفت.
+audition | تست بازیگری | He was so nervous that he forgot his lines at the *audition*. | آن‌قدر مضطرب بود که در تست بازیگری متنش را یادش رفت.
+producer | تهیه‌کننده | The *producer* found the money for the film. | تهیه‌کننده پول فیلم را جور کرد.
+script | فیلم‌نامه | Dara wrote the *script* in only three weeks. | دارا فیلم‌نامه را فقط در سه هفته نوشت.
+sequel | قسمت بعدی، دنباله | The *sequel* wasn't as good as the first movie. | قسمت دوم به خوبی فیلم اول نبود.
+stunt | بدلکاری | The actor does all his own *stunts*. | آن بازیگر همه‌ی بدلکاری‌هایش را خودش انجام می‌دهد.
+critic | منتقد | The *critics* hated it, but the audience loved it. | منتقدها ازش متنفر بودند، اما تماشاگران عاشقش شدند.
+masterpiece | شاهکار | Many people call this old Iranian film a *masterpiece*. | خیلی‌ها این فیلم قدیمی ایرانی را شاهکار می‌دانند.
+box office | گیشه، فروش گیشه | The comedy was a surprise hit at the *box office*. | آن فیلم کمدی در گیشه موفقیتی غافلگیرکننده بود.
+spotlight | نورافکن، مرکز توجه | My brother loves being in the *spotlight*. | برادرم عاشق این است که مرکز توجه باشد.
+autograph | امضا (ی آدم مشهور) | She signed an *autograph* for every child. | برای هر بچه یک امضا داد.
+rehearsal | تمرین (نمایش) | We have our last *rehearsal* tonight. | امشب آخرین تمرینمان است.
+applause | تشویق، کف زدن | The *applause* went on for ten minutes. | تشویق ده دقیقه ادامه داشت.
+debut | اولین حضور هنری | The young singer made her *debut* in Kermanshah. | آن خواننده‌ی جوان اولین بار در کرمانشاه روی صحنه رفت.
+star in | نقش اصلی را بازی کردن در | She will *star in* a new series this fall. | او پاییز امسال در سریال جدیدی نقش اصلی را بازی می‌کند.
+flop | شکست (فیلم یا نمایش) | His first movie was a complete *flop*. | اولین فیلمش یک شکست کامل بود.
+cast | گروه بازیگران | The whole *cast* had dinner together after the show. | همه‌ی بازیگران بعد از نمایش با هم شام خوردند.
+@grammar | جمله‌ی کوتاه‌شده با ‎-ing‎ و ‎-ed‎
+در داستان‌ها و توضیح صحنه‌ی فیلم خیلی وقت‌ها به‌جای دو جمله‌ی کامل، یکی را کوتاه می‌کنیم. فاعل حذف می‌شود و فعل شکل `-ing` یا p.p. می‌گیرد.
+
+۱) فاعل خودش کار را می‌کند: `-ing`
+`Walking home, I met Leo.` = در راه خانه که قدم می‌زدم، لئو را دیدم.
+`Not knowing the answer, she smiled.` = چون جواب را نمی‌دانست، لبخند زد.
+
+۲) کار روی فاعل انجام شده: p.p.
+`Shocked by the news, he sat down.` = شوکه از خبر، نشست.
+`Built in 1920, the cinema is still strong.` = این سینما که در ۱۹۲۰ ساخته شده، هنوز محکم است.
+
+۳) اگر یک کار کامل پیش از دیگری تمام شده: `Having + p.p.`
+`Having finished dinner, we left.` = شام را که تمام کردیم، رفتیم.
+
+اشتباه رایج: فاعل دو قسمت باید یکی باشد.
+`Walking home, the rain started` غلط است؛ باران که قدم نمی‌زد! بگو `Walking home, I got wet.`
+
+در فارسی «ـان» (دوان، خندان) و «در حالی که» همین کار را می‌کنند: `She came in laughing.` = خندان وارد شد.
+@drill
+___ the truth, Jack said nothing. | Knowing | Known | Know | جک خودش می‌داند، پس شکل ‎-ing‎ می‌آید.
+___ by the applause, she started to cry. | Surprised | Surprising | Surprise | او غافلگیر شده؛ کار روی فاعل انجام شده، پس p.p.
+___ finished the rehearsal, the cast went home. | Having | Had | Have | کار اول کامل تمام شده: Having + p.p.
+Not ___ English well, she watched the film with subtitles. | speaking | spoken | speak | بعد از Not شکل ‎-ing‎ می‌آید: چون خوب انگلیسی حرف نمی‌زد.
+___ in Kermanshah, the film shows the mountains I love. | Made | Making | Make | فیلم ساخته شده است؛ معنی مجهول دارد، پس Made.
+He came into the room ___ loudly. | laughing | laughed | laugh | حالت فاعل هنگام آمدن با ‎-ing‎ بیان می‌شود.
+Walking home, ___. | I saw a falling star | a star fell on the street | the rain started | فاعلِ walking باید همان فاعل جمله‌ی دوم باشد: I.
+___ in a hurry, the letter was hard to read. | Written | Writing | Wrote | نامه نوشته شده است؛ p.p. لازم داریم.
+@scene | The night of the premiere | شب اولین نمایش
+Mrs. Finch: I was forty, dear. Standing on that red carpet, I thought I owned the world. | چهل سالم بود عزیزم. روی اون فرش قرمز که ایستاده بودم، فکر می‌کردم دنیا مال منه.
+Mina: And Victor Crane was the producer? | و ویکتور کرین تهیه‌کننده بود؟
+Mrs. Finch: He gave me my debut when I was twenty. He never let me forget it. | بیست سالم که بود، اولین نقشم رو اون بهم داد. هیچ‌وقت هم نذاشت یادم بره.
+Mina: What happened that night? | اون شب چی شد؟
+Mrs. Finch: Looking for my coat, I walked into his office. He was counting money. The film's money. | داشتم دنبال پالتوم می‌گشتم که وارد دفترش شدم. داشت پول می‌شمرد. پول فیلم رو.
+Mina: So he was the thief! | پس دزد اون بوده!
+Mrs. Finch: He said, "Leave tonight, or I'll tell the police it was Thomas." | گفت: «همین امشب برو، وگرنه به پلیس می‌گم کار توماس بوده.»
+Mina: Jack's father. | پدر جک.
+Mrs. Finch: He ran the projector here, with a little boy at home. Who would believe him against a celebrity? | اینجا مسئول پروژکتور بود و یه پسر کوچیک توی خونه داشت. کی حرف اون رو در برابر یه آدم مشهور باور می‌کرد؟
+Mina: So you gave up everything. The fame, the applause... | پس از همه‌چیز گذشتین. از شهرت، از تشویق‌ها...
+Mrs. Finch: Having promised to disappear, I took only one thing with me. | قول داده بودم ناپدید بشم؛ فقط یه چیز با خودم بردم.
+Mina: What was it? | چی بود؟
+Mrs. Finch: Crane wanted the film to be a sad masterpiece. I had other ideas about Shirin and Farhad. | کرین می‌خواست فیلم یه شاهکار غمگین باشه. من فکر دیگه‌ای برای شیرین و فرهاد داشتم.
+Mina: Mrs. Finch... Eleanor... do you have the last reel? | خانم فینچ... النور... حلقه‌ی آخر پیش شماست؟
+Mrs. Finch: My tea is getting cold, dear. Ask me another day. | چایم داره سرد می‌شه عزیزم. یه روز دیگه بپرس.
+@questions
+What did Eleanor see in the office? | Victor Crane with the film's money | Thomas with a suitcase | her own coat on fire
+Why did Eleanor leave that night? | to protect Jack's father | to star in another film | because the film was a flop
+What does Mina want to know at the end? | if Eleanor has the last reel | if Eleanor has a coat | if Eleanor likes the tea
+@culture | Quiet films, big hearts | فیلم‌های آرام، دل‌های بزرگ
+Iranian films are loved at festivals all over the world. | فیلم‌های ایرانی در جشنواره‌های سراسر دنیا محبوب‌اند.
+Many of them tell small stories: a lost pair of shoes, a friend's notebook, a family secret. | خیلی از آن‌ها قصه‌های کوچکی تعریف می‌کنند: یک جفت کفش گم‌شده، دفتر یک دوست، یک راز خانوادگی.
+They don't need expensive stunts to touch your heart. | برای اینکه به دلت بنشینند، بدلکاری‌های پرخرج لازم ندارند.
+Watching one with English subtitles is also a great way to learn! | تماشای یکی از آن‌ها با زیرنویس انگلیسی راه خیلی خوبی برای یاد گرفتن هم هست!

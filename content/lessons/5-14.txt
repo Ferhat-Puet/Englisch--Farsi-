@@ -1,0 +1,74 @@
+# Contracts and deadlines | قراردادها و مهلت‌ها | 📝 | work
+@words
+clause | بند، ماده (قرارداد) | Read the last *clause* very carefully. | بند آخر را خیلی با دقت بخوان.
+negotiable | قابل مذاکره | The price is *negotiable*, but the date isn't. | قیمت قابل مذاکره است، اما تاریخ نه.
+binding | الزام‌آور | Once you sign, the contract is *binding*. | همین که امضا کنی، قرارداد الزام‌آور است.
+valid | معتبر | My passport is *valid* for two more years. | پاسپورتم دو سال دیگر اعتبار دارد.
+expire | منقضی شدن، تمام شدن مهلت | Sara's visa *expires* at the end of June. | ویزای سارا آخر ژوئن منقضی می‌شود.
+extension | تمدید مهلت | We asked the client for a one-week *extension*. | از مشتری یک هفته تمدید مهلت خواستیم.
+penalty | جریمه | There's a *penalty* for late payment. | پرداخت دیرهنگام جریمه دارد.
+draft | پیش‌نویس | This is only a first *draft* of the letter. | این فقط اولین پیش‌نویس نامه است.
+amend | اصلاح کردن (متن قرارداد، قانون) | The lawyers *amended* the contract twice. | وکیل‌ها قرارداد را دو بار اصلاح کردند.
+obligation | تعهد، وظیفه | You are under no *obligation* to buy anything. | هیچ تعهدی به خریدن چیزی ندارید.
+renew | تمدید کردن | I forgot to *renew* my library card. | یادم رفت کارت کتابخانه‌ام را تمدید کنم.
+terminate | فسخ کردن، پایان دادن به | Either side can *terminate* the agreement. | هر کدام از دو طرف می‌تواند توافق را فسخ کند.
+fine print | نوشته‌های ریز قرارداد | Always read the *fine print* before you sign. | همیشه پیش از امضا نوشته‌های ریز را بخوان.
+in writing | به‌صورت کتبی | Please send me your offer *in writing*. | لطفاً پیشنهادتان را کتبی برایم بفرستید.
+ownership | مالکیت | The brothers argued about the *ownership* of the shop in the bazaar. | برادرها سر مالکیت مغازه‌ی بازار دعوا داشتند.
+lease | اجاره‌نامه | Farhad signed a two-year *lease* for his bakery. | فرهاد برای نانوایی‌اش اجاره‌نامه‌ی دوساله امضا کرد.
+tenant | مستأجر | The new *tenant* moves in on Saturday. | مستأجر جدید شنبه اسباب‌کشی می‌کند.
+breach | نقض (قرارداد) | Closing the shop early is a *breach* of contract. | زود بستن مغازه نقض قرارداد است.
+meet a deadline | به مهلت رسیدن، سر موعد تحویل دادن | We worked all night to *meet the deadline*. | تمام شب کار کردیم تا کار را سر موعد برسانیم.
+terms and conditions | شرایط و ضوابط | Nobody reads the *terms and conditions*. | هیچ‌کس شرایط و ضوابط را نمی‌خواند.
+@grammar | شرط گذاشتن: unless، as long as، provided
+به‌جای `if` چند کلمه‌ی دقیق‌تر هم داریم که در مذاکره خیلی به کار می‌آیند.
+
+`unless` = مگر اینکه
+`I won't sign unless you change it.` = امضا نمی‌کنم مگر اینکه عوضش کنید.
+
+`as long as` = به شرطی که، تا وقتی که
+`You can stay as long as you pay.` = می‌توانی بمانی، به شرطی که پول بدهی.
+
+`provided (that)` = مشروط بر اینکه (رسمی‌تر)
+`We'll start on Monday, provided that we get the permit.` = دوشنبه شروع می‌کنیم، مشروط بر اینکه مجوز بگیریم.
+
+`in case` = محض احتیاط: `Take a copy in case you lose it.` = یک کپی بگیر، شاید گمش کنی.
+
+بعد از همه‌ی این‌ها برای آینده زمان حال می‌آید، نه `will`: نگو `unless you will change it`.
+
+اشتباه رایج: `unless` خودش منفی است. «مگر اینکه» را با «نه» دوم همراه نکن. نگو `unless you don't pay`، وقتی منظورت `unless you pay` یا `if you don't pay` است.
+@drill
+I won't sign ___ you change this clause. | unless | if | provided | «مگر اینکه» می‌شود unless.
+You can use my car ___ you drive carefully. | as long as | unless | in case of | «به شرطی که» می‌شود as long as.
+We'll finish before Nowruz, ___ that the tiles arrive on time. | provided | unless | as long | provided that یعنی «مشروط بر اینکه».
+The contract ends in May unless we ___ it. | renew | will renew | don't renew | بعد از unless زمان حال می‌آید و فعل مثبت می‌ماند.
+I'll keep a copy in ___ you need it. | case | cause | chance | in case یعنی «محض احتیاط».
+As long as the tenant ___ the rent, nobody can throw him out. | pays | will pay | didn't pay | بعد از as long as برای آینده زمان حال ساده می‌آید.
+You'll miss the deadline unless you ___ now. | start | don't start | won't start | unless خودش منفی است، پس فعل مثبت لازم است.
+Dara will lend you the money, provided that you ___ it back by June. | pay | will paid | paying | بعد از provided that جمله‌ی کامل با زمان حال می‌آید.
+@scene | The fine print | نوشته‌های ریز
+Mr. Bennett: Here's the draft. All I need is your signature. | این هم پیش‌نویس. فقط امضات رو لازم دارم.
+Mina: I won't sign anything unless I've read every page. | من چیزی رو امضا نمی‌کنم مگر اینکه تک‌تک صفحه‌ها رو خونده باشم.
+Mr. Bennett: It's standard. Nobody reads the terms and conditions. | معمولیه. هیچ‌کس شرایط و ضوابط رو نمی‌خونه.
+Mina: My grandmother always said: better a fight at the beginning than peace at the end. | مادربزرگم همیشه می‌گفت: جنگ اول به از صلح آخر.
+Mr. Bennett: Wise woman. All right, what do you want? | زن عاقلی بوده. خب، چی می‌خوای؟
+Mina: You don't touch the Aurora as long as I'm working on my plan. | تا وقتی دارم روی طرحم کار می‌کنم، به آئورورا دست نمی‌زنین.
+Mr. Bennett: And in return? | در عوضش؟
+Mina: I'll lead the design for you, provided that you look at my numbers with an open mind. | طراحی رو براتون هدایت می‌کنم، به شرطی که عددهام رو با ذهن باز ببینین.
+Mr. Bennett: You'll have three weeks. After that, your extension expires. | سه هفته وقت داری. بعدش مهلتت تموم می‌شه.
+Mina: And I want it in writing. | کتبی هم می‌خوامش.
+Mr. Bennett: Grace has taught you well. Fine, amend clause seven. | گریس خوب یادت داده. باشه، بند هفت رو اصلاح کن.
+Mina: What about the tenants? | مستأجرها چی؟
+Mr. Bennett: Every lease on Rosewood Street stays valid until summer. | همه‌ی اجاره‌نامه‌های خیابون رزوود تا تابستون معتبر می‌مونه.
+Mina: Wait. What's this fine print at the bottom? | صبر کنین. این نوشته‌ی ریز این پایین چیه؟
+Mr. Bennett: Oh, that. If the city says the building isn't safe, the agreement is terminated. | آها، اون. اگه شهرداری بگه ساختمون ایمن نیست، توافق فسخ می‌شه.
+Mina: And who will ask the city, Mr. Bennett? | و کی قراره از شهرداری بپرسه، آقای بنت؟
+@questions
+How much time does Mina get for her plan? | three weeks | three days | until next year
+What happens if the city says the building isn't safe? | The agreement ends. | Mina gets more time. | Mr. Bennett pays a penalty.
+What does Mina do before she signs? | She reads every page. | She calls the police. | She asks Jack for money.
+@culture | Better a fight first | جنگ اول به از صلح آخر
+Here is a Persian proverb I use at work: "A fight at the beginning is better than peace at the end." | این یک ضرب‌المثل فارسی است که سر کار به دردم می‌خورد: «جنگ اول به از صلح آخر.»
+It doesn't mean that we like fighting. | معنی‌اش این نیست که دعوا دوست داریم.
+It means you should discuss the difficult points before you start. | یعنی باید پیش از شروع، سر نکته‌های سخت حرف زد.
+English speakers say, "Good fences make good neighbors," or simply, "Put it in writing." | انگلیسی‌زبان‌ها می‌گویند: «حصار خوب، همسایه‌ی خوب می‌سازد»، یا خیلی ساده: «کتبی‌اش کن.»

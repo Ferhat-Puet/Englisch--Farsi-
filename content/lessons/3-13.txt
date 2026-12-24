@@ -1,0 +1,71 @@
+# Prices and offers | قیمت‌ها و پیشنهادها | 🧾 | work
+@words
+affordable | مقرون‌به‌صرفه | We are looking for an *affordable* apartment downtown. | دنبال آپارتمان مقرون‌به‌صرفه‌ای در مرکز شهر می‌گردیم.
+quote | پیش‌فاکتور، قیمت پیشنهادی | Please send me a *quote* for the new windows. | لطفاً برای پنجره‌های نو یک پیش‌فاکتور برایم بفرستید.
+estimate | برآورد، تخمین | This is only an *estimate*, not the final price. | این فقط یک برآورد است، نه قیمت نهایی.
+total | جمع کل، مجموع | The *total* is three hundred dollars. | جمع کل سیصد دلار می‌شود.
+additional | اضافی، بیشتر | Are there any *additional* costs? | هزینه‌ی اضافی‌ای هم دارد؟
+invoice | فاکتور، صورت‌حساب | We sent you the *invoice* last week. | هفته‌ی پیش فاکتور را برایتان فرستادیم.
+payment | پرداخت | Your first *payment* is due on Monday. | موعد اولین پرداخت شما دوشنبه است.
+installment | قسط | We paid for the fridge in six *installments*. | پول یخچال را در شش قسط پرداخت کردیم.
+fabric | پارچه | This *fabric* is too thin for a sofa. | این پارچه برای مبل زیادی نازک است.
+labor | نیروی کار، دستمزد کار | The parts are cheap, but the *labor* is expensive. | قطعه‌ها ارزان‌اند، ولی دستمزد کار گران است.
+equipment | تجهیزات | The new office needs a lot of *equipment*. | دفتر جدید تجهیزات زیادی لازم دارد.
+handmade | دست‌ساز، دستباف | A *handmade* Persian carpet can take months to finish. | بافتن یک فرش دستباف ایرانی ممکن است ماه‌ها طول بکشد.
+quantity | مقدار، تعداد | The price goes down if you order a large *quantity*. | اگر تعداد زیادی سفارش بدهید قیمت پایین می‌آید.
+supplier | تأمین‌کننده | Our carpet *supplier* works with families in Iran. | تأمین‌کننده‌ی فرش ما با خانواده‌هایی در ایران کار می‌کند.
+out of stock | ناموجود، تمام‌شده | Sorry, the blue tiles are *out of stock*. | ببخشید، کاشی‌های آبی تمام شده.
+reasonable | منصفانه، معقول | Dara fixed our roof for a *reasonable* price. | دارا سقفمان را با قیمت منصفانه‌ای تعمیر کرد.
+extra | اضافه | Do we pay *extra* for the second bag? | برای چمدان دوم پول اضافه می‌دهیم؟
+fee | هزینه، حق‌الزحمه | The lawyer's *fee* was higher than we thought. | حق‌الزحمه‌ی وکیل بیشتر از آن بود که فکر می‌کردیم.
+shipping | هزینه‌ی ارسال، ارسال | *Shipping* is free for orders over fifty dollars. | ارسال برای سفارش‌های بالای پنجاه دلار رایگان است.
+deal | معامله، توافق | After three cups of tea, we made a *deal*. | بعد از سه فنجان چای معامله کردیم.
+@grammar | شمردنی یا نشمردنی در کار
+بعضی اسم‌ها در فارسی جمع بسته می‌شوند، ولی در انگلیسی نه: «اطلاعات، تجهیزات، مبلمان، نصیحت‌ها». این‌ها در انگلیسی همیشه مفردند و `s` یا `a / an` نمی‌گیرند:
+`information, equipment, furniture, advice, work, money, feedback`
+
+`The information is correct.` = اطلاعات درست است.
+`We need some equipment.` = مقداری تجهیزات لازم داریم.
+`The furniture has arrived.` = مبلمان رسیده.
+
+اشتباه رایج: `informations` ❌، `an advice` ❌، `furnitures` ❌.
+اگر بخواهی بشماری، از `a piece of` کمک بگیر: `two pieces of furniture` = دو تکه مبلمان.
+
+با این‌ها `much` بیاور: `How much equipment?`
+با اسم‌های شمردنی مثل `invoice, offer, payment, fee` کلمه‌ی `many` می‌آید: `How many invoices?`
+
+کلمه‌هایی مثل `some` و `a lot of` با هر دو درست‌اند. در کار، وقتی شک داری، همین‌ها انتخاب مطمئنی هستند:
+`We have a lot of work and a lot of clients.` = کلی کار و کلی مشتری داریم.
+@drill
+We need some ___ about the price. | information | informations | an information | information جمع بسته نمی‌شود و an نمی‌گیرد.
+How ___ equipment do you need? | much | many | few | equipment نشمردنی است: much.
+How ___ invoices did you send? | many | much | little | invoice شمردنی است: many.
+The furniture ___ here since Monday. | has been | have been | are | furniture در انگلیسی مفرد است: has.
+Can you give me ___ advice? | some | an | many | advice نشمردنی است: some.
+The materials ___ very expensive now. | are | is | has | materials جمع است: are.
+We bought two ___ furniture in the bazaar. | pieces of | piece | of | برای شمردن می‌گوییم two pieces of.
+Sara has too ___ work this week. | much | many | few | work به معنی «کار» نشمردنی است: much.
+@scene | The Estimate | برآورد هزینه
+Mina: Okay. If we want to save the Aurora, we need numbers. | خب. اگر می‌خواهیم آرورا را نجات بدهیم، عدد و رقم لازم داریم.
+Jack: How much equipment do we need? The projector almost works. I can repair the rest of it for free. | چقدر تجهیزات لازم داریم؟ پروژکتور تقریباً کار می‌کند. بقیه‌اش را هم رایگان تعمیر می‌کنم.
+Mina: Good. But the roof needs new material, and labor is expensive. | خوب است. ولی سقف مصالح نو می‌خواهد و دستمزد کار هم گران است.
+Olivia: I know a supplier. His prices are reasonable. | من یک تأمین‌کننده می‌شناسم. قیمت‌هایش منصفانه است.
+Mina: I've already asked him for a quote. Shipping isn't included. | ازش پیش‌فاکتور گرفته‌ام. هزینه‌ی ارسال تویش نیست.
+Jack: What about the seats? | صندلی‌ها چی؟
+Mina: We can keep them. The quality is wonderful. In Kermanshah, my uncle repaired furniture like this. | می‌توانیم نگهشان داریم. کیفیتشان عالی است. در کرمانشاه دایی‌ام همین‌جور مبل‌ها را تعمیر می‌کرد.
+Olivia: So, what's the total? | خب، جمع کل چقدر می‌شود؟
+Mina: This is only an estimate. Are you ready? | این فقط یک برآورد است. آماده‌اید؟
+Jack: That's a lot of zeros. | چقدر صفر دارد.
+Olivia: Nobody will give us that much money. | هیچ‌کس این‌قدر پول به ما نمی‌دهد.
+Mina: Maybe not to us. But maybe to a good project. Wait, where is the second page? | شاید به ما نه. ولی شاید به یک پروژه‌ی خوب. صبر کن، صفحه‌ی دوم کو؟
+Jack: Where did you print it? | کجا چاپش کردی؟
+Mina: Oh no. At the office. | وای نه. توی دفتر.
+@questions
+What can Jack do for free? | repair the projector | build a new roof | buy new seats
+What is not included in the quote? | shipping | the roof material | the price
+Where is probably the second page? | at Harbor Studio | in the café | in Kermanshah
+@culture | The Rose Season | فصل گل محمدی
+In spring, the fields around Qamsar, near Kashan, smell of roses. | بهارها دشت‌های اطراف قمصر، نزدیک کاشان، بوی گل محمدی می‌دهد.
+People pick the flowers early in the morning and heat them with water in big copper pots. | مردم صبح زود گل‌ها را می‌چینند و در دیگ‌های بزرگ مسی با آب می‌جوشانند.
+That is how rose water is made. | گلاب این‌طور درست می‌شود.
+It takes a large quantity of flowers and a lot of work, but a little rose water makes a dessert taste like home. | گل زیاد و کار زیادی می‌خواهد، ولی کمی گلاب دسر را خوشمزه و خانگی می‌کند.

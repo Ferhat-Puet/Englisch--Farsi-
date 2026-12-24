@@ -1,0 +1,73 @@
+# Lights on | چراغ‌ها روشن | 🌟 | review
+@words
+moment of truth | لحظه‌ی سرنوشت‌ساز | He opened the oven. It was the *moment of truth*. | در فر را باز کرد. لحظه‌ی سرنوشت‌ساز بود.
+dream come true | رؤیایی که به حقیقت پیوست | Seeing Persepolis was a *dream come true* for him. | دیدن تخت جمشید برایش رؤیایی بود که به حقیقت پیوست.
+come full circle | به نقطه‌ی آغاز برگشتن | She teaches at her old school now; life has *come full circle*. | حالا در مدرسه‌ی قدیم خودش درس می‌دهد؛ زندگی به نقطه‌ی اول برگشته.
+new chapter | فصل تازه | A *new chapter* of my life begins today. | امروز فصل تازه‌ای از زندگی‌ام آغاز می‌شود.
+legacy | میراث، یادگار ماندگار | Her *legacy* lives on in the school she built. | یادگار او در مدرسه‌ای که ساخت زنده است.
+cherish | گرامی داشتن، عزیز شمردن | I *cherish* every letter my grandfather wrote to me. | تک‌تک نامه‌هایی را که پدربزرگم برایم نوشت عزیز می‌دارم.
+in hindsight | حالا که به گذشته نگاه می‌کنم | *In hindsight*, leaving that job was the right decision. | حالا که به گذشته نگاه می‌کنم، ترک آن کار تصمیم درستی بود.
+flicker | سوسو زدن، پت‌پت کردن | The candle *flickered* and went out. | شمع سوسو زد و خاموش شد.
+glow | درخشیدن، نور ملایم دادن | The windows of the village *glowed* in the dark. | پنجره‌های روستا در تاریکی نور ملایمی داشتند.
+dazzling | خیره‌کننده | The snow on the mountains was *dazzling*. | برف روی کوه‌ها خیره‌کننده بود.
+sold out | تمام‌فروش، بلیت تمام‌شده | We were too late; the concert was *sold out*. | دیر رسیدیم؛ بلیت‌های کنسرت تمام شده بود.
+cut the ribbon | روبان افتتاح را بریدن | The mayor *cut the ribbon* and opened the bridge. | شهردار روبان را برید و پل را افتتاح کرد.
+grand opening | افتتاحیه‌ی بزرگ | Hundreds of people came to the *grand opening* of the museum. | صدها نفر به افتتاحیه‌ی بزرگ موزه آمدند.
+here's to | به افتخارِ، به سلامتیِ | *Here's to* old friends and new beginnings! | به سلامتی دوستان قدیمی و آغازهای تازه!
+once in a lifetime | یک بار در تمام عمر | A chance like this comes *once in a lifetime*. | چنین فرصتی فقط یک بار در زندگی پیش می‌آید.
+bittersweet | تلخ و شیرین | Saying goodbye to my students was *bittersweet*. | خداحافظی با شاگردانم حسی تلخ و شیرین داشت.
+worth the wait | ارزش صبر کردن داشتن | The food took an hour, but it was *worth the wait*. | غذا یک ساعت طول کشید، ولی ارزش صبر کردن داشت.
+put down roots | ریشه دواندن، ماندگار شدن | After years of moving, they *put down roots* in a small town. | بعد از سال‌ها جابه‌جایی، در شهری کوچک ماندگار شدند.
+reunite | دوباره به هم رساندن، به هم پیوستن | The brothers were *reunited* after twenty years. | برادرها بعد از بیست سال دوباره به هم رسیدند.
+the rest is history | بقیه‌اش را همه می‌دانند | We met in a bookshop in Kermanshah, and *the rest is history*. | در یک کتاب‌فروشی در کرمانشاه آشنا شدیم و بقیه‌اش را هم که می‌دانی.
+@grammar | همه‌چیز با هم
+نگاه کن از کجا به کجا رسیدی! درس اول `I am Mina` بود. حالا این‌ها را می‌فهمی:
+وارونگی: `Never have I felt so proud.` (هرگز این‌قدر احساس غرور نکرده‌ام.)
+پیوند پیچیده: `Despite her fear, she walked onto the stage.` (با وجود ترسش، روی صحنه رفت.)
+احتیاط: `It's likely to work.` (احتمالاً جواب می‌دهد.)
+هشدار: `You'd better sit down.` (بهتره بشینی.)
+حذف: `Ready?` به جای `Are you ready?` (حاضری؟)
+اسم‌سازی: `Your decision changed everything.` (تصمیم تو همه‌چیز را عوض کرد.)
+آرزو: `May the lights never go out!` (چراغ‌ها هرگز خاموش مباد!)
+اشتباهی که فارسی‌زبان‌های پیشرفته هم می‌کنند: ساختن جمله در فارسی و بعد ترجمه‌ی آن. از این به بعد برعکس کار کن: جمله‌ی انگلیسیِ آماده را بشنو، تکرار کن و فقط یک کلمه‌اش را عوض کن.
+فیلم را اول با زیرنویس انگلیسی ببین، بعد یک صحنه را بدون زیرنویس. تو آماده‌ای!
+@drill
+Never ___ so many people on this street. | have I seen | I have seen | I seen | بعد از `never` در اول جمله وارونگی لازم است.
+___ the cold, everyone waited outside. | Despite | Although | Despite of | قبل از اسم `despite` بدون `of` می‌آید.
+The old lamps ___ by Jack last week. | were repaired | repaired | were repair | مجهول گذشته: `was / were` + شکل سوم.
+You'd better ___ your coat; it's cold in Kermanshah in winter. | take | to take | taking | بعد از `had better` فعل ساده می‌آید.
+Mina's ___ surprised everyone. | decision | decide | decided | بعد از `'s` اسم لازم داریم.
+The new cinema is ___ to be a success. | likely | probably | maybe | الگو `be likely to` است.
+The film was so beautiful ___ nobody moved. | that | than | what | الگو `so … that` است.
+I look forward to ___ you at Nowruz! | seeing | see | saw | بعد از `look forward to` فعل با `-ing` می‌آید.
+@scene | The Lights of Rosewood Street | چراغ‌های خیابان رزوود
+Olivia: We're sold out! People are standing on the café tables! | بلیت‌ها تموم شد! مردم روی میزهای کافه ایستادن!
+Mr. Bennett: Mrs. Voss, would you cut the ribbon? My mother would have loved this. | خانم واس، روبان رو می‌بُرید؟ مادرم عاشق این لحظه می‌شد.
+Mrs. Finch: Good evening. Thirty years ago, I turned off my own light. A young woman from Kermanshah turned it on again. Now, the last reel. | شب بخیر. سی سال پیش چراغ خودم رو خاموش کردم. یه زن جوون از کرمانشاه دوباره روشنش کرد. حالا، حلقه‌ی آخر.
+Mina: Look, Jack. The messenger never comes. Shirin takes a lamp and walks to the mountain herself. | ببین، جک. پیک هیچ‌وقت نمیاد. شیرین یه چراغ برمی‌داره و خودش می‌ره سمت کوه.
+Jack: She lights the whole road for him. | داره تمام راه رو براش روشن می‌کنه.
+Mina: She doesn't wait. She makes the first move. | منتظر نمی‌مونه. قدم اول رو خودش برمی‌داره.
+Leo: Wait, that isn't a film road. That's our street! Those are our lamps! | صبر کنید، این جاده‌ی فیلم نیست. خیابون خودمونه! اون‌ها چراغ‌های خودمونن!
+Mrs. Finch: The street lamps were always switched on from the cinema, child. There's a box under the stage. | چراغ‌های خیابون همیشه از توی سینما روشن می‌شدن، بچه‌جون. زیر صحنه یه جعبه هست.
+Jack: So that's where those extra wires go! But the box is locked. Mina, have you got your key? | پس اون سیم‌های اضافی می‌رن اون‌جا! ولی جعبه قفله. مینا، کلیدت همراهته؟
+Mina: Always. The moment of truth. | همیشه. لحظه‌ی سرنوشت‌ساز.
+Narrator: The key turned. The lamps flickered. Then, one after another, every lamp on Rosewood Street began to glow. | کلید چرخید. چراغ‌ها سوسو زدند. بعد، یکی پس از دیگری، تمام چراغ‌های خیابان رزوود روشن شدند.
+Sahar: Mina, it's dazzling! Mom's on the phone. She's crying, and she wants to know if you've eaten. | مینا، خیره‌کننده‌ست! مامان پشت خطه. داره گریه می‌کنه و می‌پرسه غذا خوردی یا نه.
+Grace: So? London, or your name on my door? | خب؟ لندن، یا اسمت روی در من؟
+Mina: Your door, Grace. I came with two suitcases. I think it's time to put down roots. | در شما، گریس. من با دو تا چمدون اومدم. فکر کنم وقتشه ریشه بدوونم.
+Jack: You're staying? Then maybe I should tell you that your window… | می‌مونی؟ پس شاید باید بهت بگم که پنجره‌ات…
+Mina: My window is fine, Jack. It was always fine. Come here. | پنجره‌ام سالمه، جک. همیشه سالم بود. بیا این‌جا.
+Leo: Ew! They're kissing! | اَه! دارن همدیگه رو می‌بوسن!
+Mina: Jack, in spring I'm going home for Nowruz. There's a mountain you should see. | جک، بهار برای نوروز می‌رم خونه. یه کوهی هست که باید ببینی.
+Jack: Bisotun? I'll bring a lamp. | بیستون؟ من یه چراغ با خودم میارم.
+Olivia: Here's to Mina! And to every light on this street! | به افتخار مینا! و به افتخار تک‌تک چراغ‌های این خیابون!
+@questions
+What does Shirin do in the secret ending? | She walks to Farhad with a lamp | She waits for a messenger | She leaves the country
+How do the street lamps come on? | Mina's key opens the box under the stage | Mr. Bennett calls the city | Leo finds a new switch
+What does Mina decide? | To stay and become Grace's partner | To move to London | To sell the cinema
+@culture | At home in two languages | خانه در دو زبان
+People often ask me where home is. | آدم‌ها زیاد از من می‌پرسند خانه‌ات کجاست.
+I tell them about the mountains of Kermanshah, the smell of bread, and my grandmother's voice. | برایشان از کوه‌های کرمانشاه می‌گویم، از بوی نان و صدای مادربزرگم.
+Then I invite them in for tea, in English. | بعد به انگلیسی به چای دعوتشان می‌کنم.
+A second language is not a second-best life; it is a second door to the same house. | زبان دوم زندگی دست‌دوم نیست؛ درِ دوم همان خانه است.
+And now you can open it, too. | و حالا تو هم می‌توانی بازش کنی.

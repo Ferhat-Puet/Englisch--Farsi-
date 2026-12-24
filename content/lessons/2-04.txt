@@ -1,0 +1,67 @@
+# At the doctor | پیش دکتر | 🩺 | daily
+@words
+fever | تب | Little Dara has a high *fever*. | دارا کوچولو تب بالایی دارد.
+cough | سرفه | I have a bad *cough* at night. | شب‌ها سرفه‌ی بدی دارم.
+catch a cold | سرما خوردن | Wear a hat, or you will *catch a cold*. | کلاه بپوش، وگرنه سرما می‌خوری.
+flu | آنفولانزا | She has the *flu* and can't work this week. | او آنفولانزا دارد و این هفته نمی‌تواند کار کند.
+medicine | دارو | Take this *medicine* after breakfast. | این دارو را بعد از صبحانه بخور.
+pill | قرص | He takes one *pill* before bed. | او قبل از خواب یک قرص می‌خورد.
+prescription | نسخه | You need a *prescription* for this medicine. | برای این دارو نسخه لازم داری.
+sore throat | گلودرد | My grandmother makes hot tea for a *sore throat*. | مادربزرگم برای گلودرد چای داغ درست می‌کند.
+stomachache | دل‌درد | Too many Nowruz sweets give me a *stomachache*. | شیرینی زیادِ عید به من دل‌درد می‌دهد.
+toothache | دندان‌درد | I can't eat because I have a *toothache*. | نمی‌توانم غذا بخورم، چون دندان‌درد دارم.
+pain | درد | Where do you feel the *pain*? | درد را کجا حس می‌کنی؟
+dentist | دندان‌پزشک | Shirin is a *dentist* in Kermanshah. | شیرین در کرمانشاه دندان‌پزشک است.
+patient | بیمار، مریض | The doctor sees thirty *patients* a day. | دکتر روزی سی بیمار می‌بیند.
+rest | استراحت کردن | You should stay at home and *rest*. | باید خانه بمانی و استراحت کنی.
+breathe | نفس کشیدن | Open your mouth and *breathe* slowly. | دهانت را باز کن و آرام نفس بکش.
+temperature | دمای بدن، دما | The nurse takes my *temperature* every morning. | پرستار هر روز صبح تبم را اندازه می‌گیرد.
+dizzy | دچار سرگیجه | I feel *dizzy* when I stand up fast. | وقتی تند بلند می‌شوم سرم گیج می‌رود.
+blood pressure | فشار خون | Uncle Farhad has high *blood pressure*. | عمو فرهاد فشار خون بالا دارد.
+bandage | باند، پانسمان | Put a *bandage* on your finger. | یک باند روی انگشتت بگذار.
+get well | خوب شدن، بهبود یافتن | *Get well* soon! We miss you at work. | زود خوب شو! سر کار جایت خالی است.
+@grammar | نصیحت کردن: should و shouldn't
+وقتی می‌خواهی نصیحت کنی یا بگویی چه کاری بهتر است، `should` بگو. تقریباً همان «بهتر است» یا «بایدِ» دوستانه‌ی فارسی است، نه دستور.
+
+`You should drink water.` = باید آب بخوری. / بهتر است آب بخوری.
+`He should see a doctor.` = بهتر است برود دکتر.
+
+منفی‌اش `shouldn't` است:
+`You shouldn't work today.` = بهتر است امروز کار نکنی.
+
+سؤال، با جابه‌جایی `should`:
+`Should I take this pill?` = این قرص را بخورم؟
+
+دو اشتباه رایج: در فارسی می‌گوییم «باید بروی»، «باید برود» و فعل عوض می‌شود. در انگلیسی بعد از `should` فعل همیشه ساده می‌ماند: نه `He should goes`، بلکه `He should go.`
+و `to` هم لازم نیست: نه `You should to rest`، بلکه `You should rest.`
+@drill
+You have a fever. You ___ stay in bed. | should | shouldn't | are | آدمِ تب‌دار بهتر است در رختخواب بماند، پس should.
+She should ___ a doctor. | see | sees | to see | بعد از should فعل ساده و بدون to می‌آید.
+You ___ go to work with the flu. | shouldn't | should to | don't should | کار کردن با آنفولانزا کار خوبی نیست، پس shouldn't.
+___ I take this medicine now? | Should | Am | Does | سؤال برای نصیحت خواستن با Should I شروع می‌شود.
+He ___ drink more water. | should | shoulds | is should | should برای همه یکسان است و s نمی‌گیرد.
+You shouldn't ___ so much coffee. | drink | drinking | to drink | بعد از shouldn't هم فعل ساده می‌آید.
+What ___ I do for a sore throat? | should | am | have | برای پرسیدن راه‌حل می‌گوییم What should I do؟
+The children should ___ now. | rest | resting | rests | بعد از should فعل نه s می‌گیرد و نه ing.
+@scene | Mina is ill | مینا مریض است
+Olivia: Mina, you look terrible! Do you have a fever? | مینا، حالت خیلی بد به نظر می‌رسد! تب داری؟
+Mina: Maybe. I have a cough and a sore throat. | شاید. سرفه و گلودرد دارم.
+Olivia: You should see Dr. Reed. Come, I can drive you. | باید بروی پیش دکتر رید. بیا، من می‌رسانمت.
+Dr. Reed: Hello, Mina. Open your mouth and breathe slowly, please. | سلام مینا. لطفاً دهانت را باز کن و آرام نفس بکش.
+Mina: Is it the flu? | آنفولانزاست؟
+Dr. Reed: No, just a bad cold. You should rest for three days. | نه، فقط یک سرماخوردگی شدید است. باید سه روز استراحت کنی.
+Mina: Should I take any medicine? | باید دارویی بخورم؟
+Dr. Reed: Yes, one pill in the morning. Here is your prescription. | بله، صبح‌ها یک قرص. این هم نسخه‌ات.
+Olivia: And she shouldn't look for old doors in the rain with my son! | و نباید با پسرم زیر باران دنبال درهای قدیمی بگردد!
+Dr. Reed: Old doors? | درهای قدیمی؟
+Mina: We have an old key with an "A" on it. | یک کلید قدیمی داریم که رویش یک «A» هست.
+Dr. Reed: From Rosewood Street? My grandfather had one with an "A" too. | از خیابان رزوود؟ پدربزرگ من هم یکی با حرف «A» داشت.
+@questions
+What is wrong with Mina? | سرماخوردگی شدید دارد | آنفولانزا دارد | دندان‌درد دارد
+How long should Mina rest? | سه روز | یک روز | یک هفته
+What does Dr. Reed say about the key? | پدربزرگش هم یکی مثل آن داشت | باید آن را دور بیندازند | کلیدِ مطب اوست
+@culture | Tea with rock sugar | چای نبات
+In many Iranian homes, the first medicine is in the kitchen. | در خیلی از خانه‌های ایرانی، اولین دارو توی آشپزخانه است.
+Do you have a stomachache? You should drink tea with "nabat". | دل‌درد داری؟ باید چای نبات بخوری.
+Nabat is rock sugar. It is often yellow from saffron. | نبات همان قند بلوری است. خیلی وقت‌ها از زعفران زرد است.
+A doctor knows more, of course, but my grandmother always starts with nabat. | معلوم است که دکتر بیشتر می‌داند، ولی مادربزرگ من همیشه با نبات شروع می‌کند.

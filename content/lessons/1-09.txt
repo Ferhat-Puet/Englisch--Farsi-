@@ -1,0 +1,73 @@
+# Days and time | روزها و ساعت | 🕘 | daily
+@words
+Monday | دوشنبه | *Monday* comes after Sunday. | دوشنبه بعد از یکشنبه است.
+Tuesday | سه‌شنبه | *Tuesday* is the day after Monday. | سه‌شنبه روز بعد از دوشنبه است.
+Wednesday | چهارشنبه | *Wednesday* is between Tuesday and Thursday. | چهارشنبه بین سه‌شنبه و پنجشنبه است.
+Thursday | پنجشنبه | *Thursday* is the day before Friday. | پنجشنبه روز قبل از جمعه است.
+Friday | جمعه | In Iran, *Friday* is a day for family. | در ایران جمعه روز خانواده است.
+Saturday | شنبه | In Iran, the week starts on *Saturday*. | در ایران هفته از شنبه شروع می‌شود.
+Sunday | یکشنبه | Many people here don't work on Saturday and *Sunday*. | اینجا خیلی‌ها شنبه و یکشنبه کار نمی‌کنند.
+today | امروز | *Today* is my birthday! | امروز تولدم است!
+tomorrow | فردا | Goodbye! See you *tomorrow*. | خداحافظ! فردا می‌بینمت.
+day | روز | What a beautiful, sunny *day*! | چه روز آفتابی و زیبایی!
+week | هفته | There are seven days in a *week*. | هر هفته هفت روز دارد.
+time | وقت، زمان، ساعت | What *time* is it? – It is nine o'clock. | ساعت چند است؟ – ساعت نه است.
+morning | صبح | I eat breakfast in the *morning*. | صبح‌ها صبحانه می‌خورم.
+afternoon | بعدازظهر | Dara comes home from school at three in the *afternoon*. | دارا ساعت سه بعدازظهر از مدرسه به خانه می‌آید.
+evening | عصر، سر شب | We eat dinner at seven in the *evening*. | ساعت هفت عصر شام می‌خوریم.
+night | شب | The street is dark at *night*. | خیابان شب‌ها تاریک است.
+hour | ساعت (۶۰ دقیقه) | One *hour* is sixty minutes. | یک ساعت شصت دقیقه است.
+minute | دقیقه | The tea is ready in five *minutes*. | چای پنج دقیقه‌ی دیگر آماده است.
+now | حالا، الان | Come here *now*, please! | همین حالا بیا اینجا، لطفاً!
+o'clock | ساعتِ … (تمام) | The bus comes at eight *o'clock*. | اتوبوس ساعت هشت می‌آید.
+@grammar | کِی؟ at, on, in
+در فارسی می‌گوییم «ساعت هشت»، «دوشنبه»، «صبح» و معمولاً حرف اضافه نمی‌آوریم. در انگلیسی حرف اضافه لازم است.
+
+`at` برای ساعت:
+`at eight o'clock` یعنی «ساعت هشت»
+
+`on` برای روزها:
+`on Monday` یعنی «دوشنبه»
+
+`in` برای بخش‌های روز، ماه‌ها و فصل‌ها:
+`in the morning` یعنی «صبح»
+`in summer` یعنی «در تابستان»
+
+یک استثنا: `at night` یعنی «شب».
+
+اشتباه رایج ما این است که حرف اضافه را حذف می‌کنیم: `I come eight o'clock.` بگو:
+`I come at eight o'clock.`
+
+با `today` و `tomorrow` هیچ حرف اضافه‌ای نمی‌آید:
+`See you tomorrow!` یعنی «تا فردا!»
+
+روزها همیشه با حرف بزرگ نوشته می‌شوند.
+@drill
+The lunch is ___ one o'clock. | at | on | in | برای ساعت از at استفاده می‌کنیم.
+I work ___ Monday. | on | at | in | برای روزها on می‌آید.
+Shirin drinks tea ___ the morning. | in | on | at | عبارت درست in the morning است.
+The street is dark ___ night. | at | in | on | استثنا: at night.
+We visit my grandmother ___ Friday. | on | in | at | برای جمعه و بقیه‌ی روزها on می‌آید.
+See you ___! | tomorrow | on tomorrow | at tomorrow | با tomorrow حرف اضافه نمی‌آید.
+I am at home ___ the evening. | in | at | on | بخش‌های روز با in the می‌آیند.
+The bus comes at ___. | six o'clock | Tuesday | the morning | بعد از at ساعت می‌آید.
+@scene | Every night at nine | هر شب ساعت نه
+Mina: Good morning, Jack! Do you have a minute? | صبح بخیر جک! یه دقیقه وقت داری؟
+Jack: Now? What time is it? | الان؟ ساعت چنده؟
+Mina: It is eight o'clock. Jack, at night I hear music upstairs! | ساعت هشته. جک، شب‌ها از بالا صدای موسیقی میاد!
+Jack: Music? On what day? | موسیقی؟ چه روزی؟
+Mina: On Monday, on Tuesday and on Wednesday. Always at nine o'clock! | دوشنبه، سه‌شنبه و چهارشنبه. همیشه ساعت نه!
+Jack: Well, today is Thursday. | خب، امروز پنجشنبه‌ست.
+Mina: Yes! Come in the evening and listen with me. | آره! عصر بیا و با من گوش کن.
+Jack: I am sorry, Mina. Not today. | ببخشید مینا. امروز نه.
+Mina: Tomorrow? Friday? | فردا؟ جمعه؟
+Jack: No, sorry. I... I know that music. | نه، ببخشید. من... من اون موسیقی رو می‌شناسم.
+@questions
+مینا ساعت چند صدای موسیقی را می‌شنود؟ | ساعت نه شب | ساعت هشت صبح | ساعت سه بعدازظهر
+امروز در داستان چه روزی است؟ | پنجشنبه | دوشنبه | چهارشنبه
+جک در آخر چه می‌گوید؟ | آن موسیقی را می‌شناسد | فردا می‌آید | موسیقی دوست ندارد
+@culture | Friday in Kermanshah | جمعه در کرمانشاه
+In Iran, the week starts on Saturday. | در ایران هفته از شنبه شروع می‌شود.
+On Friday, many families eat lunch together. | جمعه‌ها خیلی از خانواده‌ها با هم ناهار می‌خورند.
+In the afternoon, we drink tea and talk for hours. | بعدازظهر چای می‌خوریم و ساعت‌ها حرف می‌زنیم.
+"Five minutes" at Grandmother's house is never five minutes! | «پنج دقیقه» در خانه‌ی مادربزرگ هیچ‌وقت پنج دقیقه نیست!

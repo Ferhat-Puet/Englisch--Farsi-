@@ -1,0 +1,65 @@
+# Plans | برنامه‌ها | 🧭 | daily
+@words
+plan | برنامه، نقشه | Do you have any *plans* for tonight? | برای امشب برنامه‌ای داری؟
+goal | هدف | My *goal* is to speak English well. | هدفم این است که خوب انگلیسی حرف بزنم.
+dream | رؤیا، آرزو | It was her *dream* to open a café. | آرزویش این بود که یک کافه باز کند.
+hope | امیدوار بودن | I *hope* you like your present. | امیدوارم از هدیه‌ات خوشت بیاید.
+future | آینده | Nobody knows the *future*. | هیچ‌کس آینده را نمی‌داند.
+soon | به‌زودی، زود | Dinner is going to be ready *soon*. | شام به‌زودی آماده می‌شود.
+someday | یک روزی | *Someday* I'm going to show you Kermanshah. | یک روزی کرمانشاه را نشانت می‌دهم.
+probably | احتمالاً | We are *probably* going to stay home tonight. | امشب احتمالاً خانه می‌مانیم.
+definitely | قطعاً، حتماً | I'm *definitely* going to call you tomorrow. | فردا حتماً به تو زنگ می‌زنم.
+vacation | تعطیلات، سفر تفریحی | They are on *vacation* in Spain. | آن‌ها برای تعطیلات در اسپانیا هستند.
+get married | ازدواج کردن | Sara and Dara are going to *get married* in June. | سارا و دارا قرار است در ژوئن ازدواج کنند.
+prepare | آماده کردن | I need an hour to *prepare* dinner. | برای آماده کردن شام یک ساعت وقت لازم دارم.
+celebrate | جشن گرفتن | We *celebrate* Nowruz with the whole family. | ما نوروز را با همه‌ی خانواده جشن می‌گیریم.
+look forward to | با اشتیاق منتظر بودن | I always *look forward to* the weekend. | من همیشه با اشتیاق منتظر آخر هفته‌ام.
+improve | بهتر کردن، پیشرفت کردن | I want to *improve* my English this year. | می‌خواهم امسال انگلیسی‌ام را بهتر کنم.
+apply for | درخواست دادن برای | She is going to *apply for* a new job. | او می‌خواهد برای یک کار جدید درخواست بدهد.
+driver's license | گواهینامه‌ی رانندگی | He got his *driver's license* last month. | او ماه پیش گواهینامه‌اش را گرفت.
+quit | ترک کردن، استعفا دادن | Uncle Farhad *quit* smoking two years ago. | عمو فرهاد دو سال پیش سیگار را ترک کرد.
+instead | به‌جایش، در عوض | There is no coffee. Let's have tea *instead*. | قهوه نیست. بیا به‌جایش چای بخوریم.
+make sure | مطمئن شدن | *Make sure* the door is closed. | مطمئن شو که در بسته است.
+@grammar | می‌خواهم … : going to
+در فارسی برای تصمیم آینده می‌گوییم «می‌خواهم خانه بخرم» یا «قرار است بیایند». در انگلیسی این می‌شود `be going to` + فعل ساده.
+
+`I'm going to buy a car.` = می‌خواهم ماشین بخرم.
+`She is going to call you.` = او قرار است به تو زنگ بزند.
+`We aren't going to wait.` = ما نمی‌خواهیم منتظر بمانیم.
+`Are you going to come?` = می‌خواهی بیایی؟
+
+وقتی نشانه‌ای می‌بینی و حدس می‌زنی چه می‌شود هم همین را می‌گوییم:
+`Look at the sky! It's going to rain.` = آسمان را ببین! الان باران می‌گیرد.
+
+`going` اینجا معنی «رفتن» ندارد؛ فقط علامت آینده است.
+
+اشتباه رایج، جا انداختن `am / is / are` است، چون در فارسی فقط یک فعل می‌گوییم. نگو `I going to buy`، بگو `I'm going to buy`. و بعد از `to` فعل ساده است: نه `going to buys`.
+@drill
+I'm going to ___ a new phone. | buy | buying | bought | بعد از going to فعل ساده می‌آید.
+Shirin ___ going to apply for the job. | is | are | does | با she می‌گوییم is going to.
+They ___ going to celebrate tonight. They are too tired. | aren't | isn't | don't | خسته‌اند، پس منفی؛ و they با aren't می‌آید.
+___ you going to join us tomorrow? | Are | Do | Will | سؤال با going to فعل بودن می‌خواهد: Are you.
+Look at those clouds! It ___ rain. | is going to | going to | are going to | نشانه‌ی باران را می‌بینیم و it با is می‌آید.
+We are ___ visit my parents at Nowruz. | going to | go to | going | قبل از visit باید going to کامل بیاید.
+What are you going ___ on Saturday? | to do | do | doing | بعد از going فعل با to می‌آید.
+He isn't going to ___ his job. | quit | quits | quitting | بعد از going to فعل ساده و بدون s است.
+@scene | Saturday plans | برنامه‌ی شنبه
+Mina: Leo, do you have any plans for Saturday? | لئو، برای شنبه برنامه‌ای داری؟
+Leo: Yes! We are going to try the key in the building on the corner! | آره! می‌خواهیم کلید را توی ساختمان سر نبش امتحان کنیم!
+Olivia: Not alone. I'm definitely going to come with you. | تنهایی نه. من حتماً با شما می‌آیم.
+Mina: Great! I'm going to prepare tea and rice cookies, like for a picnic at home. | عالی! من چای و نان‌برنجی آماده می‌کنم، مثل پیک‌نیک‌های خودمان.
+Olivia: I hope Jack is free, too. | امیدوارم جک هم وقت داشته باشد.
+Mina: He is probably going to repair something instead. He doesn't like that building. | احتمالاً به‌جایش یک چیزی تعمیر می‌کند. از آن ساختمان خوشش نمی‌آید.
+Leo: I'm going to take a lamp and a camera. | من می‌خواهم چراغ و دوربین بیاورم.
+Olivia: Look at the sky, though. It is going to rain soon. | ولی آسمان را ببینید. به‌زودی باران می‌گیرد.
+Mina: Then we are going to get wet. My goal is that door! | خب خیس می‌شویم. هدف من آن در است!
+Leo: Shh! A man in a long black coat is behind the window. | هیس! یک مرد با پالتوی بلند مشکی پشت پنجره است.
+@questions
+What are they going to do on Saturday? | کلید را توی ساختمان سر نبش امتحان کنند | پروژکتور تعمیر کنند | به ساحل بروند
+What is Leo going to take with him? | چراغ و دوربین | کتاب و پتو | چتر و چای
+What does Olivia say about the weather? | به‌زودی باران می‌گیرد | هوا آفتابی می‌شود | قرار است برف بیاید
+@culture | A day outside for everyone | سیزده‌به‌در
+On the thirteenth day of the new year, nobody stays at home. | روز سیزدهم سال نو هیچ‌کس خانه نمی‌ماند.
+We call this day Sizdah Bedar. Families go to parks, gardens and rivers. | به این روز سیزده‌به‌در می‌گوییم. خانواده‌ها به پارک و باغ و کنار رودخانه می‌روند.
+Many people tie a knot in the grass and make a wish. | خیلی‌ها سبزه گره می‌زنند و آرزو می‌کنند.
+Someday you are going to join us, I hope! | امیدوارم یک روزی تو هم با ما بیایی!

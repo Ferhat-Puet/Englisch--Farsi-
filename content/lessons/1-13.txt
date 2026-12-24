@@ -1,0 +1,69 @@
+# Body and feelings | بدن و احساس‌ها | 💛 | daily
+@words
+head | سر | He has a hat on his *head*. | کلاهی روی سرش است.
+hand | دست | Give me your *hand*, Leo. | دستت را بده به من، لئو.
+eye | چشم | Close your *eyes* and sleep. | چشم‌هایت را ببند و بخواب.
+ear | گوش | We hear with our *ears*. | ما با گوش‌هایمان می‌شنویم.
+mouth | دهان | Don't speak with food in your *mouth*. | با دهان پر حرف نزن.
+foot | پا (از مچ به پایین) | My left *foot* is too big for this shoe. | پای چپم برای این کفش زیادی بزرگ است.
+heart | قلب، دل | My grandmother has a good *heart*. | مادربزرگم قلب مهربانی دارد.
+hair | مو | Shirin's *hair* is long and black. | موهای شیرین بلند و مشکی است.
+face | صورت، چهره | I wash my *face* in the morning. | صبح‌ها صورتم را می‌شویم.
+back | پشت، کمر | I sit all day, and my *back* hurts. | تمام روز می‌نشینم و کمرم درد می‌کند.
+hungry | گرسنه | I am *hungry*. I want some bread. | گرسنه‌ام. کمی نان می‌خواهم.
+thirsty | تشنه | I am *thirsty*. I need water. | تشنه‌ام. آب لازم دارم.
+tired | خسته | She works at night and is always *tired*. | او شب‌ها کار می‌کند و همیشه خسته است.
+happy | خوشحال، شاد | I am *happy* because my sister is here. | خوشحالم چون خواهرم اینجاست.
+sad | غمگین، ناراحت | It is a *sad* film. I always cry. | فیلم غمگینی است. همیشه گریه می‌کنم.
+sick | مریض، بیمار | Dara is *sick*. He needs a doctor. | دارا مریض است. دکتر لازم دارد.
+angry | عصبانی | My boss is *angry* because I am late. | رئیسم عصبانی است چون دیر کرده‌ام.
+afraid | ترسیده، نگران | The child is *afraid* of the dark. | بچه از تاریکی می‌ترسد.
+headache | سردرد | I have a *headache*. Please don't talk. | سردرد دارم. لطفاً حرف نزن.
+feel | احساس کردن، حس کردن | After a cup of tea, I *feel* good. | بعد از یک فنجان چای حالم خوب می‌شود.
+@grammar | داشتن: have / has
+فعل «داشتن» دو شکل دارد:
+`I have, you have, we have, they have`
+`he has, she has, it has`
+
+`I have brown eyes.` یعنی «من چشم‌های قهوه‌ای دارم.»
+`She has long hair.` یعنی «او موهای بلند دارد.»
+`Leo has a headache.` یعنی «لئو سردرد دارد.»
+اشتباه رایج: `She have` یا `He haves`. فقط بگو `has`.
+
+ولی خیلی از حس‌ها با `am, is, are` می‌آیند، نه با `have`:
+`I am hungry.` یعنی «گرسنه‌ام.»
+`He is afraid.` یعنی «او می‌ترسد.»
+در فارسی «ترسیدن» فعل است، ولی اینجا `afraid` صفت است.
+
+سن هم با `be` گفته می‌شود: `I am 35.`
+
+منفی: `I don't have time.` یعنی «وقت ندارم.»
+برای او: `She doesn't have time.` بعد از `doesn't` دوباره `have` می‌آید، نه `has`.
+@drill
+Sara ___ long black hair. | has | have | haves | سارا یعنی she، پس has.
+I ___ a headache. | have | has | am | با I شکل have می‌آید و سردرد را «داریم».
+Leo ___ hungry. | is | has | have | گرسنگی با is گفته می‌شود، نه با has.
+They ___ two children. | have | has | are | با they شکل have می‌آید.
+He doesn't ___ a car. | have | has | having | بعد از doesn't شکل ساده یعنی have می‌آید.
+I ___ very tired today. | am | have | has | کلمه‌ی tired صفت است و با am می‌آید.
+My mother ___ brown eyes. | has | have | is | مادر یعنی she، پس has.
+___ you have a pen? | Do | Does | Are | سؤال با have و you با Do ساخته می‌شود.
+@scene | A bad day | یک روز بد
+Mrs. Finch: Mina, you have a sad face today. | مینا، امروز چهره‌ات غمگینه.
+Mina: I am tired, Mrs. Finch. And I have a headache. | خسته‌ام خانم فینچ. سردرد هم دارم.
+Mrs. Finch: Are you sick? | مریضی؟
+Mina: No. My family is in Kermanshah, and my heart is there, too. | نه. خانواده‌ام کرمانشاهن و دلم هم اونجاست.
+Mrs. Finch: I understand. Sit. Are you hungry? | می‌فهمم. بشین. گرسنه‌ای؟
+Mina: No, but I am thirsty. | نه، ولی تشنه‌ام.
+Mrs. Finch: Here, dear. I always have good tea. | بفرما عزیزم. من همیشه چای خوب دارم.
+Mina: Thank you! Now I feel happy again. Who is the woman in this picture? | ممنون! حالا دوباره خوشحالم. خانم توی این عکس کیه؟
+Mrs. Finch: What picture? Close your eyes, dear. You are tired. | کدوم عکس؟ چشم‌هات رو ببند عزیزم. خسته‌ای.
+@questions
+خانواده‌ی مینا کجا هستند؟ | در کرمانشاه | در خیابان رزوود | در بیمارستان
+خانم فینچ به مینا چه می‌دهد؟ | چای | قهوه | یک عکس
+وقتی مینا درباره‌ی عکس می‌پرسد، خانم فینچ چه می‌کند؟ | جواب نمی‌دهد | اسم زن را می‌گوید | عکس را به او هدیه می‌دهد
+@culture | My heart is tight for you | دلم برایت تنگ شده
+In English, people say, "I miss you." | در انگلیسی می‌گویند I miss you.
+In Persian, we say, "Delam barat tang shode." | در فارسی می‌گوییم «دلم برات تنگ شده».
+Word for word, it is: "My heart is tight for you." | کلمه‌به‌کلمه می‌شود: My heart is tight for you.
+When I am far from my family, I really feel this. | وقتی از خانواده‌ام دورم، واقعاً همین را حس می‌کنم.

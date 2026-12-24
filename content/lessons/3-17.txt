@@ -1,0 +1,72 @@
+# Describing places | توصیف مکان‌ها | 🏞️ | daily
+@words
+village | روستا، ده | My uncle has apple trees in a *village* near Kermanshah. | عمویم در روستایی نزدیک کرمانشاه درخت سیب دارد.
+valley | دره | A small river runs through the *valley*. | رود کوچکی از میان دره می‌گذرد.
+coast | ساحل، کرانه | We drove along the *coast* with the windows open. | با پنجره‌های باز در امتداد ساحل رانندگی کردیم.
+countryside | بیرون شهر، دشت و روستا | We spent a quiet weekend in the *countryside*. | آخر هفته‌ی آرامی را بیرون شهر گذراندیم.
+scenery | منظره، چشم‌انداز طبیعی | The *scenery* on the road to Bisotun is beautiful. | منظره‌ی جاده‌ی بیستون زیباست.
+located | واقع (در جایی) | The hotel is *located* near the airport. | هتل نزدیک فرودگاه واقع شده.
+surrounded by | در میانِ، محصور در | The house is *surrounded by* old trees. | دور تا دور خانه درخت‌های کهنسال است.
+atmosphere | فضا، حال‌وهوا | The café has a warm and friendly *atmosphere*. | کافه فضای گرم و صمیمی‌ای دارد.
+cozy | دنج، گرم‌ونرم | They live in a *cozy* little apartment. | توی یک آپارتمان کوچک و دنج زندگی می‌کنند.
+spacious | جادار | The kitchen is *spacious* enough for ten people. | آشپزخانه برای ده نفر به اندازه‌ی کافی جادار است.
+steep | شیب‌دار، پرشیب | The path to the castle is *steep*. | راه قلعه پرشیب است.
+waterfall | آبشار | We could hear the *waterfall* before we saw it. | قبل از دیدن آبشار صدایش را می‌شنیدیم.
+peaceful | آرام، پرآرامش | The garden is *peaceful* early in the morning. | باغ صبح زود پر از آرامش است.
+lively | پرجنب‌وجوش، سرزنده | The bazaar is colorful and *lively* on Thursdays. | بازار پنج‌شنبه‌ها رنگارنگ و پرجنب‌وجوش است.
+huge | خیلی بزرگ، عظیم | There is a *huge* tree in front of the school. | جلوی مدرسه یک درخت خیلی بزرگ هست.
+tiny | خیلی کوچک، ریز | She serves tea in *tiny* glasses. | او چای را در استکان‌های خیلی کوچک می‌آورد.
+entrance | ورودی | I'll wait for you at the *entrance* of the museum. | جلوی ورودی موزه منتظرت می‌مانم.
+balcony | بالکن، ایوان | Grandma grows herbs on her *balcony*. | مادربزرگ توی بالکنش سبزی می‌کارد.
+wooden | چوبی | We sat at a long *wooden* table. | پشت یک میز چوبی دراز نشستیم.
+in the distance | در دوردست | *In the distance*, we could see Mount Bisotun. | در دوردست کوه بیستون را می‌دیدیم.
+@grammar | کجاست و چگونه است؟
+برای توصیف جا، این عبارت‌ها را یک‌جا یاد بگیر:
+`in the middle of` = وسطِ
+`at the end of` = تهِ
+`on the corner` = سرِ نبش
+`across from` = روبه‌روی
+`at the foot of` = پایینِ، در دامنه‌ی
+
+`The bakery is across from the bank.` = نانوایی روبه‌روی بانک است.
+اشتباه رایج: در فارسی «وسط اتاق» کوتاه است و `of` جا می‌افتد: `in the middle the room` ❌. درست: `in the middle of the room`.
+
+برای توصیف از فعل‌های «حالت» هم استفاده می‌کنیم: `have, belong, contain, know, own, need`. این‌ها کار نیستند، پس معمولاً شکل `-ing` نمی‌گیرند:
+`This house belongs to my uncle.` = این خانه مال عمویم است.
+`It is belonging to…` ❌
+`I am knowing this place` ❌. درست: `I know this place`.
+
+`look, smell, taste` هم وقتی حالت را می‌گویند همین‌طورند و بعدشان صفت می‌آید:
+`The garden smells wonderful.` = باغ بوی خیلی خوبی می‌دهد.
+@drill
+This house ___ to my uncle. | belongs | is belonging | belong | belong فعل حالت است و ing نمی‌گیرد.
+The box ___ old family photos. | contains | is containing | contain | contain فعل حالت است: contains.
+There is a table in the middle ___ the room. | of | from | to | «وسطِ» = in the middle of.
+The bank is across ___ the post office. | from | of | with | «روبه‌روی» = across from.
+Kermanshah is ___ in the west of Iran. | located | locating | locate | «واقع است» = is located.
+I ___ this street very well. | know | am knowing | knowing | know فعل حالت است: I know.
+Your rice ___ wonderful, Shirin! | smells | is smelling | smell | اینجا smell حالت را می‌گوید: smells.
+The village is ___ the foot of a mountain. | at | to | from | «در دامنه‌ی» = at the foot of.
+@scene | Grace Inside | گریس در آرورا
+Grace: I'm not angry, Mina. I only want to understand. Show me. | عصبانی نیستم، مینا. فقط می‌خواهم بفهمم. نشانم بده.
+Mina: Come in. The entrance is narrow, but then... look up. | بیا تو. ورودی‌اش باریک است، ولی بعد... بالا را نگاه کن.
+Grace: Oh my. It's huge! There's a balcony. And all these red seats! Is the stage wooden? | وای خدا. چقدر بزرگ است! بالکن هم دارد. این همه صندلی قرمز! صحنه‌اش چوبی است؟
+Mina: Yes, it is. And there's a tiny room behind the balcony. The projector is there. | آره، چوبی است. پشت بالکن هم یک اتاق خیلی کوچک هست. پروژکتور آنجاست.
+Grace: The atmosphere is so peaceful. I feel like I'm in an old story. | فضایش چقدر آرام است. حس می‌کنم توی یک قصه‌ی قدیمی‌ام.
+Mina: It reminds me of home. In Kermanshah there is a building where every wall tells a story. | مرا یاد خانه می‌اندازد. در کرمانشاه بنایی هست که هر دیوارش قصه‌ای می‌گوید.
+Grace: What is that painting at the end of the room, next to the screen? | آن نقاشی ته سالن، کنار پرده، چیست؟
+Mina: A valley, a village and a mountain in the distance. It's from the film. | یک دره، یک روستا و کوهی در دوردست. از فیلم است.
+Grace: Does this place belong to Mr. Bennett? | اینجا مال آقای بنت است؟
+Mina: Not yet. Nobody knows who owns it. | هنوز نه. کسی نمی‌داند صاحبش کیست.
+Grace: You know that he's our biggest client. | می‌دانی که بزرگ‌ترین مشتری ماست.
+Mina: I know. Are you going to tell him? | می‌دانم. می‌خواهی بهش بگویی؟
+Grace: No. You are. You have a presentation on Friday. | نه. تو می‌گویی. جمعه ارائه داری.
+@questions
+Where is the projector? | in a tiny room behind the balcony | next to the entrance | in Grace's office
+How does Grace feel inside the cinema? | She likes it very much. | She is bored. | She is afraid and leaves.
+Who will tell Mr. Bennett about the cinema? | Mina | Grace | Jack
+@culture | The Stones of Kangavar | سنگ‌های کنگاور
+Kangavar is a town located between Kermanshah and Hamadan. | کنگاور شهری است بین کرمانشاه و همدان.
+In the middle of the town there are huge stones and parts of old columns. | وسط شهر سنگ‌های عظیم و تکه‌هایی از ستون‌های قدیمی هست.
+Many people call it the temple of Anahita, who was the goddess of water. | خیلی‌ها آن را معبد آناهیتا می‌نامند که ایزدبانوی آب بود.
+When you stand between the columns, the noise of the town feels far away. | وقتی میان ستون‌ها می‌ایستی، سر و صدای شهر دور به نظر می‌رسد.

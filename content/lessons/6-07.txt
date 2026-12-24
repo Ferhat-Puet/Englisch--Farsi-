@@ -1,0 +1,70 @@
+# In court | در دادگاه | ⚖️ | film
+@words
+courtroom | سالن دادگاه | The *courtroom* went silent when she walked in. | وقتی وارد شد، سالن دادگاه ساکت شد.
+plaintiff | شاکی، خواهان | The *plaintiff* is asking for two million dollars. | خواهان دو میلیون دلار مطالبه می‌کند.
+defendant | متهم، خوانده | The *defendant* stood up and faced the judge. | متهم بلند شد و رو به قاضی ایستاد.
+testimony | شهادت، اظهارات شاهد | The neighbor's *testimony* changed everything. | شهادت همسایه همه‌چیز را عوض کرد.
+witness stand | جایگاه شهود | She was nervous on the *witness stand*. | او در جایگاه شهود مضطرب بود.
+overruled | وارد نیست، رد شد (اعتراض) | Your objection is *overruled*. Please continue. | اعتراض شما وارد نیست. لطفاً ادامه دهید.
+sustained | وارد است (اعتراض) | *Sustained*. Ask a different question, counselor. | اعتراض وارد است. سؤال دیگری بپرسید، جناب وکیل.
+Your Honor | جناب قاضی، عالی‌جناب | I have no further questions, *Your Honor*. | سؤال دیگری ندارم، جناب قاضی.
+under oath | تحت سوگند | Remember that you are still *under oath*. | یادتان باشد که هنوز تحت سوگند هستید.
+prosecutor | دادستان | The *prosecutor* showed the jury a bloody shirt. | دادستان پیراهنی خونی به هیئت منصفه نشان داد.
+cross-examine | بازجویی کردن از شاهدِ طرف مقابل | Her lawyer *cross-examined* the witness for two hours. | وکیلش دو ساعت از شاهد طرف مقابل بازجویی کرد.
+injunction | دستور موقت دادگاه، حکم توقف | The judge issued an *injunction* to stop the building work. | قاضی برای توقف ساخت‌وساز دستور موقت صادر کرد.
+adjourn | تعطیل کردن موقت جلسه | Court is *adjourned* until nine tomorrow morning. | جلسه‌ی دادگاه تا ساعت نه صبح فردا تعطیل است.
+lawsuit | دعوای حقوقی، پرونده‌ی شکایت | The family won their *lawsuit* against the hospital. | آن خانواده در دعوای حقوقی‌شان علیه بیمارستان پیروز شدند.
+settle out of court | خارج از دادگاه توافق کردن | Both sides agreed to *settle out of court*. | هر دو طرف پذیرفتند خارج از دادگاه توافق کنند.
+beyond a reasonable doubt | بدون هیچ شک معقولی | You must prove it *beyond a reasonable doubt*. | باید آن را بدون هیچ شک معقولی ثابت کنید.
+plead guilty | به جرم اعتراف کردن (در دادگاه) | He *pleaded guilty* to stealing the car. | او در دادگاه به دزدیدن ماشین اعتراف کرد.
+ruling | رأی دادگاه، حکم قاضی | We expect the judge's *ruling* this afternoon. | انتظار داریم رأی قاضی امروز بعدازظهر صادر شود.
+leading question | سؤال جهت‌دار | "You hated him, didn't you?" is a *leading question*. | «ازش متنفر بودی، نه؟» یک سؤال جهت‌دار است.
+attorney | وکیل دادگستری | Shirin's cousin is an *attorney* in Los Angeles. | دخترخاله‌ی شیرین در لس‌آنجلس وکیل دادگستری است.
+@grammar | مجهول رسمی در دادگاه
+زبان دادگاه پر از مجهول است، چون خودِ تصمیم مهم است، نه کسی که آن را می‌گیرد. در فارسی حقوقی هم می‌گوییم «حکم صادر شد».
+ساختار: `be` + شکل سوم فعل.
+`The motion is denied.` (درخواست رد می‌شود.)
+`The witness may be excused.` (شاهد می‌تواند مرخص شود.)
+`You will be sentenced on Friday.` (جمعه حکم شما اعلام خواهد شد.)
+با فعل کمکی: `may / must / can / will` + `be` + شکل سوم:
+`The evidence must be shown to the jury.` (مدرک باید به هیئت منصفه نشان داده شود.)
+در گذشته‌ی کامل: `has been`:
+`The case has been dismissed.` (پرونده مختومه شده است.)
+اشتباه رایج فارسی‌زبان‌ها جا انداختن `be` است، چون در فارسی «شدن» فقط یک کلمه‌ی کوچک است: `The case dismissed` ✗ ← `The case was dismissed` ✓
+در دادگاهِ فیلم‌ها گاهی فقط یک کلمه می‌ماند: `Overruled.` یا `Sustained.`
+@drill
+The motion ___ by the judge this morning. | was denied | denied | was deny | مجهول گذشته: `was` + شکل سوم فعل.
+All phones must ___ before you enter the courtroom. | be switched off | switched off | being switched off | بعد از `must` در مجهول `be` + شکل سوم می‌آید.
+The witness ___ yet. | has not been called | has not called been | did not been called | مجهول حال کامل: `has (not) been` + شکل سوم.
+You ___ of stealing the car. | are accused | accuse | are accusing | خودش متهم شده است، پس مجهول لازم است.
+The defendant will ___ next Friday. | be sentenced | sentence | been sentenced | بعد از `will` شکل ساده‌ی `be` می‌آید.
+The documents ___ in a safe in Tehran since 1990. | have been kept | have kept | are keeping | سندها نگه داشته شده‌اند: `have been` + شکل سوم.
+Dara is telling the truth. He ___ in court last week. | was questioned | was question | questioned by | شکل درست `was` + `questioned` است.
+This evidence cannot ___. | be used | used | to be used | بعد از `cannot` شکل ساده‌ی `be` و سپس شکل سوم فعل می‌آید.
+@scene | Crane versus Rosewood Street | کرین علیه خیابان رزوود
+Judge: Please be seated. This court has been asked to allow the demolition immediately. Mr. Pike, for the plaintiff? | بفرمایید بنشینید. از این دادگاه خواسته شده اجازه‌ی تخریب فوری بده. آقای پایک، وکیل خواهان؟
+Pike: Thank you, Your Honor. My client, Mr. Crane, loses money every day. This building is empty, old, and dangerous. | ممنون، جناب قاضی. موکل من، آقای کرین، هر روز ضرر می‌کنه. این ساختمون خالی، قدیمی و خطرناکه.
+Alvarez: Objection! Our contractor says it's perfectly solid. | اعتراض دارم! پیمانکار ما می‌گه کاملاً محکمه.
+Judge: Sustained. Ms. Alvarez, call your witness. | وارده. خانم آلوارز، شاهدتون رو صدا کنید.
+Alvarez: I call Mina. Mina, you're under oath. When did you first enter the Aurora? | مینا رو صدا می‌کنم. مینا، شما تحت سوگندید. اولین بار کی وارد آرورا شدید؟
+Mina: Last year. With a key I found in my kitchen drawer. | پارسال. با کلیدی که توی کشوی آشپزخونه‌ام پیدا کردم.
+Pike: So you broke in! | پس غیرقانونی وارد شدید!
+Alvarez: Objection! Leading the witness. | اعتراض! داره شاهد رو جهت می‌ده.
+Judge: Overruled. She may answer. | وارد نیست. می‌تونه جواب بده.
+Mina: If you open a door with its own key, sir, is that breaking in? | آقا، اگه دری رو با کلید خودش باز کنی، بهش می‌گن ورود غیرقانونی؟
+Pike: And what did you find? Dust? Rats? | و چی پیدا کردید؟ خاک؟ موش؟
+Mina: A film. It tells the story of Shirin and Farhad, a legend from my home. I crossed half the world, and there it was, waiting for me. | یه فیلم. داستان شیرین و فرهاد رو می‌گه، افسانه‌ای از زادگاه من. من نصف دنیا رو اومدم، و اون همون‌جا بود، منتظر من.
+Judge: I'm ready to give my ruling. The plaintiff's request is denied. | آماده‌ام رأیم رو بدم. درخواست خواهان رد می‌شه.
+Judge: An injunction is granted. The building must not be touched until the city council has voted. Court is adjourned. | دستور توقف صادر می‌شه. تا وقتی شورای شهر رأی نداده، کسی حق نداره به ساختمون دست بزنه. ختم جلسه.
+Jack: We won! Mina, we actually won! | بردیم! مینا، واقعاً بردیم!
+Mina: Where's Eleanor? She was right behind us in the hallway. | النور کجاست؟ توی راهرو درست پشت سرمون بود.
+Leo: Mom! Help! Mrs. Finch fell down, and she isn't moving! | مامان! کمک! خانم فینچ افتاد و تکون نمی‌خوره!
+@questions
+How did Mina get into the Aurora? | With a key | Through a window | With Mr. Crane's help
+What does the judge decide? | The building must not be touched for now | The demolition can start today | Mina must pay Mr. Crane
+Where was Eleanor? | In the hallway | At home | On the witness stand
+@culture | Paradise has walls | بهشت دیوار دارد
+The English word "paradise" goes back to an Old Iranian word for a walled garden. | کلمه‌ی انگلیسی `paradise` به واژه‌ای ایرانی باستان به معنی باغ محصور برمی‌گردد.
+The same root lives on in the Persian words "pardis" and "ferdows." | همان ریشه هنوز در واژه‌های «پردیس» و «فردوس» زنده است.
+I love that idea: paradise as a place that somebody protects. | من عاشق این فکرم: بهشت به‌عنوان جایی که کسی از آن محافظت می‌کند.
+Sometimes a garden is protected by a wall, and sometimes by a law. | گاهی دیوار از باغ محافظت می‌کند و گاهی قانون.

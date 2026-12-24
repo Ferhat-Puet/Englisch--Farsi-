@@ -1,0 +1,67 @@
+# Fantasy and history | فانتزی و تاریخی | 🐉 | film
+@words
+kingdom | پادشاهی، قلمرو | The *kingdom* had not seen peace for a hundred years. | آن سرزمین صد سال بود که رنگ صلح را ندیده بود.
+throne | تخت پادشاهی | The young queen sat on the *throne* for the first time. | ملکه‌ی جوان برای اولین بار بر تخت نشست.
+sword | شمشیر | He pulled the *sword* out of the stone. | شمشیر را از دل سنگ بیرون کشید.
+shield | سپر | The *shield* broke, but it saved his life. | سپر شکست، ولی جانش را نجات داد.
+knight | شوالیه | A *knight* in black armor rode through the gate. | شوالیه‌ای با زره سیاه از دروازه گذشت.
+wizard | جادوگر | The old *wizard* spoke to the wind. | جادوگر پیر با باد حرف زد.
+cast a spell | طلسم کردن، جادو کردن | The witch *cast a spell* on the sleeping village. | ساحره روستای خفته را طلسم کرد.
+curse | نفرین | Only true love can break the *curse*. | فقط عشق حقیقی می‌تواند نفرین را بشکند.
+prophecy | پیشگویی | The *prophecy* says that a child will save us. | پیشگویی می‌گوید کودکی ما را نجات خواهد داد.
+quest | سفر قهرمانانه، جست‌وجوی بزرگ | Rostam's *quest* had seven dangerous stages. | سفر قهرمانانه‌ی رستم هفت مرحله‌ی خطرناک داشت.
+realm | قلمرو، سرزمین | No one in the *realm* dared to speak his name. | هیچ‌کس در قلمرو جرئت نداشت نام او را بر زبان بیاورد.
+heir | وارث، جانشین | The king died without an *heir*. | پادشاه بدون وارث از دنیا رفت.
+behold | بنگر، نظاره کن | *Behold*, the gates of the golden city! | بنگرید، دروازه‌های شهر زرین!
+farewell | بدرود، وداع | "*Farewell*, my friend," he said, and rode away. | گفت: «بدرود، دوست من» و سوار بر اسب دور شد.
+Your Majesty | اعلی‌حضرت، علیاحضرت | The enemy is at the gates, *Your Majesty*. | دشمن پشت دروازه‌هاست، اعلی‌حضرت.
+slay | کشتن (در افسانه)، از پا درآوردن | The hero must *slay* the dragon before sunrise. | قهرمان باید پیش از طلوع آفتاب اژدها را بکشد.
+vengeance | انتقام، خونخواهی | She swore *vengeance* for her brother's death. | سوگند خورد انتقام مرگ برادرش را بگیرد.
+foe | دشمن (ادبی) | Are you a friend or a *foe*? | دوستی یا دشمن؟
+reign | سلطنت کردن، حکومت کردن | She *reigned* for forty years and was loved by all. | چهل سال سلطنت کرد و محبوب همه بود.
+kneel | زانو زدن | *Kneel* before your queen! | در برابر ملکه‌ات زانو بزن!
+@grammar | زبان کهن و حماسی
+فیلم‌های تاریخی و فانتزی عمداً کهنه حرف می‌زنند، مثل شاهنامه در برابر فارسی امروز. لازم نیست این‌طور حرف بزنی؛ کافی است بفهمی.
+`thou` = تو (فاعل)، `thee` = تو را، `thy` = مالِ تو:
+`I love thee.` (تو را دوست می‌دارم.) `thy sword` (شمشیر تو)
+`shall` به جای `will`: `You shall not pass!` (نخواهی گذشت!)
+آرزو با `may` یا فعل ساده: `May you live long!` (عمرت دراز باد!) `Long live the king!` (زنده باد شاه!)
+منفی و پرسش بدون `do`: `I know not.` (نمی‌دانم.) `Fear not!` (مترس!)
+`Fear not` درست شبیه فارسی کهن است: «مترس» به جای «نترس».
+اشتباه رایج: چون فارسی «تو» و «شما» دارد، بعضی‌ها فکر می‌کنند `thou` رسمی‌تر است. برعکس! `thou` همان «تو»ی خودمانی بود و `you` محترمانه‌تر.
+دام دوم: `Long lives the king` ✗؛ در آرزو فعل ساده است: `Long live the king` ✓
+@drill
+"___ live the queen!" cried the people. | Long | Longer | Lengthy | عبارت ثابت: `Long live…` یعنی «زنده باد».
+Give me ___ hand, my lady. (old: your) | thy | thou | thee | `thy` صفت ملکی کهن است: دستِ تو.
+___ you find peace in the mountains. | May | Does | Are | `may` در اول جمله آرزو و دعا می‌سازد.
+"You ___ not pass!" shouted the wizard. | shall | are | have | `shall not` + فعل ساده: نخواهی گذشت.
+"Fear ___, my child." (old: Don't be afraid.) | not | no | don't | در زبان کهن `not` بعد از فعل می‌آید.
+I love ___, Shirin. (old: you) | thee | thy | thou | `thee` شکل مفعولی است: تو را.
+God ___ the king! | save | saves | saving | در آرزو فعل ساده می‌آید: خدا شاه را نگه دارد.
+"___ art brave," said Shirin to Farhad. (old: you are) | Thou | Thee | Thy | `thou` فاعل است و با `art` می‌آید.
+@scene | The Queen and the Mountain | ملکه و کوه
+Leo: Kneel, foe, or taste my sword! I am Sir Leo, knight of Rosewood Street! | زانو بزن، ای دشمن، وگرنه طعم شمشیرم را خواهی چشید! من سِر لئو هستم، شوالیه‌ی خیابان رزوود!
+Mrs. Finch: Put down the umbrella, Sir Leo. I'm home from the hospital, not from the war. | چتر رو بذار زمین، سِر لئو. من از بیمارستان اومدم خونه، نه از جنگ.
+Leo: Fear not, Your Majesty. I shall protect thy tea. | مترسید، علیاحضرت. من از چای شما نگهبانی خواهم کرد.
+Mina: Eleanor, we need Shirin. Where did Farhad put down his axe? | النور، به شیرین احتیاج داریم. فرهاد تیشه‌اش رو کجا زمین گذاشت؟
+Mrs. Finch: Ah. The last scene. I haven't said those words in thirty years. | آه. صحنه‌ی آخر. سی ساله اون جمله‌ها رو نگفتم.
+Jack: Would you say them now? For us? | حالا می‌گیدشون؟ برای ما؟
+Mrs. Finch: "Behold the mountain, Farhad. Thou hast cut a road through stone, but no road leads to me." | «کوه را بنگر، فرهاد. تو از دل سنگ راهی گشودی، ولی هیچ راهی به من نمی‌رسد.»
+Mina: My grandmother told me that story every winter. In Persian, he carves the mountain of Bisotun. | مادربزرگم هر زمستون این قصه رو برام می‌گفت. توی فارسی، اون کوه بیستون رو می‌تراشه.
+Leo: And then he slays a dragon? | و بعد اژدها رو می‌کشه؟
+Mina: No dragon, Leo. A messenger lies to him. He says that Shirin is dead. | اژدها نداره، لئو. یه پیک بهش دروغ می‌گه. می‌گه شیرین مرده.
+Mrs. Finch: He whispers "farewell" and lets go of his axe at the foot of the mountain. | زیر لب می‌گه «بدرود» و تیشه‌اش رو پای کوه رها می‌کنه.
+Leo: That's the saddest thing ever. Who builds a real mountain for a film? | این غمگین‌ترین چیز دنیاست. کی برای فیلم کوه واقعی می‌سازه؟
+Mrs. Finch: Nobody, child. We painted it, on wood, as big as a house. | هیچ‌کس، بچه‌جون. نقاشیش کردیم، روی چوب، به بزرگی یه خونه.
+Jack: Where's that painting now, Eleanor? | اون نقاشی الان کجاست، النور؟
+Mrs. Finch: Where it always was. Behind the screen of the Aurora. | همون‌جا که همیشه بود. پشت پرده‌ی آرورا.
+Leo: Um, everybody? Come to the window. There's a light in the Aurora! | اِم، همگی؟ بیاید دم پنجره. توی آرورا یه نور روشنه!
+@questions
+Why does Farhad drop his axe in the story? | He hears a false message | A dragon attacks him | He finishes the road
+What was the mountain in the film made of? | Painted wood | Real stone | Paper and glass
+Where is the painted mountain now? | Behind the cinema screen | In Eleanor's apartment | In Kermanshah
+@culture | Where "magic" comes from | «مجیک» از کجا می‌آید
+Fantasy films are full of magic, and that word has an Iranian story. | فیلم‌های فانتزی پر از جادو هستند و خود کلمه‌ی `magic` داستانی ایرانی دارد.
+It goes back to "magush," the Old Persian name for a kind of priest. | این کلمه به «مگوش» برمی‌گردد که در فارسی باستان نام گروهی از روحانیان بود.
+The Greeks borrowed the word, and later it travelled into English. | یونانی‌ها کلمه را قرض گرفتند و بعدها به انگلیسی رسید.
+You can even find it on the rock of Bisotun. | حتی می‌توانی آن را روی صخره‌ی بیستون پیدا کنی.

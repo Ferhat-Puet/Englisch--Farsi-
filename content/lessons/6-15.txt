@@ -1,0 +1,67 @@
+# Thriller | فیلم دلهره‌آور | 🔦 | film
+@words
+or else | وگرنه، والا (تهدید) | Give me the money by midnight, *or else*! | تا نیمه‌شب پول را به من بده، وگرنه هرچه دیدی از چشم خودت دیدی!
+hostage | گروگان | The robbers took three *hostages*. | سارقان سه گروگان گرفتند.
+blackmail | باج‌گیری کردن از | He *blackmailed* her with some old letters. | با چند نامه‌ی قدیمی از او باج‌گیری کرد.
+ambush | کمین | They walked straight into an *ambush*. | یک‌راست وارد کمین شدند.
+lurk | کمین کردن، پنهانی پرسه زدن | Someone was *lurking* behind the trees. | کسی پشت درخت‌ها کمین کرده بود.
+creak | جیرجیر کردن (در یا چوب) | The old stairs *creaked* under his feet. | پله‌های قدیمی زیر پایش جیرجیر می‌کردند.
+eavesdrop | گوش ایستادن، استراق سمع کردن | He *eavesdropped* on them from behind the curtain. | از پشت پرده به حرف‌هایشان گوش می‌داد.
+shiver | لرزیدن (از ترس یا سرما) | The strange voice made her *shiver*. | آن صدای عجیب تنش را لرزاند.
+cornered | گیر افتاده، بی راه فرار | A *cornered* animal is always dangerous. | حیوانی که راه فرار نداشته باشد همیشه خطرناک است.
+double-cross | نارو زدن | He *double-crossed* his own partners. | به شریک‌های خودش نارو زد.
+eerie | وهم‌آور، مرموز و ترسناک | An *eerie* silence filled the empty house. | سکوتی وهم‌آور خانه‌ی خالی را پر کرد.
+stay put | سر جای خود ماندن | *Stay put* until I come back for you. | سر جایت بمان تا برگردم دنبالت.
+cover your tracks | رد پای خود را پاک کردن | The killer was careful to *cover his tracks*. | قاتل حواسش بود که ردی از خود به جا نگذارد.
+make a run for it | پا به فرار گذاشتن | When the guard turned around, they *made a run for it*. | وقتی نگهبان رویش را برگرداند، پا به فرار گذاشتند.
+sinister | شوم، شیطانی | There was something *sinister* about his smile. | چیزی شوم در لبخندش بود.
+dead end | بن‌بست | The street was a *dead end*, and he couldn't escape. | خیابان بن‌بست بود و راه فراری نداشت.
+plot twist | چرخش غافلگیرکننده‌ی داستان | I didn't see that *plot twist* coming. | اصلاً انتظار آن چرخش داستان را نداشتم.
+silhouette | سایه‌نما، شبح تیره | We saw the *silhouette* of a man in the window. | سایه‌ی مردی را در پنجره دیدیم.
+pitch-black | سیاهِ سیاه، ظلمات | It was *pitch-black* in the basement. | زیرزمین ظلمات بود.
+keep your voice down | صدایت را پایین بیاور | *Keep your voice down*; the baby is sleeping. | صدایت را پایین بیاور؛ بچه خواب است.
+@grammar | هشدار و تهدید
+در فارسی با «وگرنه» تهدید می‌کنیم: «ساکت شو، وگرنه…». انگلیسی چند الگو دارد:
+۱. دستور + `or`: `Stop, or I'll call the police!` (بایست، وگرنه پلیس خبر می‌کنم!)
+۲. `had better` + فعل ساده: `You'd better leave.` (بهتره بری، وگرنه بد می‌شه.)
+۳. منفی: `had better not`: `You'd better not tell anyone.` (به نفعته به کسی نگی.)
+۴. `unless`: `Unless you talk, we're finished.` (اگر حرف نزنی، کارمان تمام است.)
+۵. دستور + `and` برای تهدید: `Move and you're dead.` (تکون بخوری مردی.)
+اشتباه رایج: `You better to go` ✗. بعد از `had better` هیچ‌وقت `to` نمی‌آید: `You'd better go` ✓
+دام دوم: `had` این‌جا گذشته نیست؛ درباره‌ی همین حالا یا آینده حرف می‌زند.
+دام سوم: `had better` لحن هشدار دارد. به مشتری بگو: `It might be better to…`، نه `You'd better…`.
+@drill
+You'd better ___ the door. Someone's coming. | lock | to lock | locking | بعد از `had better` فعل ساده بدون `to` می‌آید.
+Put the phone down, ___ I'll scream! | or | but | so | دستور + `or` یعنی «وگرنه».
+We'd better ___ late. The boss is angry. | not be | not to be | don't be | منفی: `had better not` + فعل ساده.
+___ you tell me the truth, I can't help you. | Unless | If | Until when | `unless` یعنی «مگر این‌که»؛ جمله منفی معنی می‌دهد.
+One more step ___ I'll call the police! | and | but | than | `One more step and…` یعنی «یک قدم دیگر برداری…».
+You ___ better not be lying to me, Dara. | had | have | are | شکل ثابت `had better` است.
+Don't open that door, ___ you do! | whatever | however | whoever | `Don't…, whatever you do!` یعنی «هر کاری می‌کنی، این کار را نکن!»
+Stay where you are, or you'll ___ it. | regret | to regret | regretting | بعد از `will` فعل ساده می‌آید: پشیمان می‌شوی.
+@scene | Behind the Screen | پشت پرده
+Jack: Keep your voice down. The front door was open. | صدات رو بیار پایین. در جلو باز بود.
+Mina: It's pitch-black in here, and so eerie. Did something creak? | این‌جا ظلماته، و چقدر هم وهم‌آوره. چیزی جیرجیر نکرد؟
+Jack: Stay put. I heard footsteps. | از جات تکون نخور. صدای پا شنیدم.
+Mina: On the stage. There's a silhouette behind the screen. | روی صحنه. سایه‌ی یکی پشت پرده‌ست.
+Jack: Hey! Come out, or I'll call the police! | آهای! بیا بیرون، وگرنه پلیس خبر می‌کنم!
+Mr. Bennett: You'd better not. I'd have a hard time explaining this. | به نفعته نکنی. توضیح دادنش برام سخت می‌شه.
+Mina: Mr. Bennett? | آقای بنت؟
+Mr. Bennett: I didn't mean to scare you. Look, at the foot of the mountain. Where Farhad put down his axe. | نمی‌خواستم بترسونمتون. ببینید، پای کوه. همون‌جا که فرهاد تیشه‌اش رو زمین گذاشت.
+Mina: The reel! You wrote that comment? Now that's a plot twist. You stole it? | حلقه! اون نظر رو شما نوشتید؟ این دیگه چرخش داستانه. شما دزدیدینش؟
+Mr. Bennett: Crane's man stole it. The truth about his father would ruin the family name. I took it from their car and hid it here. | آدم کرین دزدیدش. حقیقت ماجرای پدرش آبروی خانواده رو می‌بره. من از ماشینشون برش داشتم و این‌جا قایمش کردم.
+Jack: You double-crossed your own investor? Why? | به سرمایه‌گذار خودت نارو زدی؟ چرا؟
+Mr. Bennett: Every Saturday, my mother sat with me in row three. Then Mina spoke at city hall, and I haven't slept since. | مادرم هر شنبه با من توی ردیف سوم می‌نشست. بعد مینا توی شهرداری حرف زد و از اون روز خواب به چشمم نیومده.
+Mina: Then help us. Say it in front of the council. | پس کمکمون کنید. همین رو جلوی شورا بگید.
+Mr. Bennett: It's not that simple. Half of the project belongs to Crane. Unless somebody buys his share by Friday, I'm cornered. | به این سادگی نیست. نصف پروژه مال کرینه. اگه تا جمعه کسی سهمش رو نخره، گیر افتادم.
+Jack: Friday? That's three days! | جمعه؟ یعنی سه روز!
+Mina: Jack, the reel. Hold it up to the light. The film is torn. | جک، حلقه. بگیرش جلوی نور. فیلم پاره شده.
+@questions
+Who hid the reel behind the screen? | Mr. Bennett | Mr. Crane | Jack
+Who took Mr. Bennett to the Aurora as a child? | His mother | Mr. Crane | Eleanor
+What has to happen by Friday? | Someone must buy Crane's share | The film must be sold | Eleanor must leave
+@culture | Which language do you scream in? | به چه زبانی جیغ می‌زنی؟
+I watch thrillers in English now, sometimes without subtitles. | حالا فیلم‌های دلهره‌آور را به انگلیسی می‌بینم، گاهی هم بدون زیرنویس.
+But when something jumps out of the dark, I still shout "Ya khoda!" | ولی وقتی چیزی از تاریکی بیرون می‌پرد، هنوز داد می‌زنم «یا خدا!»
+Fear, counting, and dreams stay in your first language for a long time. | ترس و شمردن و خواب دیدن مدت‌ها به زبان اولت می‌ماند.
+Then one night you dream in English, and you wake up surprised. | بعد یک شب به انگلیسی خواب می‌بینی و با تعجب بیدار می‌شوی.

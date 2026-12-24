@@ -1,0 +1,69 @@
+# Things around me | چیزهای دور و بر من | 🔑 | daily
+@words
+this | این | *This* is my phone, here in my hand. | این گوشی من است، اینجا در دستم.
+that | آن | Look at *that* window over there. | آن پنجره را ببین، آنجا.
+key | کلید | I open the door with my *key*. | در را با کلیدم باز می‌کنم.
+bag | کیف، ساک | My phone is in my *bag*. | گوشی‌ام در کیفم است.
+phone | تلفن، گوشی | Is this your *phone*? It is ringing. | این گوشی توست؟ دارد زنگ می‌خورد.
+book | کتاب | Dara reads a *book* every night. | دارا هر شب کتاب می‌خواند.
+pen | خودکار | Do you have a *pen*? I want to write. | خودکار داری؟ می‌خواهم بنویسم.
+paper | کاغذ | Write your name on this *paper*. | اسمت را روی این کاغذ بنویس.
+table | میز | The cups are on the *table*. | فنجان‌ها روی میز هستند.
+chair | صندلی | Please sit on this *chair*. | لطفاً روی این صندلی بنشین.
+door | در | Close the *door*, please. It is cold. | در را ببند، لطفاً. سرد است.
+window | پنجره | I see the street from my *window*. | خیابان را از پنجره‌ام می‌بینم.
+lamp | چراغ، لامپ | The *lamp* on my desk is new. | چراغ روی میز کارم نو است.
+box | جعبه | My Persian books are in a big *box*. | کتاب‌های فارسی‌ام در یک جعبه‌ی بزرگ‌اند.
+cup | فنجان، لیوان | I drink one *cup* of Persian tea every morning. | هر روز صبح یک فنجان چای ایرانی می‌خورم.
+picture | عکس، تصویر | This is a *picture* of my family. | این عکس خانواده‌ی من است.
+computer | کامپیوتر | I work on my *computer*. | با کامپیوترم کار می‌کنم.
+glasses | عینک | I can't read this without my *glasses*. | بدون عینکم نمی‌توانم این را بخوانم.
+umbrella | چتر | Take an *umbrella*. It is raining. | چتر بردار. دارد باران می‌بارد.
+clock | ساعت (دیواری یا رومیزی) | The *clock* on the wall says ten. | ساعت دیواری ده را نشان می‌دهد.
+@grammar | یک چیز، این و آن: a / an, this / that
+در فارسی می‌گوییم «این کتاب است» و «یک» لازم نیست.
+در انگلیسی قبل از یک چیزِ قابل شمارش `a` یا `an` لازم است:
+`This is a book.` یعنی «این کتاب است.»
+جمله‌ی `This is book.` اشتباه رایج ماست و غلط است.
+
+اگر کلمه با صدای مصوت شروع شود، `an` بگو:
+`an umbrella` یعنی «یک چتر»
+`an apple` یعنی «یک سیب»
+در بقیه‌ی موارد `a` بگو:
+`a key` یعنی «یک کلید»
+
+برای جمع `a` و `an` نمی‌آید: `books`، نه `a books`.
+
+کلمه‌ی `this` برای چیز نزدیک است و `that` برای چیز دور:
+`This is my cup.` یعنی «این فنجان من است.»
+`That is your cup.` یعنی «آن فنجان توست.»
+
+سؤال مفید: `What is this?` یعنی «این چیست؟»
+@drill
+This is ___ key. | a | an | two | کلمه‌ی key با صدای صامت شروع می‌شود، پس a.
+I have ___ umbrella. | an | a | two | کلمه‌ی umbrella با صدای مصوت شروع می‌شود، پس an.
+This is ___. | a book | book | an book | یک چیزِ قابل شمارش a لازم دارد.
+___ is my phone, here in my hand. | This | That | An | گوشی در دست من و نزدیک است، پس This.
+Look at ___ lamp over there! | that | this | an | عبارت over there یعنی «آنجا»؛ برای دور that می‌گوییم.
+It is ___ old picture. | an | a | two | کلمه‌ی old با مصوت شروع می‌شود، پس an.
+These are my ___. | books | a book | a books | جمع است و a نمی‌گیرد.
+Is that ___ computer? | a | an | are | کلمه‌ی computer با صدای «ک» شروع می‌شود، پس a.
+@scene | Too many boxes | این همه جعبه
+Leo: Mina, what is this? | مینا، این چیه؟
+Mina: This is a box of books. Be careful! | این یه جعبه کتابه. مواظب باش!
+Leo: And that? Is that a picture? | و اون؟ اون عکسه؟
+Mina: Yes, that is a picture of Kermanshah. | آره، اون عکس کرمانشاهه.
+Leo: I have your lamp, your clock and an umbrella. | من چراغت، ساعتت و یه چتر رو آوردم.
+Mina: Thank you, Leo! Put the lamp on the table, please. | ممنون لئو! چراغ رو بذار روی میز، لطفاً.
+Leo: Mina, look. There is a cup at your door. | مینا، ببین. دم درِ تو یه فنجونه.
+Mina: That is not my cup. Is it Jack's? | اون فنجون من نیست. مال جکه؟
+Leo: No. It is hot tea... and there is a paper: "Welcome." | نه. چای داغه... یه کاغذ هم هست: «خوش آمدی.»
+@questions
+در جعبه چیست؟ | کتاب | فنجان | لباس
+مینا می‌خواهد چراغ کجا باشد؟ | روی میز | کنار در | در جعبه
+لئو دم در چه پیدا می‌کند؟ | یک فنجان چای و یک کاغذ | یک کلید قدیمی | یک چتر جدید
+@culture | A box of kak | یک جعبه کاک
+This is a box of kak. | این یک جعبه کاک است.
+Kak is a thin, sweet pastry from Kermanshah. | کاک یک شیرینی نازک از کرمانشاه است.
+It is very good with a cup of tea. | با یک فنجان چای خیلی می‌چسبد.
+Please take one. No, take two! | بفرمایید یکی بردارید. نه، دو تا بردارید!

@@ -1,0 +1,70 @@
+# My daily routine | برنامه‌ی روزانه‌ی من | ⏰ | daily
+@words
+wake up | بیدار شدن | I *wake up* when my phone rings. | وقتی گوشی‌ام زنگ می‌زند، بیدار می‌شوم.
+get up | از جا بلند شدن، از تخت بیرون آمدن | I wake up at six, but I *get up* at seven. | ساعت شش بیدار می‌شوم، ولی ساعت هفت از تخت بیرون می‌آیم.
+wash | شستن | *Wash* your hands before you eat. | قبل از غذا دست‌هایت را بشور.
+breakfast | صبحانه | I eat bread and cheese for *breakfast* in the morning. | صبح‌ها برای صبحانه نان و پنیر می‌خورم.
+lunch | ناهار | On Friday, we eat *lunch* at my grandmother's house. | جمعه‌ها در خانه‌ی مادربزرگم ناهار می‌خوریم.
+dinner | شام | My family eats *dinner* at eight in the evening. | خانواده‌ام ساعت هشت شب شام می‌خورند.
+start | شروع کردن، شروع شدن | The film *starts* at nine. | فیلم ساعت نه شروع می‌شود.
+finish | تمام کردن، تمام شدن | I start at eight and *finish* at four. | ساعت هشت شروع می‌کنم و ساعت چهار تمام می‌کنم.
+work | کار کردن، کار | Olivia *works* in a café. | اولیویا در کافه کار می‌کند.
+go home | به خانه رفتن | We finish at five, and then we *go home*. | ساعت پنج کارمان تمام می‌شود و بعد به خانه می‌رویم.
+cook | آشپزی کردن، پختن | Farhad *cooks* dinner for his family on Sunday. | یکشنبه‌ها فرهاد برای خانواده‌اش شام می‌پزد.
+read | خواندن | She *reads* a book in bed. | او در تخت کتاب می‌خواند.
+watch | تماشا کردن | We *watch* a film every Friday. | هر جمعه یک فیلم تماشا می‌کنیم.
+sleep | خوابیدن، خواب | The baby *sleeps* ten hours at night. | نوزاد شب‌ها ده ساعت می‌خوابد.
+go to bed | به رختخواب رفتن | I am tired. I want to *go to bed*. | خسته‌ام. می‌خواهم به رختخواب بروم.
+always | همیشه | We *always* drink tea after lunch, every single day. | ما همیشه بعد از ناهار چای می‌خوریم، بدون استثنا هر روز.
+usually | معمولاً | I *usually* walk, but today I take the bus. | معمولاً پیاده می‌روم، ولی امروز سوار اتوبوس می‌شوم.
+sometimes | گاهی، بعضی وقت‌ها | *Sometimes* I work at home. | گاهی در خانه کار می‌کنم.
+never | هیچ‌وقت، هرگز | Sara doesn't like meat. She *never* eats it. | سارا گوشت دوست ندارد. هیچ‌وقت نمی‌خورد.
+every day | هر روز | I speak English *every day*. | هر روز انگلیسی حرف می‌زنم.
+@grammar | زمان حال ساده و s برای او
+برای کارهای همیشگی از شکل ساده‌ی فعل استفاده می‌کنیم:
+`I work every day.` یعنی «هر روز کار می‌کنم.»
+
+در فارسی فعل برای هر شخص عوض می‌شود: می‌روم، می‌روی، می‌رود. انگلیسی راحت‌تر است: فقط برای `he` و `she` و `it` یک `s` اضافه می‌شود.
+`I read.` یعنی «می‌خوانم.»
+`She reads.` یعنی «می‌خواند.»
+
+اشتباه رایج ما: `She work here.` این `s` کوچک را جا نینداز: `She works here.`
+
+بعضی فعل‌ها `es` می‌گیرند:
+`go` می‌شود `goes`
+`watch` می‌شود `watches`
+
+کلمه‌هایی مثل `always` و `never` قبل از فعل می‌آیند:
+`He always drinks tea.` یعنی «او همیشه چای می‌خورد.»
+
+با `never` فعل مثبت می‌ماند:
+`I never eat meat.` یعنی «هیچ‌وقت گوشت نمی‌خورم.»
+@drill
+She ___ in a café. | works | work | working | با she فعل s می‌گیرد.
+I ___ up at seven. | get | gets | getting | با I فعل s نمی‌گیرد.
+Jack ___ films every night. | watches | watch | watchs | فعل watch برای او es می‌گیرد.
+They ___ lunch at one. | eat | eats | eating | با they فعل ساده می‌آید.
+Leo ___ to bed at nine. | goes | go | gos | شکل درست go برای او goes است.
+Farhad ___ tea. | always drinks | always drink | drinks always | قید always قبل از فعل می‌آید و فعل s دارد.
+I ___ meat. | never eat | never don't eat | am never eat | با never فعل مثبت می‌ماند.
+My mother ___ rice every day. | cooks | cook | cooking | مادر یعنی she، پس cooks.
+@scene | Jack works at night | جک شب‌ها کار می‌کند
+Mina: Jack, you look tired. Do you sleep at night? | جک، خسته به نظر می‌رسی. شب‌ها می‌خوابی؟
+Jack: Not always. I usually go to bed at three. | نه همیشه. معمولاً ساعت سه می‌خوابم.
+Mina: At three? I get up at seven every day! | ساعت سه؟ من هر روز هفت بلند می‌شم!
+Jack: I work at night. I repair old film projectors. | شب‌ها کار می‌کنم. پروژکتورهای قدیمی فیلم رو تعمیر می‌کنم.
+Mina: Really? Do you watch old films, too? | واقعاً؟ فیلم قدیمی هم می‌بینی؟
+Jack: Sometimes. And you? What do you do every day? | گاهی. تو چی؟ هر روز چی‌کار می‌کنی؟
+Mina: I wake up, I read English, I cook dinner. But I need work! | بیدار می‌شم، انگلیسی می‌خونم، شام می‌پزم. ولی کار لازم دارم!
+Jack: Talk to Olivia. She starts at six, and she knows everyone. | با اولیویا حرف بزن. ساعت شش شروع می‌کنه و همه رو می‌شناسه.
+Mina: And Mrs. Finch? She never goes out. | و خانم فینچ؟ هیچ‌وقت بیرون نمی‌ره.
+Jack: Never in the day, Mina. Only at night. | روزها هیچ‌وقت، مینا. فقط شب‌ها.
+@questions
+جک معمولاً ساعت چند می‌خوابد؟ | ساعت سه | ساعت هفت | ساعت شش
+جک چه چیزی را تعمیر می‌کند؟ | پروژکتورهای قدیمی فیلم | چراغ‌های خیابان | ساعت‌های دیواری
+خانم فینچ کِی بیرون می‌رود؟ | فقط شب‌ها | هر روز صبح | یکشنبه‌ها بعدازظهر
+@culture | Fresh bread in the morning | نان تازه‌ی صبح
+In Iran, many people buy fresh bread every day. | در ایران خیلی‌ها هر روز نان تازه می‌خرند.
+The bakery opens early in the morning. | نانوایی صبح زود باز می‌شود.
+People wait in line and talk. | مردم در صف می‌ایستند و حرف می‌زنند.
+Then we eat the warm bread with cheese and sweet tea. | بعد نان گرم را با پنیر و چای شیرین می‌خوریم.

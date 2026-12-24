@@ -1,0 +1,73 @@
+# Feelings in depth | احساس‌های عمیق‌تر | 🎭 | film
+@words
+anxious | نگران، مضطرب | She gets *anxious* before every flight. | او قبل از هر پرواز مضطرب می‌شود.
+embarrassed | خجالت‌زده | He was *embarrassed* because he forgot my name. | خجالت کشید چون اسمم یادش رفته بود.
+disappointed | ناامید، سرخورده | The children were *disappointed* when the party was canceled. | وقتی مهمانی لغو شد، بچه‌ها توی ذوقشان خورد.
+confused | گیج | I'm *confused*, is the meeting today or tomorrow? | گیج شده‌ام، جلسه امروز است یا فردا؟
+frustrated | کلافه | She felt *frustrated* because nobody listened to her. | کلافه بود چون کسی به حرفش گوش نمی‌داد.
+relieved | آسوده‌خاطر | We were *relieved* when Dara called from the airport. | وقتی دارا از فرودگاه زنگ زد، خیالمان راحت شد.
+lonely | تنها، بی‌کس | My first Nowruz abroad was a *lonely* day. | اولین نوروزم در غربت روزی پر از تنهایی بود.
+proud | مفتخر، سربلند | Her parents are *proud* of her. | پدر و مادرش به او افتخار می‌کنند.
+ashamed | شرمنده | He was *ashamed* of his lie. | از دروغش شرمنده بود.
+grateful | سپاسگزار، ممنون | I'm *grateful* for all your help. | بابت همه‌ی کمک‌هایت ممنونم.
+bored | بی‌حوصله، کسل | The children were *bored* on the long flight. | بچه‌ها در آن پرواز طولانی حوصله‌شان سر رفته بود.
+exhausted | خیلی خسته، از پا افتاده | After cleaning the house for Nowruz, we were *exhausted*. | بعد از خانه‌تکانی نوروز از پا افتاده بودیم.
+shocked | شوکه، بهت‌زده | Everyone was *shocked* by the news. | همه از این خبر شوکه شدند.
+amazed | شگفت‌زده | The tourists were *amazed* by the tiles in Isfahan. | گردشگرها از کاشی‌های اصفهان شگفت‌زده شدند.
+annoyed | دلخور، کلافه و عصبی | Mom gets *annoyed* when we're late for dinner. | وقتی دیر سر شام می‌رسیم مامان دلخور می‌شود.
+guilty | عذاب‌وجدان‌دار، مقصر | I feel *guilty* because I didn't call my mother. | عذاب وجدان دارم چون به مادرم زنگ نزدم.
+upset | ناراحت، دل‌شکسته | Why are you so *upset*? What did he say? | چرا این‌قدر ناراحتی؟ چی گفت؟
+overwhelmed | غرق در فشار، کم‌آورده | With two jobs and a baby, she feels *overwhelmed*. | با دو تا کار و یک نوزاد حس می‌کند کم آورده.
+mood | حال‌وهوا، حوصله | Don't ask him now, he's in a bad *mood*. | الان ازش نپرس، سر حال نیست.
+emotional | احساساتی، پراحساس | Airports make me *emotional*. | فرودگاه‌ها احساساتی‌ام می‌کنند.
+@grammar | خسته یا خسته‌کننده؟ -ed و -ing
+این دو شکل خیلی شبیه‌اند، ولی معنی‌شان فرق دارد:
+`-ed` حسِ آدم را می‌گوید: `I am bored.` = حوصله‌ام سر رفته.
+`-ing` چیزی را توصیف می‌کند که این حس را می‌سازد: `The film is boring.` = فیلم خسته‌کننده است.
+
+`I'm confused.` = گیج شده‌ام.
+`This map is confusing.` = این نقشه گیج‌کننده است.
+`We were shocked. The news was shocking.` = شوکه شدیم. خبر تکان‌دهنده بود.
+
+در فارسی هم همین فرق هست: «خسته» و «خسته‌کننده».
+
+اشتباه رایج: `I am boring` به جای `I am bored`. مواظب باش! `I am boring` یعنی «من آدم حوصله‌سربری هستم».
+
+بعضی صفت‌های احساس این جفت را ندارند: `proud, lonely, curious, guilty`.
+
+حرف اضافه را هم با صفت یاد بگیر:
+`proud of`، `ashamed of`، `grateful for`، `interested in`
+`I'm interested in old films.` = به فیلم‌های قدیمی علاقه دارم.
+@drill
+This lesson is long, and I'm ___. | bored | boring | bore | حس من است: bored.
+The film was so ___ that we fell asleep. | boring | bored | bore | فیلم این حس را می‌سازد: boring.
+The map is very ___. I don't understand it. | confusing | confused | confuse | نقشه گیج‌کننده است: confusing.
+We were ___ by the bad news. | shocked | shocking | shock | ما این حس را داشتیم: shocked.
+Sara is ___ in Persian carpets. | interested | interesting | interest | علاقه حس ساراست: interested in.
+It was a long and ___ journey. | tiring | tired | tire | سفر خسته‌کننده بود: tiring.
+I'm so proud ___ you! | of | from | for | همیشه proud of می‌گوییم.
+The ending was ___. I wanted a happy one. | disappointing | disappointed | disappoint | پایان این حس را می‌سازد: disappointing.
+@scene | The Song | آهنگ
+Mina: What an exciting evening! I'm exhausted, but I can't sleep. | چه شب هیجان‌انگیزی! از خستگی از پا افتاده‌ام، ولی خوابم نمی‌برد.
+Jack: The third reel was amazing. And that song... it's still in my head. | حلقه‌ی سوم شگفت‌انگیز بود. و آن آهنگ... هنوز توی سرم است.
+Mina: Jack, it's the music I hear upstairs at night! Shh! Someone is on the stairs. Mrs. Finch? | جک، این همان آهنگی است که شب‌ها از بالا می‌شنوم! هیس! یکی روی پله‌هاست. خانم فینچ؟
+Mrs. Finch: You were singing. Where did you hear that song? | داشتی می‌خواندی. آن آهنگ را کجا شنیدی؟
+Mina: In... in an old film. Did we wake you? I'm so embarrassed. | توی... توی یک فیلم قدیمی. بیدارتان کردیم؟ خیلی خجالت کشیدم.
+Mrs. Finch: I thought nobody remembered it. | فکر می‌کردم کسی یادش نمانده.
+Jack: You look shocked, Mrs. Finch. Are you upset? Please sit down. | شوکه به نظر می‌رسید، خانم فینچ. ناراحتید؟ لطفاً بنشینید.
+Mrs. Finch: No, no. I'm only an emotional old woman. | نه، نه. فقط پیرزنی احساساتی‌ام.
+Mina: When I feel lonely, I sing, too. My grandmother's songs from Kermanshah. | من هم وقتی احساس تنهایی می‌کنم می‌خوانم. آهنگ‌های مادربزرگم از کرمانشاه.
+Mrs. Finch: Then you understand. Songs are frightening. They remember everything. | پس می‌فهمی. آهنگ‌ها ترسناک‌اند. همه چیز را یادشان می‌ماند.
+Mina: I'm a little confused. What do they remember? | کمی گیج شدم. چی یادشان می‌ماند؟
+Mrs. Finch: You're very kind, and I'm grateful. Good night, my dear. | خیلی مهربانی و من ممنونم. شب به‌خیر، عزیزم.
+Mina: Did you notice, Jack? On the stairs, she sang the last line, and it isn't in our film. | متوجه شدی، جک؟ روی پله‌ها خط آخر را زمزمه کرد، ولی آن خط توی فیلم ما نیست.
+Narrator: Behind her door, Mrs. Finch was still singing. | خانم فینچ پشت درِ خانه‌اش هنوز داشت می‌خواند.
+@questions
+Why is Mina embarrassed? | She thinks they woke Mrs. Finch. | She forgot the song. | She fell on the stairs.
+What does Mina do when she feels lonely? | She sings. | She drinks coffee. | She calls Grace.
+What is strange about Mrs. Finch? | She knows a line that isn't in their film. | She doesn't like music. | She wants to buy the film.
+@culture | Green and Gray | سبز و خاکستری
+Many people think Iran is only desert, so they are amazed when I show them the north. | خیلی‌ها فکر می‌کنند ایران فقط بیابان است، برای همین وقتی شمال را نشانشان می‌دهم تعجب می‌کنند.
+Between the mountains and the Caspian Sea there are green forests, rice fields and a lot of rain. | بین کوه‌ها و دریای خزر جنگل‌های سبز، شالیزار و باران فراوان هست.
+On a foggy morning, everything becomes quiet. | در یک صبح مه‌آلود همه جا ساکت می‌شود.
+It can make you feel a little sad and very calm at the same time. | آدم هم‌زمان کمی دلش می‌گیرد و خیلی آرام می‌شود.

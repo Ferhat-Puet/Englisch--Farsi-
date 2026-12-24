@@ -1,0 +1,68 @@
+# At the restaurant | در رستوران | 🍽️ | daily
+@words
+menu | منو، صورت غذا | Can we see the *menu*, please? | می‌شود لطفاً منو را ببینیم؟
+plate | بشقاب | There is a lot of rice on my *plate*. | توی بشقابم کلی برنج هست.
+order | سفارش دادن | Are you ready to *order*? | آماده‌ی سفارش دادن هستید؟
+appetizer | پیش‌غذا | The salad is an *appetizer*, not a full meal. | سالاد پیش‌غذاست، نه یک وعده‌ی کامل.
+main course | غذای اصلی | I would like fish for my *main course*. | برای غذای اصلی ماهی می‌خواهم.
+dessert | دسر | We always have ice cream for *dessert*. | ما همیشه برای دسر بستنی می‌خوریم.
+check | صورت‌حساب | Could we have the *check*, please? | می‌شود لطفاً صورت‌حساب را بیاورید؟
+tip | انعام | We always leave a *tip* for the waiter. | ما همیشه برای گارسون انعام می‌گذاریم.
+reservation | رزرو | I have a *reservation* for two people. | یک میز برای دو نفر رزرو کرده‌ام.
+spicy | تند | Indian food is often very *spicy*. | غذای هندی اغلب خیلی تند است.
+grilled | کبابی، گریل‌شده | Dara would like *grilled* chicken with rice. | دارا مرغ کبابی با برنج می‌خواهد.
+delicious | خوشمزه، لذیذ | Persian food is really *delicious*. | غذای ایرانی واقعاً خوشمزه است.
+napkin | دستمال سفره | Can I have a *napkin* for my hands? | می‌شود یک دستمال برای دست‌هایم بدهید؟
+soup | سوپ | I eat hot *soup* when it is cold. | وقتی هوا سرد است سوپ داغ می‌خورم.
+steak | استیک | How would you like your *steak*? | استیکتان را چطور میل دارید؟
+vegetarian | گیاه‌خوار | She doesn't eat meat. She is *vegetarian*. | او گوشت نمی‌خورد. گیاه‌خوار است.
+sparkling water | آب گازدار | I'd like a bottle of *sparkling water*, please. | یک بطری آب گازدار می‌خواستم، لطفاً.
+allergic | حساس، دارای آلرژی | My son is *allergic* to nuts. | پسرم به مغزها حساسیت دارد.
+recommend | پیشنهاد کردن، توصیه کردن | What do you *recommend* today? | امروز چه غذایی پیشنهاد می‌کنید؟
+share | شریک شدن، با هم خوردن | Let's *share* a big plate of kebab. | بیا یک بشقاب بزرگ کباب را با هم بخوریم.
+@grammar | مؤدبانه خواستن: would like
+`want` یعنی «خواستن»، ولی در رستوران یا جلوی مشتری کمی تند و بچگانه به گوش می‌رسد؛ مثل اینکه در فارسی به گارسون بگویی «چای می‌خوام!»
+
+به جایش `would like` بگو که نرم و مؤدب است. کوتاهش `'d like` است و برای همه یکسان می‌ماند:
+`I'd like a coffee.` = یک قهوه می‌خواستم.
+`She'd like the soup.` = ایشان سوپ می‌خواهند.
+
+برای سؤال، `would` اول می‌آید:
+`Would you like a dessert?` = دسر میل دارید؟
+
+قبل از فعل، `to` لازم است:
+`I'd like to order.` = می‌خواهم سفارش بدهم.
+
+برای درخواست هم این‌ها خوب‌اند: `Could I have…?` و `Could we have the menu, please?`
+
+اشتباه رایج: `I like a coffee.` این یعنی «از قهوه خوشم می‌آید» و درخواست نیست. آن `'d` کوچک را حتماً بگو: `I'd like a coffee.`
+@drill
+I'd ___ a table for two, please. | like | want | likes | بعد از I'd فقط like می‌آید: I'd like.
+Would you ___ some dessert? | like | likes | liking | بعد از would فعل ساده می‌آید.
+She'd like ___ now. | to order | order | ordering | بعد از would like فعل با to می‌آید.
+___ we have the check, please? | Could | Would like | Are | درخواست مؤدبانه با Could we have ساخته می‌شود.
+What ___ you like to drink? | would | are | is | سؤال با would like: What would you like?
+Waiter! I ___ a glass of water, please. | 'd like | likes | am like | درخواست مؤدبانه I'd like است.
+He ___ like the fish, please. | would | does | is | این سفارش است و برای he هم would می‌آید: He would like.
+Would they like ___ a salad? | to share | share | sharing | بعد از would like فعل با to می‌آید.
+@scene | Lunch with Mr. Bennett | ناهار با آقای بنت
+Grace: Good afternoon. We have a reservation for three. | ظهر بخیر. برای سه نفر رزرو داریم.
+Waiter: Of course. Here is the menu. Would you like something to drink? | البته. بفرمایید منو. نوشیدنی میل دارید؟
+Mr. Bennett: I'd like a bottle of sparkling water, please. | یک بطری آب گازدار می‌خواستم، لطفاً.
+Mina: What do you recommend? | شما چه چیزی پیشنهاد می‌کنید؟
+Waiter: The grilled fish is delicious. The soup is good too, but it is spicy. | ماهی کبابی خوشمزه است. سوپ هم خوب است، ولی تند است.
+Mina: I'd like the soup, please. I love spicy food. | من سوپ می‌خواهم، لطفاً. عاشق غذای تندم.
+Mr. Bennett: A steak for me, and the check comes to me. | برای من استیک، و صورت‌حساب هم با من.
+Grace: Thank you, Mr. Bennett. | ممنون آقای بنت.
+Mr. Bennett: So, Mina, where do you live? | خب مینا، کجا زندگی می‌کنی؟
+Mina: On Rosewood Street, at number twelve. | خیابان رزوود، شماره‌ی دوازده.
+Mr. Bennett: Rosewood Street? Now that is very interesting. | خیابان رزوود؟ این دیگر خیلی جالب شد.
+@questions
+What does Mina order? | سوپ | ماهی کبابی | استیک
+Who wants to pay? | آقای بنت | گریس | مینا
+What is interesting for Mr. Bennett? | خیابانی که مینا در آن زندگی می‌کند | غذای تند | شهر کرمانشاه
+@culture | Kebab and rice | چلوکباب
+Would you like to try Iranian food? | دوست داری غذای ایرانی را امتحان کنی؟
+I'd recommend "chelo kabab". It is grilled meat with rice. | من چلوکباب را پیشنهاد می‌کنم. گوشت کبابی با برنج است.
+We eat it with butter, a grilled tomato and some sumac. | آن را با کره، گوجه‌ی کبابی و کمی سماق می‌خوریم.
+Sumac is a red spice. It is a little sour, but not spicy. | سماق یک ادویه‌ی قرمز است. کمی ترش است، ولی تند نیست.

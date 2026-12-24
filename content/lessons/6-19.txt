@@ -1,0 +1,67 @@
+# Art and storytelling | هنر و داستان‌گویی | 🎭 | film
+@words
+nuanced | ظریف و چندلایه، پر از ریزه‌کاری | The actress gives a quiet, *nuanced* performance. | این بازیگر زن اجرایی آرام و پر از ریزه‌کاری دارد.
+protagonist | شخصیت اصلی، قهرمان داستان | The *protagonist* is a shy boy who loves music. | شخصیت اصلی پسری خجالتی است که عاشق موسیقی است.
+antagonist | شخصیت مقابل قهرمان، ضدقهرمان | In this story, the *antagonist* is not a person but the sea. | در این داستان آن‌که مقابل قهرمان است آدم نیست، دریاست.
+genre | ژانر، گونه | Horror is my least favorite *genre*. | ژانر وحشت را کمتر از همه دوست دارم.
+symbolism | نمادپردازی | I didn't understand the *symbolism* of the red door. | معنای نمادین آن در قرمز را نفهمیدم.
+foreshadow | از پیش خبر دادن، زمینه‌چینی کردن | The storm at the beginning *foreshadows* the tragedy. | توفانِ ابتدای داستان از فاجعه خبر می‌دهد.
+ambiguous | مبهم، چندپهلو | The ending is *ambiguous*, so everyone sees it differently. | پایانش مبهم است، پس هر کسی برداشت خودش را دارد.
+predictable | قابل پیش‌بینی | The story was so *predictable* that I fell asleep. | داستان آن‌قدر قابل پیش‌بینی بود که خوابم برد.
+overrated | بیش از حد تحسین‌شده | Honestly, I think that restaurant is *overrated*. | راستش، به نظرم آن رستوران زیادی بزرگ شده.
+underrated | قدرنادیده | She's one of the most *underrated* actresses in Iran. | او یکی از قدرنادیده‌ترین بازیگران ایران است.
+thought-provoking | تأمل‌برانگیز | It was a *thought-provoking* film about old age. | فیلم تأمل‌برانگیزی درباره‌ی پیری بود.
+gripping | نفس‌گیر، میخکوب‌کننده | The book was so *gripping* that I read all night. | کتاب آن‌قدر گیرا بود که تمام شب خواندم.
+character development | پرداخت شخصیت، سیر تحول شخصیت | Good series take time for *character development*. | سریال‌های خوب برای پرداخت شخصیت وقت می‌گذارند.
+adaptation | اقتباس | The film is an *adaptation* of a famous novel. | این فیلم اقتباسی از رمانی معروف است.
+flashback | بازگشت به گذشته، فلش‌بک | We see her childhood in a long *flashback*. | کودکی‌اش را در یک فلش‌بک طولانی می‌بینیم.
+portray | به تصویر کشیدن، نقش کسی را بازی کردن | He *portrays* a lonely king in his new film. | در فیلم جدیدش نقش پادشاهی تنها را بازی می‌کند.
+far-fetched | دور از ذهن، باورنکردنی | The idea sounds *far-fetched*, but it really happened. | این ماجرا دور از ذهن به نظر می‌رسد، ولی واقعاً اتفاق افتاده.
+iconic | نمادین و به‌یادماندنی | That *iconic* scene in the rain made him famous. | آن صحنه‌ی به‌یادماندنی زیر باران او را مشهور کرد.
+tearjerker | فیلم اشک‌آور | Bring tissues, because this one's a *tearjerker*. | دستمال بیاور، چون این یکی از آن فیلم‌های اشک‌آور است.
+not my cup of tea | باب میل من نیست | Action films are *not my cup of tea*. | فیلم‌های اکشن باب میل من نیستند.
+@grammar | نظر دادن درباره‌ی فیلم
+به جای `It was good` می‌توانی دقیق‌تر حرف بزنی.
+۱. `What I loved most was…` (چیزی که بیشتر از همه دوست داشتم…)
+`What I loved most was the music.`
+۲. `find` + مفعول + صفت: `I found the ending confusing.` (پایانش به نظرم گیج‌کننده بود.)
+۳. `make` + مفعول + فعل ساده: `It made me cry.` (اشکم را درآورد.)
+۴. `the way` + جمله: `I like the way she looks at him.` (نگاه کردنش به او را دوست دارم.)
+۵. `so … that`: `It was so gripping that I forgot the time.` (آن‌قدر گیرا بود که زمان از یادم رفت.)
+داستان فیلم را با زمان حال ساده تعریف کن، حتی اگر فیلم قدیمی است: `She leaves her home and meets a stranger.`
+اشتباه رایج: در فارسی می‌گوییم «به نظرم … بود» و خیلی‌ها می‌گویند `In my opinion I think that…`. یکی کافی است: `I think…` یا `In my opinion, …`
+دام دوم: `It made me to cry` ✗. بعد از `make` + مفعول، `to` نمی‌آید.
+@drill
+The last scene made me ___. | cry | to cry | crying | بعد از `make` + مفعول فعل ساده می‌آید.
+I found the story a bit ___. | confusing | confused | confusingly | چیزی که گیج می‌کند `confusing` است.
+___ I loved most was the photography. | What | That | Which | الگوی تأکید: `What I loved most was…`.
+I like the way ___ smiles in the last shot. | she | her | hers | بعد از `the way` جمله با فاعل می‌آید.
+The film was so sad ___ everyone cried. | that | than | as | الگو `so` + صفت + `that` است.
+At the start of the film, a young man ___ to Bisotun and meets a queen. | travels | travelling | travel | داستان فیلم را با حال ساده تعریف می‌کنیم.
+The film is based ___ a Persian legend. | on | of | from | `based on` یعنی «براساسِ».
+In my ___, it's his best work. | opinion | mind's | think | عبارت ثابت `in my opinion` است.
+@scene | The Night Before | شب قبل
+Nora: So this is a private show? Just for us? | پس این یه نمایش خصوصیه؟ فقط برای ما؟
+Harriet: The restored version, without the last reel. Mrs. Voss wants to talk first. | نسخه‌ی مرمت‌شده، بدون حلقه‌ی آخر. خانم واس می‌خواد اول حرف بزنه.
+Nora: Well, I found it gripping, and very thought-provoking. The way the lamps go out one by one… | خب، به نظر من نفس‌گیر بود، و خیلی تأمل‌برانگیز. اون‌جوری که چراغ‌ها یکی‌یکی خاموش می‌شن…
+Leo: That foreshadows something bad. I learned that word today. | این از یه اتفاق بد خبر می‌ده. امروز این رو یاد گرفتم.
+Jack: What I loved most was Shirin's face. It's so nuanced. She never says that she loves him, but you know. | چیزی که من بیشتر از همه دوست داشتم صورت شیرین بود. پر از ریزه‌کاریه. هیچ‌وقت نمی‌گه دوستش داره، ولی آدم می‌فهمه.
+Mina: Some people never say it. They just repair windows. | بعضی‌ها هیچ‌وقت نمی‌گنش. فقط پنجره تعمیر می‌کنن.
+Sahar: Oh, finally! | وای، بالاخره!
+Nora: And tomorrow we all cry, because Farhad dies. It's a tearjerker, right? Everybody knows the legend. | و فردا همه گریه می‌کنیم، چون فرهاد می‌میره. از اون فیلم‌های اشک‌آوره، درسته؟ همه افسانه رو بلدن.
+Mrs. Finch: That was the ending Victor Crane wanted. Predictable. Beautiful. Dead. | این پایانی بود که ویکتور کرین می‌خواست. قابل پیش‌بینی. زیبا. مرده.
+Harriet: Wanted? You mean there's another one? | می‌خواست؟ یعنی یکی دیگه هم هست؟
+Mrs. Finch: We shot it in secret, one night, Jack's father and I. No antagonist, no messenger. Only Shirin and the lamps. | یه شب مخفیانه فیلم‌برداریش کردیم، من و پدر جک. نه آدم‌بده‌ای، نه پیکی. فقط شیرین و چراغ‌ها.
+Jack: My father never told me. | پدرم هیچ‌وقت بهم نگفت.
+Mrs. Finch: He said, "One day, somebody will come who needs this ending." I thought it was far-fetched. | می‌گفت «یه روز یکی میاد که به این پایان احتیاج داره.» به نظرم دور از ذهن بود.
+Mina: Eleanor, what does Shirin do? | النور، شیرین چی کار می‌کنه؟
+Mrs. Finch: Come tomorrow, and see. I've unpacked my suitcase. | فردا بیا و ببین. چمدونم رو باز کردم.
+@questions
+What did Jack like most about the film? | Shirin's face | The lamps | The music
+Who made the secret ending? | Eleanor and Jack's father | Victor Crane and his son | Harriet and Nora
+What does "I've unpacked my suitcase" mean here? | Eleanor will stay for the opening | Eleanor has lost her clothes | Eleanor is leaving tonight
+@culture | There was one, there wasn't one | یکی بود، یکی نبود
+English fairy tales begin with "once upon a time." | قصه‌های انگلیسی با `once upon a time` شروع می‌شوند.
+Persian ones begin with "yeki bud, yeki nabud": there was one, there wasn't one. | قصه‌های فارسی با «یکی بود، یکی نبود» شروع می‌شوند.
+I tried to explain it to a friend, and we talked about it for an hour. | سعی کردم برای دوستی توضیحش بدهم و یک ساعت درباره‌اش حرف زدیم.
+Maybe it means that every story is about someone who is here and someone who is missing. | شاید یعنی هر داستانی درباره‌ی کسی است که هست و کسی که جایش خالی است.

@@ -1,0 +1,68 @@
+# Clothes | لباس‌ها | 👗 | daily
+@words
+clothes | لباس‌ها | My dirty *clothes* are on the floor. | لباس‌های کثیفم روی زمین‌اند.
+shirt | پیراهن (مردانه یا دکمه‌دار) | Farhad is wearing a white *shirt* at the office. | فرهاد در دفتر پیراهن سفید پوشیده است.
+T-shirt | تی‌شرت | It is hot in summer, so I wear a *T-shirt*. | تابستان گرم است، برای همین تی‌شرت می‌پوشم.
+pants | شلوار | These *pants* are too long for my legs. | این شلوار برای پاهایم زیادی بلند است.
+jeans | شلوار جین | Jack always wears blue *jeans*. | جک همیشه شلوار جین آبی می‌پوشد.
+dress | پیراهن زنانه، لباس مجلسی | Shirin is wearing a long red *dress*. | شیرین پیراهن بلند قرمزی پوشیده است.
+skirt | دامن | I like your black *skirt*. | از دامن مشکی‌ات خوشم می‌آید.
+jacket | کت، ژاکت | It is warm today. I don't need a *jacket*. | امروز گرم است. ژاکت لازم ندارم.
+coat | پالتو | It is very cold. Take your warm *coat*. | خیلی سرد است. پالتوی گرمت را بردار.
+shoes | کفش | My *shoes* are too small for my feet. | کفش‌هایم برای پاهایم زیادی کوچک‌اند.
+boots | چکمه، بوت | I wear *boots* in the snow. | در برف چکمه می‌پوشم.
+socks | جوراب | He wears black *socks* in his shoes. | او در کفشش جوراب مشکی می‌پوشد.
+hat | کلاه | The man has a black *hat* on his head. | آن مرد کلاه مشکی روی سرش دارد.
+scarf | شال، شال گردن، روسری | My grandmother wears a green *scarf* on her hair. | مادربزرگم روسری سبز سرش می‌کند.
+sweater | پلیور، بافتنی | My mother makes a warm *sweater* for me every winter. | مادرم هر زمستان برایم یک پلیور گرم می‌بافد.
+gloves | دستکش | My hands are cold. I need *gloves*. | دست‌هایم سردند. دستکش لازم دارم.
+wear | پوشیدن، به تن داشتن | What do you *wear* to work? | برای سر کار چه می‌پوشی؟
+put on | پوشیدن، به تن کردن | *Put on* your coat. It is cold! | پالتویت را بپوش. سرد است!
+take off | درآوردن (لباس) | Please *take off* your shoes at the door. | لطفاً دم در کفش‌هایت را دربیاور.
+dirty | کثیف | This shirt is *dirty*. Wash it, please. | این پیراهن کثیف است. بشورش، لطفاً.
+@grammar | همین الان: am / is / are + ing
+برای کاری که همین الان در جریان است، دو چیز لازم داری: `am, is, are` و فعل با `ing`.
+`I am reading.` یعنی «دارم می‌خوانم.»
+`She is cooking.` یعنی «دارد آشپزی می‌کند.»
+
+مقایسه کن:
+`I read every day.` یعنی «هر روز می‌خوانم.» (عادت)
+`I am reading now.` یعنی «الان دارم می‌خوانم.»
+
+درباره‌ی لباسِ تنِ کسی، فارسی می‌گوید «پوشیده است»، ولی انگلیسی همین زمان را به کار می‌برد:
+`He is wearing a hat.` یعنی «او کلاه سرش است.»
+
+اشتباه رایج ما: `She wearing a dress.` کلمه‌ی `is` را جا نینداز!
+
+املا: `take` می‌شود `taking` و `put` می‌شود `putting`.
+
+سؤال: `What are you doing?` یعنی «داری چه‌کار می‌کنی؟»
+منفی: `I am not working.` یعنی «الان کار نمی‌کنم.»
+@drill
+Shirin is ___ a red dress today. | wearing | wear | wears | بعد از is فعل ing می‌گیرد.
+I ___ reading now. | am | is | do | با I و فعل ing‌دار am می‌آید.
+Look! Leo ___ off his shoes. | is taking | taking | are taking | هم is لازم است و هم ing.
+What ___ you doing? | are | do | is | سؤال حال استمراری با you: What are you doing?
+They are ___ on their coats. | putting | put | puts | بعد از are شکل ing می‌آید: putting.
+Listen! The phone ___. | is ringing | ringing | are ringing | یک تلفن است و همین الان زنگ می‌خورد: is ringing.
+He ___ a hat now. | isn't wearing | not wearing | doesn't wearing | منفی با isn't و فعل ing ساخته می‌شود.
+___ she working now? | Is | Does | Do | با فعل ing‌دار سؤال با Is شروع می‌شود.
+@scene | What are you wearing? | چی پوشیدی؟
+Olivia: Mina, what are you doing? All your clothes are on the floor! | مینا، داری چی‌کار می‌کنی؟ همه‌ی لباس‌هات کف زمینه!
+Mina: Grace comes to your café, right? I am looking for good clothes. | گریس میاد کافه‌ی تو، نه؟ دارم دنبال لباس خوب می‌گردم.
+Olivia: But you are wearing two scarves and a hat! | ولی تو که دو تا شال و یه کلاه پوشیدی!
+Mina: Oh no! And my white shirt is dirty. | ای وای! پیراهن سفیدم هم کثیفه.
+Olivia: Take off the hat and put on the blue dress. | کلاه رو دربیار و اون پیراهن آبی رو بپوش.
+Mina: And a jacket? I don't have a good jacket. | کت چی؟ من کت خوب ندارم.
+Olivia: We can find one. Mina, look! A man is standing in the street. | یکی پیدا می‌کنیم. مینا، ببین! یه مرد توی خیابون وایساده.
+Mina: He is wearing a long black coat. Do you know him? | پالتوی بلند مشکی پوشیده. می‌شناسیش؟
+Olivia: No. But he is taking pictures of your house! | نه. ولی داره از خونه‌ی تو عکس می‌گیره!
+@questions
+پیراهن سفید مینا چه مشکلی دارد؟ | کثیف است | کوچک است | گم شده است
+مینا چه چیزی ندارد؟ | یک کت خوب | یک شال | یک کلاه
+مرد در خیابان چه‌کار می‌کند؟ | از خانه عکس می‌گیرد | چراغ را تعمیر می‌کند | با جک حرف می‌زند
+@culture | Kurdish clothes | لباس کردی
+Kurdish clothes are full of color. | لباس‌های کردی پر از رنگ‌اند.
+Women wear long, bright dresses. | زن‌ها پیراهن‌های بلند و شاد می‌پوشند.
+Men wear wide pants and a cloth belt. | مردها شلوار گشاد و شال کمر می‌پوشند.
+At a wedding, everyone is dancing, and the colors are dancing, too. | در عروسی همه می‌رقصند و رنگ‌ها هم با آن‌ها می‌رقصند.

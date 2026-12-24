@@ -1,0 +1,69 @@
+# Home and rooms | خانه و اتاق‌ها | 🏠 | daily
+@words
+home | خانه (جایی که زندگی می‌کنیم) | It is late. I want to go *home*. | دیر است. می‌خواهم بروم خانه.
+house | خانه (ساختمان) | My grandmother's *house* in Kermanshah has a big garden. | خانه‌ی مادربزرگم در کرمانشاه باغچه‌ی بزرگی دارد.
+apartment | آپارتمان | My *apartment* is on the second floor. | آپارتمانم در طبقه‌ی دوم است.
+room | اتاق | There are four *rooms* in our house. | در خانه‌ی ما چهار اتاق هست.
+kitchen | آشپزخانه | Farhad cooks rice in the *kitchen*. | فرهاد در آشپزخانه برنج می‌پزد.
+bathroom | حمام و دستشویی | Excuse me, where is the *bathroom*? | ببخشید، دستشویی کجاست؟
+bedroom | اتاق خواب | There is one bed in my *bedroom*. | در اتاق خوابم یک تخت هست.
+living room | پذیرایی، اتاق نشیمن | The guests drink tea in the *living room*. | مهمان‌ها در پذیرایی چای می‌خورند.
+garden | باغچه، حیاط | There are red flowers in the *garden*. | در باغچه گل‌های قرمز هست.
+bed | تخت، تختخواب | I am tired. I want my *bed*. | خسته‌ام. تختم را می‌خواهم.
+sofa | مبل، کاناپه | We sit on the *sofa* and watch TV. | روی مبل می‌نشینیم و تلویزیون می‌بینیم.
+wall | دیوار | There is a picture of Kermanshah on the *wall*. | یک عکس از کرمانشاه روی دیوار است.
+floor | کف زمین، طبقه | Your bag is on the *floor*. | کیفت روی زمین است.
+stairs | پله‌ها | The elevator is old. Take the *stairs*. | آسانسور قدیمی است. از پله‌ها برو.
+upstairs | طبقه‌ی بالا | Mrs. Finch lives *upstairs*, over my room. | خانم فینچ طبقه‌ی بالا زندگی می‌کند، بالای اتاق من.
+drawer | کشو | The spoons are in the kitchen *drawer*. | قاشق‌ها در کشوی آشپزخانه‌اند.
+mirror | آینه | Shirin looks at her face in the *mirror*. | شیرین در آینه به صورتش نگاه می‌کند.
+fridge | یخچال | The milk is in the *fridge*. | شیر در یخچال است.
+shower | دوش | I take a *shower* every morning. | هر روز صبح دوش می‌گیرم.
+toilet | توالت | The *toilet* is next to the shower. | توالت کنار دوش است.
+@grammar | هست، وجود دارد: there is / there are
+وقتی می‌خواهی بگویی چیزی جایی هست، با `there` شروع کن:
+`There is a sofa in the room.` یعنی «در اتاق یک مبل هست.»
+`There are two chairs.` یعنی «دو صندلی هست.»
+
+برای یک چیز `is` و برای چند چیز `are` بیاور.
+
+در فارسی با جا شروع می‌کنیم: «در آشپزخانه یک میز هست.» برای همین خیلی‌ها به اشتباه می‌گویند `In the kitchen has a table.` بگو:
+`There is a table in the kitchen.`
+
+منفی:
+`There isn't a lamp here.` یعنی «اینجا چراغ نیست.»
+`There aren't any chairs.` یعنی «هیچ صندلی‌ای نیست.»
+
+سؤال:
+`Is there a bathroom here?` یعنی «اینجا دستشویی هست؟»
+جواب: `Yes, there is.` یا `No, there isn't.`
+
+کوتاهِ `there is` می‌شود `there's` و در فیلم‌ها خیلی می‌شنوی.
+@drill
+There ___ a sofa in the living room. | is | are | am | یک مبل است، پس is.
+There ___ three rooms upstairs. | are | is | am | سه اتاق جمع است، پس are.
+___ a mirror on the wall. | There is | There are | Has | یک آینه است: There is.
+___ there a shower in the bathroom? | Is | Are | Has | سؤال درباره‌ی یک چیز: Is there.
+There are two ___ in the bedroom. | beds | bed | a bed | بعد از two اسم جمع می‌آید.
+Is there a garden? – No, there ___. | isn't | aren't | don't | سؤال با Is است، پس isn't.
+In Sara's kitchen, ___ a small table. | there is | there are | has | یک میز است و ترتیب there is حتی بعد از جا هم عوض نمی‌شود.
+There ___ any chairs here. | aren't | isn't | not | کلمه‌ی chairs جمع است، پس aren't.
+@scene | The old key | کلید قدیمی
+Jack: Your apartment is nice, Mina! Is there a garden? | آپارتمانت قشنگه مینا! باغچه هم داره؟
+Mina: No, there isn't. But there are two big windows in the living room. | نه، نداره. ولی توی پذیرایی دو تا پنجره‌ی بزرگ هست.
+Jack: And in the kitchen? Is there a problem? | توی آشپزخونه چی؟ مشکلی هست؟
+Mina: Yes, there is one bad drawer. It is not open. | آره، یه کشوی خراب هست. باز نمی‌شه.
+Jack: Let me see. One, two, three... There! It is open. | بذار ببینم. یک، دو، سه... بفرما! باز شد.
+Mina: Jack, look! There is a key in the drawer. | جک، ببین! یه کلید توی کشوئه.
+Jack: A very old key. Is it for a room upstairs? | یه کلید خیلی قدیمی. مال یه اتاق طبقه‌ی بالاست؟
+Mina: I don't know. There is a letter on it: an "A". | نمی‌دونم. یه حرف روشه: «A».
+Jack: An "A"? Hmm... It is late. I'm going home. Good night! | «A»؟ هوم... دیروقته. من می‌رم خونه. شب بخیر!
+@questions
+در پذیرایی مینا چه هست؟ | دو پنجره‌ی بزرگ | یک آینه‌ی قدیمی | سه مبل
+کلید کجا بود؟ | در کشوی آشپزخانه | روی کف حمام | زیر تخت
+روی کلید چه هست؟ | حرف «A» | عدد دوازده | اسم جک
+@culture | At home in Iran | در خانه‌ی ایرانی
+In many Iranian homes, there are beautiful carpets on the floor. | در خیلی از خانه‌های ایرانی، فرش‌های زیبایی روی زمین هست.
+We take off our shoes at the door. | دم در کفش‌هایمان را درمی‌آوریم.
+Sometimes we eat on the floor, around a cloth. We call it "sofreh". | گاهی روی زمین دور یک پارچه غذا می‌خوریم. اسمش «سفره» است.
+There is always a place for one more person. | همیشه برای یک نفر دیگر هم جا هست.

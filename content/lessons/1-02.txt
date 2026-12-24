@@ -1,0 +1,66 @@
+# Where are you from? | اهل کجایی؟ | 🌍 | daily
+@words
+he | او (مرد) | This is Jack. *He* is my neighbor. | این جک است. او همسایه‌ی من است.
+she | او (زن) | Olivia is nice. *She* is my friend. | اولیویا مهربان است. او دوست من است.
+it | آن، این (برای چیزها) | I like my street. *It* is small. | خیابانم را دوست دارم. کوچک است.
+where | کجا | *Where* are you from? | اهل کجایی؟
+from | از، اهلِ | I am *from* Iran. | من اهل ایران هستم.
+country | کشور | Iran is a big *country*. | ایران کشور بزرگی است.
+city | شهر | Kermanshah is a beautiful *city*. | کرمانشاه شهر زیبایی است.
+Iran | ایران | My sister is in *Iran*. | خواهرم در ایران است.
+Persian | فارسی، ایرانی | My mother speaks *Persian*. | مادرم فارسی حرف می‌زند.
+English | انگلیسی | Your *English* is very good, Shirin! | انگلیسی‌ات خیلی خوب است، شیرین!
+language | زبان | Persian is my *language*. | فارسی زبان من است.
+speak | حرف زدن، صحبت کردن | I *speak* a little English. | من کمی انگلیسی حرف می‌زنم.
+understand | فهمیدن، متوجه شدن | Sorry, I don't *understand*. | ببخشید، متوجه نمی‌شوم.
+live | زندگی کردن | I *live* on Rosewood Street. | من در خیابان رزوود زندگی می‌کنم.
+here | اینجا | Please come *here*, Leo. | لطفاً بیا اینجا، لئو.
+new | جدید، نو | I am *new* in this city. | من در این شهر تازه‌واردم.
+friend | دوست | Jack is a good *friend*. | جک دوست خوبی است.
+neighbor | همسایه | My *neighbor* lives upstairs. | همسایه‌ام طبقه‌ی بالا زندگی می‌کند.
+woman | زن، خانم | The *woman* in the café is Olivia. | خانمی که در کافه است، اولیویاست.
+man | مرد، آقا | That *man* is my father. | آن مرد پدر من است.
+@grammar | او و آن: he / she / it is
+در فارسی برای زن و مرد یک کلمه داریم: «او».
+در انگلیسی باید انتخاب کنی: `he` برای مرد و پسر، `she` برای زن و دختر.
+برای چیزها، شهرها و کشورها `it` می‌گوییم.
+
+با هر سه، فعل `is` می‌آید:
+`He is my neighbor.` یعنی «او همسایه‌ی من است.» (مرد)
+`She is from Kermanshah.` یعنی «او اهل کرمانشاه است.» (زن)
+`It is a big city.` یعنی «شهر بزرگی است.»
+
+اشتباه رایج فارسی‌زبان‌ها این است که درباره‌ی یک خانم می‌گویند `he`. پس قبل از حرف زدن یک لحظه فکر کن: زن یا مرد؟
+
+اشتباه دیگر حذف `it` است: `Is big.` غلط است. بگو `It is big.`
+
+سؤال: `Is she from Iran?` یعنی «او اهل ایران است؟»
+شکل کوتاه: `he's` و `she's` و `it's`.
+@drill
+Olivia is my friend. ___ is very nice. | She | He | It | اولیویا زن است، پس she.
+Jack is here. ___ is my neighbor. | He | She | It | جک مرد است، پس he.
+Kermanshah is a city. ___ is beautiful. | It | He | She | برای شهر از it استفاده می‌کنیم.
+She ___ from Iran. | is | are | am | با he و she و it فعل is می‌آید.
+My father is in Iran. ___ is fine. | He | She | It | پدر مرد است، پس he.
+___ he your friend? | Is | Are | Am | در سؤال با he، فعل Is اول می‌آید.
+This is my mother. ___ from Kermanshah. | She's | He's | She | مادر زن است و جمله فعل هم لازم دارد: She's یعنی She is.
+I like my street. ___ small. | It's | Is | He's | خیابان it است و it حذف نمی‌شود.
+@scene | The café next door | کافه‌ی بغلی
+Olivia: Good morning! Are you new here? | صبح بخیر! تازه به اینجا آمدی؟
+Mina: Yes, I am. My name is Mina. I live here, at number twelve. | بله. اسمم میناست. همین‌جا زندگی می‌کنم، پلاک دوازده.
+Olivia: I'm Olivia. Where are you from, Mina? | من اولیویا هستم. اهل کجایی، مینا؟
+Mina: I am from Iran, from Kermanshah. It is a beautiful city. | اهل ایرانم، از کرمانشاه. شهر زیباییه.
+Olivia: You speak good English! | انگلیسی‌ات خوبه!
+Mina: Thank you! I speak only a little. Persian is my language. | ممنون! فقط کمی بلدم. زبان من فارسیه.
+Olivia: Is Jack your friend? He is my neighbor. | جک دوستته؟ اون همسایه‌ی منه.
+Mina: Yes, he is very nice. And the old woman upstairs? | آره، خیلی مهربونه. و اون خانم مسن طبقه‌ی بالا؟
+Olivia: Mrs. Finch? She is... a mystery. | خانم فینچ؟ اون... یه معماست.
+@questions
+مینا اهل کدام شهر است؟ | کرمانشاه | تهران | اصفهان
+به نظر اولیویا انگلیسی مینا چطور است؟ | خوب است | خیلی بد است | نامفهوم است
+اولیویا درباره‌ی خانم فینچ چه می‌گوید؟ | او یک معماست | او دوست صمیمی‌اش است | او اهل ایران است
+@culture | My city, Kermanshah | شهر من، کرمانشاه
+I am from Kermanshah. | من اهل کرمانشاه هستم.
+It is a big city in the west of Iran. | شهر بزرگی در غرب ایران است.
+It is near high mountains. | نزدیک کوه‌های بلند است.
+My city is far from here, but it is always in my heart. | شهرم از اینجا دور است، ولی همیشه در قلبم است.

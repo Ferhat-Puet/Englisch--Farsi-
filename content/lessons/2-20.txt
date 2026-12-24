@@ -1,0 +1,69 @@
+# How people really talk I | آدم‌ها واقعاً چطور حرف می‌زنند ۱ | 🎬 | film
+@words
+gonna | می‌خواهم، قرار است (= going to) | I'm *gonna* call you later. | بعداً به تو زنگ می‌زنم.
+wanna | خواستن (= want to) | Do you *wanna* watch a movie tonight? | می‌خواهی امشب فیلم ببینیم؟
+gotta | باید (= have got to) | Sorry, I've *gotta* go now. | ببخشید، دیگر باید بروم.
+dunno | نمی‌دانم (= don't know) | "Where's Farhad?" "I *dunno*." | «فرهاد کجاست؟» «نمی‌دونم.»
+yep | آره | "Are you ready?" "*Yep*, let's go!" | «آماده‌ای؟» «آره، بزن بریم!»
+nope | نه، نُچ | "Any news?" "*Nope*, nothing." | «خبری شد؟» «نُچ، هیچی.»
+what's up | چه خبر؟، چی شده؟ | Hey, Leo! *What's up*? | سلام لئو! چه خبر؟
+I'm in | من هم هستم، پایه‌ام | "We're having a picnic on Friday." "*I'm in*!" | «جمعه پیک‌نیک داریم.» «من هم پایه‌ام!»
+you guys | شماها، بچه‌ها | Are *you guys* hungry? | بچه‌ها، گرسنه‌اید؟
+got it | فهمیدم، گرفتم | "Turn left at the bank." "*Got it*, thanks." | «سر بانک بپیچ چپ.» «گرفتم، ممنون.»
+gotcha | گرفتم، آهان فهمیدم | "The party is on Friday, not Saturday." "*Gotcha*." | «مهمانی جمعه است، نه شنبه.» «آهان، گرفتم.»
+sounds good | خوبه، موافقم | "Tea and sweets at five?" "*Sounds good*!" | «ساعت پنج چای و شیرینی؟» «خوبه، موافقم!»
+guess what | حدس بزن چی شده | *Guess what*! Sara got the job! | حدس بزن چی شده! سارا کار را گرفت!
+are you kidding | شوخی می‌کنی؟ | *Are you kidding*? That's my favorite song! | شوخی می‌کنی؟ این آهنگ محبوب من است!
+whatever | هرچی، هر چیزی که | You can order *whatever* you like. | هرچه دوست داری می‌توانی سفارش بدهی.
+awesome | محشر، معرکه | Your mom's kebab is *awesome*! | کباب مامانت محشر است!
+no worries | عیبی ندارد، نگران نباش | "Sorry I'm late." "*No worries*." | «ببخشید دیر کردم.» «عیبی ندارد.»
+hang out | وقت گذراندن، با هم بودن | We *hang out* at the café after work. | بعد از کار توی کافه با هم وقت می‌گذرانیم.
+that's it | همین است، همین و بس | *That's it*! You found the answer! | همین است! جواب را پیدا کردی!
+my bad | تقصیر من بود، ببخشید | Oh, *my bad*. I took your cup. | آخ، ببخشید. فنجان تو را برداشتم.
+@grammar | انگلیسی توی فیلم: gonna، wanna، gotta
+در فارسی می‌نویسیم «می‌خواهم بروم»، ولی می‌گوییم «می‌خوام برم». انگلیسی هم همین است! کلمه‌ها در حرف زدن به هم می‌چسبند:
+
+`going to` ← `gonna`
+`want to` ← `wanna`
+`have got to` ← `have gotta` (باید)
+
+`I'm gonna stay.` = می‌مونم.
+`I wanna go home.` = می‌خوام برم خونه.
+`We've gotta leave.` = باید بریم.
+
+شکل‌های کوتاه هم همه‌جا هستند: `I'm`، `it's`، `don't`، `let's`، `what's`.
+
+سه نکته: `gonna` باز هم `am / is / are` می‌خواهد: `She's gonna call`. بعدش فعل ساده می‌آید، بدون `to`، چون `to` همان تهِ `gonna` است: نه `gonna to call`. و `wanna` را برای `he / she` نگو؛ آنجا `wants to` است.
+
+این‌ها را در حرف زدن دوستانه بگو، ولی در ایمیل کاری ننویس. آنجا `going to` و `want to` بنویس.
+@drill
+I'm ___ call my mom tonight. | gonna | gonna to | going | to توی خود gonna هست و دوباره نمی‌آید.
+Shirin ___ gonna love this film. | is | does | will | gonna هم مثل going to فعل بودن می‌خواهد.
+I ___ go home. I'm tired. | wanna | wanna to | wanting | بعد از wanna دیگر to نمی‌آید.
+Leo ___ go to the cinema. | wants to | wanna to | want to | با he و she می‌گوییم wants to.
+We've gotta ___ now! | leave | leaving | to leave | بعد از gotta فعل ساده می‌آید.
+What are you ___ do? | gonna | wanna to | gotta | با are you در معنی آینده، gonna می‌آید.
+They ___ gonna come. They're ill. | aren't | don't | won't | منفی gonna با فعل بودن ساخته می‌شود: aren't gonna.
+___ go! We're late. | Let's | Lets to | Let us to | «بزن بریم» می‌شود Let's go، بدون to.
+@scene | The Aurora | آرورا
+Leo: What's up, you guys? Is Mr. Bennett gone? | چه خبر بچه‌ها؟ آقای بنت رفت؟
+Olivia: Yep. He looked at the wall and drove away. | آره. دیوار را نگاه کرد و با ماشین رفت.
+Jack: OK, the oil is in the lock. You wanna try again, Mina? | خب، روغن رفت توی قفل. می‌خوای دوباره امتحان کنی مینا؟
+Mina: I dunno. My hands are cold. What if it doesn't work? | نمی‌دونم. دست‌هام یخ کرده. اگر نشد چی؟
+Leo: No way! It's gonna work! | امکان نداره! حتماً می‌شه!
+Mina: OK. Slowly. It's moving! It's turning! | خب. آرام. داره تکان می‌خوره! داره می‌چرخه!
+Jack: That's it! Now push the door. | همینه! حالا در را هل بده.
+Olivia: Oh, wow. Look at all those red seats! | وای! آن همه صندلی قرمز را ببینید!
+Leo: Awesome! It's a real cinema! A secret cinema! | محشره! یک سینمای واقعی! یک سینمای مخفی!
+Mina: Thirty years in the dark, and we opened the door. | سی سال توی تاریکی، و ما درش را باز کردیم.
+Olivia: Leo, we've gotta go. It's late. | لئو، باید بریم. دیر شده.
+Leo: Are you kidding? Come on, Mom! This is only the beginning! | شوخی می‌کنی؟ بی‌خیال مامان! این تازه اولشه!
+@questions
+What did Mr. Bennett do? | دیوار را نگاه کرد و رفت | در را باز کرد | با لئو حرف زد
+What is behind the door? | یک سینمای قدیمی | یک رستوران | یک کتابخانه
+Why does Olivia want to go? | چون دیر شده | چون می‌ترسد | چون گرسنه است
+@culture | The moment the year turns | لحظه‌ی تحویل سال
+Guess what? Our new year doesn't always start at midnight. | حدس بزن چی؟ سال نوی ما همیشه نیمه‌شب شروع نمی‌شود.
+It starts exactly when spring begins, in the morning, in the evening, whenever! | درست وقتی شروع می‌شود که بهار می‌رسد؛ صبح، عصر، هر وقت که باشد!
+The whole family sits around the haft-sin and waits for the moment. | همه‌ی خانواده دور هفت‌سین می‌نشینند و منتظر آن لحظه می‌مانند.
+Then everybody hugs and kisses. You guys are gonna love it! | بعد همه همدیگر را بغل می‌کنند و می‌بوسند. مطمئنم عاشقش می‌شوید!

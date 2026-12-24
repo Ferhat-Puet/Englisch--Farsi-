@@ -1,0 +1,69 @@
+# Complaints and solutions | شکایت و راه‌حل | 🛠️ | work
+@words
+complaint | شکایت | We had only one *complaint* this month. | این ماه فقط یک شکایت داشتیم.
+complain | شکایت کردن، غر زدن | The neighbors *complain* about the noise every night. | همسایه‌ها هر شب از سر و صدا شکایت می‌کنند.
+apologize | عذرخواهی کردن | I want to *apologize* for my mistake. | می‌خواهم بابت اشتباهم عذرخواهی کنم.
+refund | پس دادن پول، بازپرداخت | The shoes were too small, so I asked for a *refund*. | کفش‌ها تنگ بودند، برای همین خواستم پولم را پس بدهند.
+replacement | جایگزین، کالای تعویضی | The store sent me a free *replacement* for the broken lamp. | فروشگاه به جای چراغ شکسته یکی دیگر رایگان برایم فرستاد.
+damaged | آسیب‌دیده | The carpet from Kermanshah arrived *damaged*. | فرشی که از کرمانشاه آمد آسیب دیده بود.
+make up for | جبران کردن | How can we *make up for* our mistake? | چطور می‌توانیم اشتباهمان را جبران کنیم؟
+issue | مشکل، مسئله | We had an *issue* with the heating last winter. | زمستان گذشته با گرمایش مشکل داشتیم.
+solve | حل کردن | A cup of tea can't *solve* everything, but it helps. | یک فنجان چای همه چیز را حل نمی‌کند، ولی کمک می‌کند.
+guarantee | ضمانت، تضمین کردن | I can't *guarantee* a delivery before Friday. | نمی‌توانم تحویل قبل از جمعه را تضمین کنم.
+exchange | تعویض کردن، مبادله کردن | Can I *exchange* this sweater for a bigger one? | می‌توانم این پلیور را با یکی بزرگ‌تر عوض کنم؟
+fault | تقصیر، ایراد | It's not your *fault*, the box was already open. | تقصیر تو نیست، جعبه از قبل باز بود.
+unfortunately | متأسفانه | *Unfortunately*, we don't have your size anymore. | متأسفانه دیگر سایز شما را نداریم.
+inconvenience | زحمت، ناراحتی (رسمی) | The elevator is closed today. We're sorry for the *inconvenience*. | آسانسور امروز بسته است. بابت زحمتی که پیش آمده متأسفیم.
+satisfied | راضی | The client was very *satisfied* with our work. | مشتری از کارمان خیلی راضی بود.
+immediately | فوراً | Call me *immediately* if something goes wrong. | اگر مشکلی پیش آمد فوراً به من زنگ بزن.
+missing | گم‌شده، جاافتاده | Two chairs are *missing* from my order. | دو تا صندلی از سفارشم کم است.
+properly | درست، به‌درستی | The door doesn't close *properly*. | در درست بسته نمی‌شود.
+look into | بررسی کردن، پیگیری کردن | We will *look into* the problem today. | امروز مشکل را بررسی می‌کنیم.
+I'm afraid | متأسفانه (مؤدبانه) | *I'm afraid* the manager isn't here today. | متأسفانه مدیر امروز اینجا نیست.
+@grammar | مؤدبانه گفتن: could، would و I'm afraid
+در فارسی برای ادب می‌گوییم «لطف می‌کنید…؟» یا «می‌شود…؟». در انگلیسی این کار را `could` و `would` می‌کنند:
+`Could you send it again?` = می‌شود دوباره بفرستید؟
+`Would you like a refund?` = مایلید پولتان را پس بدهیم؟
+`I would like to speak to the manager.` = می‌خواستم با مدیر صحبت کنم.
+
+بعد از `could` و `would` فعل ساده می‌آید، بدون `to`:
+`Could you to help me?` ❌. درست: `Could you help me?`
+اما بعد از `would like` حتماً `to` لازم است.
+و بعد از `Would you mind` فعل با `-ing` می‌آید: `Would you mind waiting?` = ممکن است کمی صبر کنید؟
+
+برای خبر بد، اول `I'm afraid` بگو. اینجا معنی‌اش «می‌ترسم» نیست، بلکه «متأسفانه» است:
+`I'm afraid it's broken.` = متأسفانه خراب است.
+
+اشتباه رایج: `I want a new one!` در محیط کار تند به گوش می‌رسد. بهتر است بگویی `Could I have a new one, please?`
+@drill
+___ you send me a new one, please? | Could | Are | Have | درخواست مؤدبانه با Could you شروع می‌شود.
+Would you mind ___ a moment? | waiting | wait | to wait | بعد از would you mind فعل ing می‌گیرد.
+I'm afraid we ___ change the date. | can't | not can | don't can | منفیِ can می‌شود can't.
+Could you ___ me your order number? | tell | to tell | telling | بعد از could فعل ساده می‌آید، بدون to.
+I ___ like to speak to the manager. | would | will | am | «می‌خواستم…» = I would like.
+___ I have your name, please? | Could | Would | Am | برای خواستن چیزی برای خودم: Could I have.
+Would you like us ___ the lamp? | to replace | replacing | replace | بعد از would like someone فعل با to می‌آید.
+We're sorry ___ the delay. | for | from | to | برای «بابتِ» می‌گوییم sorry for.
+@scene | An Unhappy Client | مشتری ناراضی
+Mr. Bennett: I'm not satisfied, Mina. I would like to know why there is a delay. | راضی نیستم، مینا. می‌خواهم بدانم چرا تأخیر داریم.
+Mina: I apologize, Mr. Bennett. Could you tell me what is missing? | عذر می‌خواهم آقای بنت. می‌شود بفرمایید چه چیزی کم است؟
+Mr. Bennett: Number 14, the old building at the end of the street. It isn't on your plan. | شماره‌ی ۱۴، همان ساختمان قدیمی ته خیابان. توی نقشه‌تان نیست.
+Mina: Oh. Unfortunately, there was an issue with that one. | آه. متأسفانه سر آن یکی مشکلی پیش آمد.
+Mr. Bennett: Then find a solution. Could someone go inside and take photos? | پس راه‌حلی پیدا کنید. می‌شود کسی برود تو و عکس بگیرد؟
+Mina: I'm afraid that's difficult. The door doesn't open properly. | متأسفانه سخت است. درش درست باز نمی‌شود.
+Mr. Bennett: How do you know that? | تو از کجا می‌دانی؟
+Mina: I... I live on that street. | من... توی همان خیابان زندگی می‌کنم.
+Grace: We're very sorry for the inconvenience. We will look into it immediately. | بابت زحمتی که پیش آمده خیلی متأسفیم. فوراً پیگیری می‌کنیم.
+Mr. Bennett: Good. I don't like to complain, but time is money. You have until Friday. | خوب است. دوست ندارم شکایت کنم، ولی وقت طلاست. تا جمعه وقت دارید.
+Grace: He's gone. Mina, it's not your fault. But would you mind telling me something? | رفت. مینا، تقصیر تو نیست. ولی می‌شود یک چیزی را به من بگویی؟
+Mina: Of course not. What is it? | حتماً. چی؟
+Grace: What is really behind that door? | واقعاً پشت آن در چیست؟
+@questions
+Why is Mr. Bennett not satisfied? | One building is missing from the plan. | The project is too expensive. | Mina came late to the meeting.
+What does Mina say about the door? | It doesn't open properly. | It is a new door. | It is painted red.
+Until when do they have time? | Friday | Monday | next month
+@culture | A Good Price in the Bazaar | قیمت خوب در بازار
+In the old bazaar of Kermanshah, you can hear, smell and taste the city. | در بازار قدیمی کرمانشاه می‌توانی شهر را بشنوی، بو کنی و بچشی.
+There are long covered streets with spices, cloth, sweets and shoes. | راسته‌های سرپوشیده‌ی بلندی دارد با ادویه، پارچه، شیرینی و کفش.
+If a price is too high, nobody gets angry. | اگر قیمت زیاد باشد، کسی عصبانی نمی‌شود.
+You smile and ask, "Could you give me a better price?" | لبخند می‌زنی و می‌پرسی: «می‌شود کمی تخفیف بدهید؟»

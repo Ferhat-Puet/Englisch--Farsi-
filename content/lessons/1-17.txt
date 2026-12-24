@@ -1,0 +1,67 @@
+# Shopping and prices | خرید و قیمت‌ها | 🛍️ | daily
+@words
+store | مغازه، فروشگاه | This *store* sells shoes and bags. | این مغازه کفش و کیف می‌فروشد.
+buy | خریدن | I want to *buy* a new phone. | می‌خواهم یک گوشی جدید بخرم.
+sell | فروختن | They *sell* Persian bread and rice in this store. | در این مغازه نان و برنج ایرانی می‌فروشند.
+pay | پول دادن، پرداخت کردن | Farhad always wants to *pay* for lunch. | فرهاد همیشه می‌خواهد پول ناهار را بدهد.
+price | قیمت | The *price* is on the box: ten dollars. | قیمت روی جعبه است: ده دلار.
+cheap | ارزان | This shirt is *cheap*. It is only five dollars. | این پیراهن ارزان است. فقط پنج دلار است.
+expensive | گران | That car is too *expensive* for me. | آن ماشین برای من زیادی گران است.
+how much | چقدر، چند (قیمت) | *How much* is this lamp? – Twenty dollars. | این چراغ چند است؟ – بیست دلار.
+how many | چند تا | *How many* apples do you want? – Six. | چند تا سیب می‌خواهی؟ – شش تا.
+dollar | دلار | The coffee is four *dollars*. | قهوه چهار دلار است.
+cash | پول نقد | I don't have a card. I pay in *cash*. | کارت ندارم. نقد می‌پردازم.
+card | کارت | Can I pay by *card*? | می‌توانم با کارت پرداخت کنم؟
+size | اندازه، سایز | What *size* are your shoes? | سایز کفشت چند است؟
+receipt | رسید، فاکتور خرید | Your *receipt* is in the bag with your new shoes. | رسیدتان با کفش‌های جدیدتان در کیسه است.
+market | بازار | We buy fruit and vegetables at the *market*. | میوه و سبزی را از بازار می‌خریم.
+customer | مشتری (مغازه) | The *customer* wants to buy a blue bag. | مشتری می‌خواهد یک کیف آبی بخرد.
+sale | حراج، فروش | There is a big *sale* today. Everything is cheap! | امروز حراج بزرگی است. همه‌چیز ارزان است!
+cost | قیمت داشتن، هزینه | These boots *cost* ninety dollars. | این چکمه‌ها نود دلار قیمت دارند.
+gift | هدیه، کادو | It is Shirin's birthday. I need a *gift* for her. | تولد شیرین است. یک هدیه برایش لازم دارم.
+free | رایگان، آزاد | The water is *free*. You don't pay. | آب رایگان است. پول نمی‌دهی.
+@grammar | چقدر؟ چند تا؟ how much / how many
+در فارسی گاهی برای هر دو «چند» می‌گوییم. در انگلیسی باید فکر کنی: می‌شود آن را شمرد یا نه؟
+
+`how many` برای چیزهای قابل شمارش، همیشه با اسم جمع:
+`How many bags do you have?` یعنی «چند تا کیف داری؟»
+
+`how much` برای چیزهای غیرقابل شمارش، با اسم مفرد:
+`How much milk do you need?` یعنی «چقدر شیر لازم داری؟»
+کلمه‌ی `money` هم با `how much` می‌آید.
+
+برای قیمت همیشه `how much` بگو:
+`How much is this jacket?` یعنی «این کت چند است؟»
+`How much are the shoes?` یعنی «این کفش‌ها چند است؟»
+`How much does it cost?` یعنی «قیمتش چقدر است؟»
+
+اشتباه رایج ما: `How many is this?` برای قیمت، و `How many book?` بدون `s`. هر دو غلط‌اند.
+@drill
+How ___ is this lamp? – Ten dollars. | much | many | money | قیمت را با How much می‌پرسیم.
+How ___ apples do you want? | many | much | more | سیب را می‌شود شمرد، پس many.
+How many ___ do you have? | bags | bag | a bag | بعد از how many اسم جمع می‌آید.
+How much ___ do you need? | milk | eggs | cups | شیر غیرقابل شمارش است و با how much می‌آید.
+How much ___ the shoes? | are | is | do | کلمه‌ی shoes جمع است، پس are.
+How much does it ___? | cost | costs | costing | بعد از does فعل بدون s می‌آید.
+How ___ money do you have? | much | many | long | کلمه‌ی money در انگلیسی غیرقابل شمارش است.
+How ___ sisters does Farhad have? | many | much | more | خواهرها را می‌شماریم، پس many.
+@scene | The gray jacket | کت خاکستری
+Mina: Excuse me, how much is this jacket? | ببخشید، این کت چنده؟
+Seller: It costs ninety dollars. | نود دلاره.
+Mina: Ninety! That is too expensive. I have fifty dollars. | نود! زیادی گرونه. من پنجاه دلار دارم.
+Olivia: Look, Mina! There is a sale over there. | ببین مینا! اونجا حراجه.
+Mina: This gray jacket is my size! What is the price? | این کت خاکستری سایز منه! قیمتش چنده؟
+Seller: Only forty dollars. Cash or card? | فقط چهل دلار. نقد یا کارت؟
+Mina: Cash, please. And how much is this old picture? | نقد، لطفاً. این عکس قدیمی چنده؟
+Seller: It is free, a gift for a good customer. | رایگانه، هدیه برای یه مشتری خوب.
+Olivia: Mina, this is Rosewood Street! And all the lamps are on! | مینا، این خیابون رزووده! و همه‌ی چراغ‌ها روشنن!
+@questions
+مینا برای کت چقدر می‌پردازد؟ | چهل دلار | پنجاه دلار | نود دلار
+مینا چطور پول می‌دهد؟ | نقد | با کارت | اولیویا پول می‌دهد
+در عکس قدیمی چه می‌بینند؟ | خیابان رزوود با چراغ‌های روشن | یک کلید بزرگ | خانم فینچ جوان
+@culture | "It is nothing!" | «قابلی ندارد!»
+In Iran, you ask, "How much is it?" | در ایران می‌پرسی: «چند است؟»
+Sometimes the seller says, "Ghabel nadareh": "It is nothing!" | گاهی فروشنده می‌گوید: «قابل نداره».
+But it is not free! | ولی رایگان نیست!
+This is taarof, our polite way to talk. | این تعارف است، شیوه‌ی مؤدبانه‌ی حرف زدن ما.
+You smile, say thank you, and pay. | لبخند می‌زنی، تشکر می‌کنی و پول می‌دهی.

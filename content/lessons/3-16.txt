@@ -1,0 +1,72 @@
+# Accidents and emergencies | حادثه و موقعیت اضطراری | 🚑 | daily
+@words
+accident | تصادف، حادثه | There was an *accident* on the road to Kermanshah. | در جاده‌ی کرمانشاه تصادف شده بود.
+emergency | موقعیت اضطراری | In an *emergency*, call this number. | در موقعیت اضطراری به این شماره زنگ بزن.
+ambulance | آمبولانس | Call an *ambulance*, he can't move his leg! | آمبولانس خبر کن، نمی‌تواند پایش را تکان بدهد!
+injured | مجروح، آسیب‌دیده | Two people were *injured*, but not badly. | دو نفر آسیب دیدند، ولی نه شدید.
+bleed | خون آمدن، خونریزی کردن | Your finger is *bleeding*. | انگشتت دارد خون می‌آید.
+blood | خون | She saw *blood* on his shirt. | روی پیراهنش خون دید.
+wound | زخم | Clean the *wound* with warm water first. | اول زخم را با آب گرم تمیز کن.
+first aid | کمک‌های اولیه | Every driver should learn *first aid*. | هر راننده‌ای باید کمک‌های اولیه را یاد بگیرد.
+burn | سوزاندن، سوختن | Be careful, don't *burn* your hand on the samovar. | مواظب باش دستت را با سماور نسوزانی.
+slip | لیز خوردن، سر خوردن | Don't *slip*, the floor is wet. | لیز نخوری، زمین خیس است.
+smoke | دود | I smell *smoke*! Is something in the oven? | بوی دود می‌آید! چیزی توی فر است؟
+firefighter | آتش‌نشان | The *firefighter* carried the child down the stairs. | آتش‌نشان بچه را از پله‌ها پایین آورد.
+rescue | نجات دادن | They *rescued* a cat from the roof. | گربه‌ای را از پشت‌بام نجات دادند.
+alarm | آژیر، زنگ خطر | The *alarm* rang, and everyone ran outside. | آژیر به صدا درآمد و همه بیرون دویدند.
+exit | خروجی | The emergency *exit* is behind the stage. | خروجی اضطراری پشت صحنه است.
+seat belt | کمربند ایمنی | Put on your *seat belt* before we drive. | قبل از حرکت کمربندت را ببند.
+survive | جان سالم به در بردن | All the passengers *survived*. | همه‌ی مسافرها جان سالم به در بردند.
+panic | وحشت‌زده شدن، دستپاچه شدن | Don't *panic*, help is coming. | نترس، کمک دارد می‌رسد.
+trapped | گیرافتاده | Shirin was *trapped* in the elevator for an hour. | شیرین یک ساعت توی آسانسور گیر افتاده بود.
+helmet | کلاه ایمنی | Farhad always wears a *helmet* on his bike. | فرهاد همیشه روی دوچرخه کلاه ایمنی می‌گذارد.
+@grammar | خودم و مجهول در گذشته
+`myself, yourself, himself, herself, itself, ourselves, yourselves, themselves` یعنی «خودم، خودت، …».
+وقتی کار به خودِ آدم برمی‌گردد از آن‌ها استفاده می‌کنیم:
+`I cut myself.` = دستم را بریدم.
+`Did you hurt yourself?` = جایی‌ات درد گرفت؟
+`Help yourself!` = بفرما، از خودت پذیرایی کن!
+
+اشتباه رایج: `I cut me` ❌، `hisself` ❌، `theirselves` ❌.
+`by myself` یعنی «تنهایی، بدون کمک»: `I did it by myself.`
+
+مجهول در گذشته: `was / were` + شکل سوم فعل.
+`He was taken to the hospital.` = او را به بیمارستان بردند.
+`Two people were injured.` = دو نفر آسیب دیدند.
+
+در فارسی اغلب می‌گوییم «بردندش»، بدون اینکه بگوییم چه کسانی. در انگلیسی برای همین معنی مجهول طبیعی‌تر است.
+
+اشتباه رایج: `He was took` ❌. درست: `He was taken`.
+@drill
+Be careful! Don't hurt ___. | yourself | you | your | کار به خودت برمی‌گردد: yourself.
+Dara fell and hurt ___. | himself | hisself | him self | شکل درست himself است.
+The man ___ to the hospital last night. | was taken | was took | taken | مجهول گذشته: was + شکل سوم.
+Two people ___ in the accident. | were injured | was injured | injured were | people جمع است: were injured.
+I cut ___ in the kitchen. | myself | me | mine | خودم را بریدم: myself.
+The fire ___ by a candle. | was started | started was | were started | fire مفرد است: was started.
+We painted the room by ___. | ourselves | us | ourself | با we شکل درست ourselves است.
+The children were ___ by a firefighter. | rescued | rescue | rescuing | در مجهول شکل سوم می‌آید: rescued.
+@scene | The Ladder | نردبان
+Jack: I'm just going to clean that old lamp above the stage. | فقط می‌خواهم آن چراغ قدیمی بالای صحنه را تمیز کنم.
+Mina: By yourself? That ladder looks dangerous. | تنهایی؟ آن نردبان خطرناک به نظر می‌رسد.
+Jack: I've done this a hundred times. Oh! I'm slipping! | صد بار این کار را کرده‌ام. وای! دارم لیز می‌خورم!
+Leo: He fell! There's blood! His head is bleeding! | افتاد! خون! سرش دارد خون می‌آید!
+Mina: Don't panic, Leo. Jack, did you hurt yourself? Can you move your arm? | نترس، لئو. جک، چیزی‌ات شد؟ می‌توانی دستت را تکان بدهی؟
+Jack: No. I can't move it. And don't call an ambulance. They'll find the cinema! | نه. نمی‌توانم تکانش بدهم. آمبولانس هم خبر نکن. سینما را پیدا می‌کنند!
+Mina: You are more important than a cinema! Leo, call now, and bring me something clean for the wound. | تو از سینما مهم‌تری! لئو، همین الان زنگ بزن و یک چیز تمیز برای زخمش بیاور.
+Leo: I told them it's an emergency. The ambulance is coming! | گفتم موقعیت اضطراری است. آمبولانس دارد می‌آید!
+Mina: Where I come from, people run to help before they ask your name. So let me help you. | جایی که من ازش می‌آیم، مردم قبل از پرسیدن اسمت به کمکت می‌دوند. پس بگذار کمکت کنم.
+Jack: You're good at first aid. | کمک‌های اولیه را خوب بلدی.
+Narrator: Jack was taken to the hospital. His arm was broken, but he was fine. | جک را به بیمارستان بردند. دستش شکسته بود، ولی حالش خوب بود.
+Leo: Mina, the door was open the whole time. Someone was watching us. | مینا، در تمام مدت باز بود. یکی داشت نگاهمان می‌کرد.
+Mina: Who? | کی؟
+Leo: Your boss. | رئیست.
+@questions
+What happened to Jack? | He fell from a ladder. | He burned his hand. | He was hit by a car.
+Why doesn't Jack want an ambulance? | They will find the cinema. | He is not injured. | It is too expensive.
+Who was watching them? | Grace | Mr. Bennett | Mrs. Finch
+@culture | Respect the Mountain | احترام به کوه
+Mount Damavand is the highest mountain in Iran. | دماوند بلندترین کوه ایران است.
+It has snow on top for most of the year, and we see it in poems, paintings and family photos. | بیشتر سال قله‌اش برف دارد و آن را در شعرها، نقاشی‌ها و عکس‌های خانوادگی می‌بینیم.
+Many people climb it, but nobody should go by themselves without experience. | خیلی‌ها از آن بالا می‌روند، ولی کسی نباید بدون تجربه تنها برود.
+People from Kermanshah understand this: we love our mountains, and we respect them. | کرمانشاهی‌ها این را می‌فهمند: ما عاشق کوه‌هایمان هستیم و به آن‌ها احترام می‌گذاریم.

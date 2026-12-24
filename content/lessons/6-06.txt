@@ -1,0 +1,68 @@
+# Strategy | استراتژی | ♟️ | work
+@words
+contingency plan | برنامه‌ی جایگزین برای شرایط اضطراری | If it rains, our *contingency plan* is a big tent. | اگر باران بیاید، برنامه‌ی جایگزین ما یک چادر بزرگ است.
+leverage | اهرم فشار، برگ برنده | They need us, so we have some *leverage*. | آن‌ها به ما نیاز دارند، پس ما اهرم فشاری داریم.
+trade-off | بده‌بستان، سبک‌سنگین کردن دو چیز | There's always a *trade-off* between price and quality. | همیشه بین قیمت و کیفیت باید یکی را فدای دیگری کرد.
+milestone | نقطه‌ی عطف، مرحله‌ی مهم | Our thousandth customer was a real *milestone*. | هزارمین مشتری ما واقعاً نقطه‌ی عطفی بود.
+allocate | اختصاص دادن | We *allocated* half the budget to advertising. | نصف بودجه را به تبلیغات اختصاص دادیم.
+bottleneck | گلوگاه، گره‌ی کار | The slow printer is the *bottleneck* in our office. | چاپگر کند، گره‌ی کار دفتر ماست.
+stakeholder | ذی‌نفع | All the *stakeholders* were invited to the meeting. | همه‌ی ذی‌نفعان به جلسه دعوت شدند.
+roadmap | نقشه‌ی راه | Dara presented a clear *roadmap* for the next year. | دارا نقشه‌ی راه روشنی برای سال آینده ارائه داد.
+outweigh | چربیدن بر، سنگین‌تر بودن از | The benefits clearly *outweigh* the risks. | مزایا آشکارا بر خطرها می‌چربد.
+whereas | در حالی که، حال آن‌که | I like tea, *whereas* my husband drinks only coffee. | من چای دوست دارم، در حالی که شوهرم فقط قهوه می‌خورد.
+despite | با وجودِ، علی‌رغم | *Despite* the snow, all the guests arrived on time. | با وجود برف، همه‌ی مهمان‌ها سر وقت رسیدند.
+in spite of | با وجودِ، علی‌رغم | She finished the race *in spite of* the pain. | با وجود درد، مسابقه را تمام کرد.
+nevertheless | با این حال، با وجود این | The job was hard; *nevertheless*, he loved it. | کار سخت بود؛ با این حال، عاشقش بود.
+shortcoming | کاستی، نقطه‌ضعف | The plan has one *shortcoming*: it's too expensive. | این طرح یک کاستی دارد: زیادی گران است.
+streamline | ساده و روان کردن | The new software *streamlined* our whole process. | نرم‌افزار جدید کل روند کار ما را روان کرد.
+competitive edge | مزیت رقابتی | Fast service gives us a *competitive edge*. | خدمات سریع به ما مزیت رقابتی می‌دهد.
+short-sighted | کوته‌بینانه، کوته‌بین | Cutting down the old trees was a *short-sighted* decision. | بریدن درخت‌های کهنسال تصمیم کوته‌بینانه‌ای بود.
+upside | جنبه‌ی مثبت، مزیت | The *upside* of living here is the short walk to work. | خوبیِ زندگی در این‌جا این است که پیاده تا محل کار راهی نیست.
+tactic | ترفند، شگرد | Staying silent is his favorite negotiating *tactic*. | سکوت شگرد محبوب او در مذاکره است.
+scale back | کوچک‌تر کردن، محدود کردن | We had to *scale back* the wedding to fifty guests. | مجبور شدیم عروسی را به پنجاه مهمان محدود کنیم.
+@grammar | `whereas`، `despite` و `in spite of`
+`whereas` دو چیز را مقایسه می‌کند و بعدش جمله‌ی کامل می‌آید:
+`Jack is calm, whereas I worry a lot.` (جک آرام است، در حالی که من زیاد نگران می‌شوم.)
+`despite` و `in spite of` یعنی «با وجودِ». بعدشان اسم یا فعل `-ing` می‌آید، نه جمله:
+`Despite the rain, we went out.` (با وجود باران، بیرون رفتیم.)
+`In spite of being tired, she stayed.` (با این‌که خسته بود، ماند.)
+در فارسی می‌گویی «با وجود این‌که باران می‌آمد»؛ برای همین اشتباه رایج این است: `Despite it was raining` ✗. اگر جمله‌ی کامل می‌خواهی، `although` بگو:
+`Although it was raining, we went out.` ✓
+دام دوم: `despite of` ✗. کلمه‌ی `of` فقط با `in spite` می‌آید.
+دام سوم: در فارسی «اگرچه … ولی …» می‌گوییم، ولی در انگلیسی `although` و `but` با هم نمی‌آیند.
+@drill
+___ the high price, we bought the carpet. | Despite | Although | Despite of | قبل از اسم `despite` می‌آید و هیچ‌وقت `of` نمی‌گیرد.
+In spite ___ the noise, the baby slept. | of | the | from | عبارت ثابت `in spite of` است.
+Despite ___ tired, he drove all night. | being | he was | was | بعد از `despite` فعل با `-ing` می‌آید.
+___ it was late, nobody wanted to go home. | Although | Despite | In spite of | بعد از `although` جمله‌ی کامل می‌آید.
+Kermanshah is cool in spring, ___ Ahvaz is already hot. | whereas | despite | in spite | برای مقایسه‌ی دو جمله از `whereas` استفاده می‌کنیم.
+The plan is risky; ___, we should try it. | nevertheless | despite | whereas | `nevertheless` بین دو جمله می‌آید و یعنی «با این حال».
+Although we lost the client, ___ learned a lot. | we | but we | despite we | در انگلیسی `although` و `but` را با هم نمی‌آوریم.
+In spite of ___ no experience, she got the job. | having | she had | has | بعد از `in spite of` اسم یا فعل `-ing` می‌آید.
+@scene | The Plan on the Napkin | نقشه روی دستمال کاغذی
+Grace: All right, people. We have twelve days. Where are we? | خب، بچه‌ها. دوازده روز وقت داریم. کجای کاریم؟
+Olivia: On my third coffee, and out of napkins to write on. | سر قهوه‌ی سومم، و دستمال هم واسه نوشتن تموم شده.
+Mina: Here's the roadmap. Phase one, the cinema and the café. Phase two, the shops. Phase three, the apartments. | این نقشه‌ی راهه. مرحله‌ی اول، سینما و کافه. مرحله‌ی دوم، مغازه‌ها. مرحله‌ی سوم، آپارتمان‌ها.
+Jack: Bennett's tower makes money in two years, whereas ours needs five. | برج بنت دوساله به سود می‌رسه، در حالی که مال ما پنج سال لازم داره.
+Mina: True. But in the long run, ours earns more, because people come back. | درسته. ولی در درازمدت مال ما بیشتر درمیاره، چون مردم برمی‌گردن.
+Grace: That's our competitive edge. What's the biggest shortcoming? | این مزیت رقابتی ماست. بزرگ‌ترین کاستیش چیه؟
+Olivia: The roof. The money for the roof. And the roof again. | سقف. پول سقف. و باز هم سقف.
+Grace: So the roof is our bottleneck. Can we scale back the first phase? | پس گره‌ی کار سقفه. می‌شه مرحله‌ی اول رو کوچیک‌تر کنیم؟
+Jack: We could open with only the lower seats. It's a trade-off, but it's safe. | می‌تونیم فقط با صندلی‌های پایین باز کنیم. یه چیزی رو فدا می‌کنیم، ولی امنه.
+Mina: My grandmother used to say, "Drop by drop, it becomes a sea." | مادربزرگم همیشه می‌گفت: «قطره‌قطره جمع گردد، وانگهی دریا شود.»
+Grace: I like your grandmother. Do we have any leverage with Mr. Bennett? | از مادربزرگت خوشم اومد. در برابر آقای بنت اهرم فشاری هم داریم؟
+Jack: The newspaper. Despite all his money, he hates bad press. | روزنامه. با وجود اون همه پول، از خبر بد توی روزنامه متنفره.
+Mina: No tricks. I want him to say yes because it's right, not because he's afraid. | کلک نه. می‌خوام چون کار درستیه بگه بله، نه از ترس.
+Olivia: Uh, guys? A man in a gray suit just left this for you. | اِ، بچه‌ها؟ یه مرد با کت‌وشلوار خاکستری همین الان این رو براتون گذاشت.
+Grace: It's from a lawyer. Not Bennett's. It's from his biggest investor, Martin Crane. | از طرف یه وکیله. نه وکیل بنت. از طرف بزرگ‌ترین سرمایه‌گذارش، مارتین کرین.
+Jack: Crane? As in Victor Crane, the producer? | کرین؟ یعنی از خانواده‌ی ویکتور کرین، همون تهیه‌کننده؟
+Grace: His son. He wants the demolition to start now. We're going to court on Monday. | پسرشه. می‌خواد تخریب همین حالا شروع بشه. دوشنبه می‌ریم دادگاه.
+@questions
+What do they see as the biggest problem? | The roof | The café | The lower seats
+Why does Mina refuse to use bad press? | She wants Mr. Bennett to do what's right | She is afraid of Nora | She has no newspaper
+Who sent the letter? | Mr. Bennett's biggest investor | Mr. Bennett himself | The city council
+@culture | The king is dead | شاه مات
+Chess has a long history in Iran, and the game left Persian words behind in English. | شطرنج در ایران تاریخی طولانی دارد و این بازی کلمه‌هایی فارسی در انگلیسی به جا گذاشته است.
+"Checkmate" comes from "shah mat," which means the king has no way out. | کلمه‌ی `Checkmate` از «شاه مات» می‌آید؛ یعنی شاه راه فراری ندارد.
+Even the English word "check" goes back to "shah." | حتی کلمه‌ی انگلیسی `check` هم به «شاه» برمی‌گردد.
+So every chess player in the world speaks a little Persian. | پس هر شطرنج‌بازی در دنیا کمی فارسی حرف می‌زند.

@@ -1,0 +1,74 @@
+# Emotions at full volume | احساسات با تمام قدرت | 🌋 | film
+@words
+furious | خیلی عصبانی، خشمگین | My boss was *furious* when we lost the client. | وقتی مشتری را از دست دادیم، رئیسم خیلی عصبانی شد.
+devastated | داغون، ویران از غم | He was *devastated* when his dog died. | وقتی سگش مرد، داغون شد.
+thrilled | بسیار خوشحال، ذوق‌زده | We're *thrilled* to have you on our team. | از اینکه در تیم ما هستی خیلی خوشحالیم.
+heartbroken | دل‌شکسته | She was *heartbroken* after the divorce. | بعد از طلاق دلش شکسته بود.
+shaken | تکان‌خورده، آشفته | He was badly *shaken* after the car crash. | بعد از تصادف حسابی آشفته بود.
+terrified | وحشت‌زده | Little Dara is *terrified* of big dogs. | دارا کوچولو از سگ‌های بزرگ وحشت دارد.
+miserable | بدبخت، خیلی غمگین | I was cold, hungry and completely *miserable*. | سردم بود، گرسنه بودم و حسابی حالم بد بود.
+desperate | درمانده، ناامید و مستأصل | He was *desperate* to find his lost passport. | مستأصل بود که پاسپورت گم‌شده‌اش را پیدا کند.
+ecstatic | سرمست از شادی | The fans were *ecstatic* after the final goal. | هوادارها بعد از گل آخر سرمست از شادی بودند.
+astonished | حیرت‌زده | I was *astonished* to see my old teacher on TV. | از دیدن معلم قدیمی‌ام در تلویزیون حیرت کردم.
+outraged | خشمگین از بی‌عدالتی | People were *outraged* by the new prices. | مردم از قیمت‌های جدید خشمگین بودند.
+speechless | زبان‌بندآمده | Your gift left me *speechless*. | هدیه‌ات زبانم را بند آورد.
+numb | بی‌حس، کرخت | After the bad news, I just felt *numb*. | بعد از آن خبر بد، فقط احساس کرختی می‌کردم.
+incredibly | به‌طرز باورنکردنی، فوق‌العاده | The view from the mountain near Kermanshah was *incredibly* beautiful. | منظره از کوهِ نزدیک کرمانشاه به‌طرز باورنکردنی زیبا بود.
+utterly | به‌کلی، سراسر | The plan was *utterly* useless. | آن نقشه به‌کلی بی‌فایده بود.
+burst into tears | زیر گریه زدن | Grandma *burst into tears* when we arrived for Nowruz. | وقتی برای نوروز رسیدیم، مادربزرگ زد زیر گریه.
+lose your temper | از کوره در رفتن | Try not to *lose your temper* with the children. | سعی کن با بچه‌ها از کوره در نروی.
+freak out | قاطی کردن، وحشت کردن | Don't *freak out*, but there's a spider on your back. | هول نکن، ولی یک عنکبوت روی پشتت است.
+over the moon | از خوشحالی روی ابرها | Sara and Farhad are *over the moon* about the baby. | سارا و فرهاد از به دنیا آمدن بچه روی ابرها هستند.
+sob | هق‌هق کردن | I could hear someone *sobbing* in the next room. | صدای هق‌هق کسی را از اتاق کناری می‌شنیدم.
+@grammar | شدت دادن به صفت‌ها: very یا absolutely؟
+صفت‌های انگلیسی دو دسته‌اند.
+
+۱) صفت‌های معمولی که کم و زیاد دارند: `angry, sad, tired, cold`
+با این‌ها بگو `very, really, extremely, a bit`:
+`I'm very tired.` = خیلی خسته‌ام.
+
+۲) صفت‌های قوی که خودشان «خیلی» را در دل دارند: `furious` یعنی خیلی عصبانی، `freezing` یعنی خیلی سرد.
+با این‌ها بگو `absolutely, completely, utterly`:
+`She was absolutely furious.` = واقعاً خشمگین بود.
+`It's absolutely freezing!` = هوا یخ یخ است!
+
+در فارسی «خیلی» را با هر صفتی می‌آوریم؛ برای همین فارسی‌زبان‌ها می‌گویند `very furious` یا `very amazing`. به گوش انگلیسی‌زبان‌ها عجیب می‌آید.
+کلمه‌ی نجات تو `really` است، چون با هر دو دسته درست است:
+`really sad` و `really devastated`
+
+`quite` و `pretty` یعنی «نسبتاً» و با دسته‌ی اول می‌آیند: `I'm pretty tired.`
+@drill
+Grace was absolutely ___ when she saw the bill. | furious | angry | annoyed | absolutely با صفت قوی می‌آید؛ furious قوی است.
+I'm ___ tired, but I can still work. | very | utter | absolute | tired صفت معمولی است و very می‌گیرد؛ utter و absolute صفت‌اند، نه قید.
+Your aunt's food was absolutely ___. | delicious | good | nice | delicious صفت قوی است؛ good و nice با absolutely نمی‌آیند.
+The children were ___ terrified of the noise. | absolutely | absolute | a few | terrified صفت قوی است و پیش از آن قید می‌آید: absolutely.
+She was very ___ about the news. | sad | devastated | furious | very با صفت معمولی می‌آید؛ آن دو صفت دیگر قوی‌اند.
+It's absolutely ___ outside, take your coat. | freezing | cold | cool | freezing یعنی «خیلی سرد» و با absolutely جور است.
+The bag was ___ heavy, but I carried it alone. | extremely | utter | complete | پیش از صفت قید لازم داریم؛ utter و complete صفت‌اند.
+Your idea is ___ brilliant! | absolutely | complete | utter | پیش از صفت قوی قید می‌آید؛ complete و utter صفت‌اند.
+@scene | The closed shop | مغازه‌ی بسته
+Olivia: Mina, you look absolutely miserable. Sit down. | مینا، حالت واقعاً خرابه. بشین.
+Mina: Jack knew about Eleanor, Olivia. He knew the whole time. | جک از ماجرای النور خبر داشت، اولیویا. تمام این مدت می‌دونست.
+Olivia: What? I'm speechless. Did you lose your temper? | چی؟ زبونم بند اومد. از کوره در رفتی؟
+Mina: First I was furious. Then I went home and burst into tears. | اول خیلی عصبانی بودم. بعد رفتم خونه و زدم زیر گریه.
+Olivia: Oh, honey. And now? | عزیزم. الان چی؟
+Mina: Now I just feel numb. And Mr. Bennett wants an answer by Friday. | الان فقط کرخت شدم. تازه آقای بنت هم تا جمعه جواب می‌خواد.
+Olivia: An answer to what? | جوابِ چی؟
+Mina: He offered me his project. The one that destroys our street. | پروژه‌اش رو به من پیشنهاد داد. همونی که خیابونمون رو نابود می‌کنه.
+Olivia: That's outrageous! You're not going to say yes, are you? | خیلی وقاحت می‌خواد! تو که قبول نمی‌کنی، نه؟
+Mina: I don't know. I'm completely overwhelmed. | نمی‌دونم. پاک درمونده شدم.
+Leo: Mom! Mom! Don't freak out, but Jack's gone! | مامان! مامان! هول نکنین، ولی جک رفته!
+Olivia: Slow down, Leo. What do you mean, gone? | آروم‌تر لئو. یعنی چی رفته؟
+Leo: His shop is closed and the projectors are covered. There's a note on the door. | مغازه‌اش بسته‌ست و روی پروژکتورها رو پوشونده. یه یادداشت روی دره.
+Mina: What does it say? | چی نوشته؟
+Leo: "Back when I've kept my last promise." I'm scared, Mina. Is he coming back? | «وقتی به آخرین قولم عمل کردم، برمی‌گردم.» من می‌ترسم مینا. برمی‌گرده؟
+Mina: I hope so. His last promise... What does that mean? | امیدوارم. آخرین قولش... یعنی چی؟
+@questions
+How did Mina feel at first? | furious | thrilled | bored
+What did Leo find? | a note on Jack's door | a key in Jack's shop | a letter from Eleanor
+Why does Mina feel overwhelmed? | She has problems with Jack and a hard decision about work. | She has too many guests at home. | She has lost her passport.
+@culture | A drum you can feel | سازی که حسش می‌کنی
+The daf is a large round drum with small metal rings inside. | دف ساز کوبه‌ای بزرگ و گردی است که داخلش حلقه‌های فلزی کوچک دارد.
+Kurdish musicians are famous for playing it. | نوازنده‌های کرد در نواختن آن مشهورند.
+It can begin as softly as rain and grow until the whole room shakes. | می‌تواند به آرامی باران شروع شود و آن‌قدر اوج بگیرد که تمام اتاق بلرزد.
+When I hear it live, I'm absolutely speechless. | وقتی زنده می‌شنومش، واقعاً زبانم بند می‌آید.

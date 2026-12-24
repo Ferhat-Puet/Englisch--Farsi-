@@ -1,0 +1,67 @@
+# Animals and nature | حیوان‌ها و طبیعت | 🌿 | daily
+@words
+nature | طبیعت | I feel calm when I am in *nature*. | توی طبیعت که هستم احساس آرامش می‌کنم.
+bird | پرنده | A small *bird* is singing on the roof. | یک پرنده‌ی کوچک روی پشت‌بام می‌خواند.
+horse | اسب | She can ride a *horse* without fear. | او می‌تواند بدون ترس اسب‌سواری کند.
+sheep | گوسفند | My uncle has fifty *sheep* in his village. | عمویم توی روستایش پنجاه گوسفند دارد.
+wolf | گرگ | We heard a *wolf* in the night. | شب صدای یک گرگ را شنیدیم.
+rabbit | خرگوش | The *rabbit* ran into its hole. | خرگوش دوید توی سوراخش.
+mouse | موش | The cat ran after the *mouse*. | گربه دنبال موش دوید.
+snake | مار | Don't move! There is a *snake* in the grass. | تکان نخور! توی علف‌ها یک مار هست.
+butterfly | پروانه | A yellow *butterfly* sat on my hand. | یک پروانه‌ی زرد روی دستم نشست.
+forest | جنگل | We walked through the *forest* for two hours. | دو ساعت توی جنگل راه رفتیم.
+mountain | کوه | Bisotun is a famous *mountain* near Kermanshah. | بیستون کوه معروفی نزدیک کرمانشاه است.
+river | رودخانه | We walked along the *river* after dinner. | بعد از شام کنار رودخانه قدم زدیم.
+lake | دریاچه | In winter, the children skate on the *lake*. | زمستان‌ها بچه‌ها روی دریاچه اسکیت می‌کنند.
+island | جزیره | Qeshm is a big *island* in the south of Iran. | قشم جزیره‌ی بزرگی در جنوب ایران است.
+beach | ساحل | We lay on the *beach* all day. | تمام روز توی ساحل دراز کشیدیم.
+leaf | برگ | In fall, the *leaves* turn red and yellow. | پاییز برگ‌ها قرمز و زرد می‌شوند.
+grass | چمن، علف | The dog is sleeping on the *grass*. | سگ روی چمن خوابیده است.
+star | ستاره | You can see thousands of *stars* in the desert. | توی کویر می‌شود هزاران ستاره دید.
+stone | سنگ | Farhad threw a *stone* into the water. | فرهاد یک سنگ انداخت توی آب.
+wild | وحشی، خودرو | There are *wild* flowers along the road. | کنار جاده گل‌های خودرو هست.
+@grammar | کجا و از کدام طرف؟ حرف‌های اضافه
+بعضی حرف‌های اضافه جا را نشان می‌دهند:
+`in` = توی، `on` = روی، `under` = زیر، `behind` = پشت، `between` = بینِ، `next to` = کنارِ
+
+بعضی دیگر حرکت را نشان می‌دهند:
+`into` = به داخلِ، `through` = از میانِ، `across` = از این طرف به آن طرفِ، `along` = در امتدادِ
+
+`The cat is behind the tree.` = گربه پشت درخت است.
+`We walked through the forest.` = از میان جنگل گذشتیم.
+`She swam across the river.` = شناکنان از رودخانه گذشت.
+`They walked along the river.` = آن‌ها کنار رودخانه (در امتدادش) قدم زدند.
+
+در فارسی خیلی از این‌ها فقط «از» می‌شوند: «از جنگل رد شدیم»، «از خیابان رد شدیم». ولی در انگلیسی `through` برای وقتی است که دورت چیزی هست و `across` برای سطح.
+
+اشتباه رایج: «پشتِ» را `behind of` نگو. `behind` و `under` تنها می‌آیند: `behind the door`.
+@drill
+We walked ___ the forest. There were trees all around us. | through | on | between | دورمان پر از درخت بود، پس از میان جنگل: through.
+The cat is ___ the tree. I can't see it. | behind | behind of | into | behind بدون of می‌آید.
+He jumped ___ the lake. | into | through | along | حرکت به داخل آب: into.
+The book is ___ the table. | on | into | through | کتاب روی میز است: on.
+Look left and right before you walk ___ the street. | across | into of | between | از این طرف خیابان به آن طرف: across.
+The bank is ___ the café and the hotel. | between | through | into | بین دو چیز: between.
+There are trees all ___ the river, for miles. | along | into | between | در امتداد رودخانه: along.
+Dara's shoes are ___ the table. | under | under of | into | under بدون of می‌آید و into برای حرکت است.
+@scene | Behind the trees | پشت درخت‌ها
+Leo: Come on! The second door is behind the building! | بیایید! در دوم پشت ساختمان است!
+Olivia: Slowly, Leo! We have to walk along the river, and the stones are wet. | آرام‌تر لئو! باید از کنار رودخانه برویم و سنگ‌ها خیس‌اند.
+Mina: This is like a small forest. I can hear birds everywhere. | اینجا مثل یک جنگل کوچک است. همه‌جا صدای پرنده می‌آید.
+Leo: And there is a rabbit under that tree! | زیر آن درخت هم یک خرگوش است!
+Olivia: I hope there are no snakes in this grass. | خدا کند توی این علف‌ها مار نباشد.
+Mina: We need to go through these trees. Are you okay, Jack? | باید از میان این درخت‌ها رد شویم. خوبی جک؟
+Jack: I'm fine. Maybe there is nothing here. We can go home. | من خوبم. شاید اینجا خبری نباشد. می‌توانیم برگردیم خانه.
+Leo: Wait! There is a door behind the leaves! | صبر کنید! پشت برگ‌ها یک در است!
+Mina: And look up there, between the branches. A stone sun, like on the key! | آن بالا را ببینید، بین شاخه‌ها. یک خورشید سنگی، مثل روی کلید!
+Olivia: It is getting dark, and I can see one star. We should come back tomorrow. | هوا دارد تاریک می‌شود و یک ستاره پیداست. بهتر است فردا برگردیم.
+Leo: Tomorrow? Mom, I can't sleep tonight! | فردا؟ مامان، من که امشب خوابم نمی‌برد!
+@questions
+What animal does Leo see under the tree? | یک خرگوش | یک مار | یک گرگ
+What does Jack want to do? | برگردد خانه | در را باز کند | عکس بگیرد
+What is behind the leaves? | یک در | یک دریاچه | یک ماشین
+@culture | Green on the table | سبزه‌ی عید
+Before Nowruz, we bring a little nature into the house. | قبل از نوروز کمی از طبیعت را به خانه می‌آوریم.
+We put wheat or lentils on a plate with some water. | کمی گندم یا عدس را با آب توی یک بشقاب می‌گذاریم.
+After some days, green grass grows on it. We call it "sabzeh". | بعد از چند روز سبز می‌شود. به آن «سبزه» می‌گوییم.
+On Sizdah Bedar, many people put it into a river. | روز سیزده‌به‌در خیلی‌ها آن را به آب رودخانه می‌سپارند.

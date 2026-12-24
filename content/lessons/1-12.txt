@@ -1,0 +1,71 @@
+# Jobs | شغل‌ها | 💼 | work
+@words
+job | شغل، کار | I need money. I need a *job*. | پول لازم دارم. کار لازم دارم.
+boss | رئیس | My *boss* gives me a lot of work. | رئیسم کار زیادی به من می‌دهد.
+office | دفتر، اداره | She works in an *office* with ten people. | او در دفتری با ده نفر کار می‌کند.
+company | شرکت | Farhad works for a big *company* with many offices. | فرهاد برای شرکت بزرگی کار می‌کند که دفترهای زیادی دارد.
+teacher | معلم | The *teacher* helps the children at school. | معلم در مدرسه به بچه‌ها کمک می‌کند.
+doctor | دکتر، پزشک | I am sick. I need a *doctor*. | مریضم. دکتر لازم دارم.
+nurse | پرستار | My cousin Sara is a *nurse* in a hospital. | دخترعمویم سارا در بیمارستان پرستار است.
+driver | راننده | The bus *driver* says good morning. | راننده‌ی اتوبوس صبح بخیر می‌گوید.
+chef | سرآشپز | The *chef* makes Persian food in his restaurant. | سرآشپز در رستورانش غذای ایرانی درست می‌کند.
+engineer | مهندس | The *engineer* makes a plan for the new road. | مهندس برای جاده‌ی جدید نقشه می‌کشد.
+designer | طراح | The *designer* finds beautiful colors for our house. | طراح برای خانه‌ی ما رنگ‌های زیبا پیدا می‌کند.
+manager | مدیر | The *manager* of the hotel is very nice. | مدیر هتل خیلی مهربان است.
+waiter | گارسون، پیشخدمت | The *waiter* brings our food. | گارسون غذایمان را می‌آورد.
+student | دانشجو، دانش‌آموز | I am a *student*. I learn English. | من دانشجو هستم. انگلیسی یاد می‌گیرم.
+police officer | مأمور پلیس | The *police officer* stops the car. | مأمور پلیس ماشین را نگه می‌دارد.
+artist | هنرمند، نقاش | The *artist* sells her pictures at the market. | هنرمند نقاشی‌هایش را در بازار می‌فروشد.
+actor | بازیگر | He is a famous *actor*. I love his films. | او بازیگر معروفی است. عاشق فیلم‌هایش هستم.
+interview | مصاحبه | Shirin has a job *interview* tomorrow at nine. | شیرین فردا ساعت نه مصاحبه‌ی کاری دارد.
+lawyer | وکیل | The *lawyer* reads the letter for me. | وکیل نامه را برایم می‌خواند.
+busy | مشغول، پرمشغله، شلوغ | Sorry, I don't have time. I am very *busy*. | ببخشید، وقت ندارم. سرم خیلی شلوغ است.
+@grammar | سؤال با do و does
+در فارسی فقط لحن را عوض می‌کنیم: «اینجا کار می‌کنی؟»
+در انگلیسی با فعل‌های معمولی یک کلمه‌ی کمکی اول سؤال می‌آید:
+`Do you work here?` یعنی «اینجا کار می‌کنی؟»
+
+برای `he` و `she` و `it` از `does` استفاده کن:
+`Does she work here?` یعنی «او اینجا کار می‌کند؟»
+
+وقتی `does` آمد، فعل دیگر `s` ندارد. `s` فقط یک بار می‌آید!
+اشتباه رایج: `Does she works?` درستش: `Does she work?`
+
+کلمه‌ی پرسشی قبل از `do` می‌آید:
+`Where do you work?` یعنی «کجا کار می‌کنی؟»
+`What do you do?` یعنی «شغلت چیست؟»
+
+منفی هم همین‌طور است:
+`He doesn't work today.` یعنی «او امروز کار نمی‌کند.»
+
+ولی با `am, is, are` هیچ `do` لازم نیست:
+`Are you a designer?` یعنی «طراح هستی؟»
+@drill
+___ you work in an office? | Do | Does | Are | با you و فعل work از Do استفاده می‌کنیم.
+___ Shirin have a job? | Does | Do | Is | شیرین یعنی she، پس Does.
+Does he ___ here? | work | works | working | بعد از does فعل بدون s می‌آید.
+Where ___ your boss live? | does | do | is | رئیس یک نفر است (he یا she)، پس does.
+What do you ___? – I'm a teacher. | do | does | are | سؤال ثابت برای شغل: What do you do?
+___ you a doctor? | Are | Do | Does | اینجا فعل معمولی نیست، پس Are می‌آید.
+My husband ___ work on Friday. | doesn't | don't | isn't | منفی برای he با doesn't است.
+___ they need a new designer? | Do | Does | Are | با they و فعل need از Do استفاده می‌کنیم.
+@scene | What do you do, Mina? | شغلت چیه، مینا؟
+Olivia: Mina, what do you do? What is your job? | مینا، چی‌کاره‌ای؟ شغلت چیه؟
+Mina: I am a designer. But I don't have a job here. | من طراحم. ولی اینجا کار ندارم.
+Olivia: A designer! Do you make clothes? | طراح! لباس درست می‌کنی؟
+Mina: No, I design rooms and offices. | نه، اتاق و دفتر طراحی می‌کنم.
+Olivia: Wait! I know a woman. Her name is Grace. | صبر کن! من یه خانمی رو می‌شناسم. اسمش گریسه.
+Mina: Does she have a company? | شرکت داره؟
+Olivia: Yes, Harbor Studio. It is a small design office. | آره، هاربر استودیو. یه دفتر طراحی کوچیکه.
+Mina: Does she need a new designer? | طراح جدید لازم داره؟
+Olivia: I don't know. She is a very busy boss. But she comes here for coffee! | نمی‌دونم. رئیس خیلی پرمشغله‌ایه. ولی برای قهوه میاد اینجا!
+Mina: Really? When does she come? | جدی؟ کِی میاد؟
+@questions
+مینا چه چیزی طراحی می‌کند؟ | اتاق و دفتر | لباس | کتاب
+هاربر استودیو مال چه کسی است؟ | گریس | اولیویا | جک
+اولیویا چه چیزی را نمی‌داند؟ | این‌که گریس طراح لازم دارد یا نه | این‌که گریس شرکت دارد یا نه | اسم شرکت گریس را
+@culture | The sweet makers of Kermanshah | شیرینی‌پزهای کرمانشاه
+In Kermanshah, some people have a very sweet job. | در کرمانشاه بعضی‌ها شغل خیلی شیرینی دارند.
+They make nan-berenji, a small cookie from rice flour. | آن‌ها نان‌برنجی درست می‌کنند، یک شیرینی کوچک از آرد برنج.
+It is soft and yellow, and it smells wonderful. | نرم و زرد است و بوی فوق‌العاده‌ای دارد.
+When we visit friends, we often bring a box. | وقتی به دیدن دوستان می‌رویم، خیلی وقت‌ها یک جعبه می‌بریم.

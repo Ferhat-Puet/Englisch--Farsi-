@@ -1,0 +1,68 @@
+# Colors and descriptions | رنگ‌ها و توصیف‌ها | 🎨 | daily
+@words
+color | رنگ | My favorite *color* is blue. | رنگ مورد علاقه‌ام آبی است.
+red | قرمز | I like *red* apples. | سیب قرمز دوست دارم.
+blue | آبی | The sky is *blue* today. | امروز آسمان آبی است.
+green | سبز | The mountains of Kermanshah are *green* in spring. | کوه‌های کرمانشاه در بهار سبزند.
+yellow | زرد | Bananas are *yellow*. | موز زرد است.
+black | سیاه، مشکی | I drink *black* coffee without milk. | من قهوه‌ی سیاه بدون شیر می‌خورم.
+white | سفید | Snow is *white*. | برف سفید است.
+brown | قهوه‌ای | Mina has *brown* eyes. | مینا چشم‌های قهوه‌ای دارد.
+big | بزرگ | New York is a very *big* city. | نیویورک شهر خیلی بزرگی است.
+small | کوچک | My room is *small*, but I like it. | اتاقم کوچک است، ولی دوستش دارم.
+old | قدیمی، پیر | Jack has an *old* car from 1970. | جک یک ماشین قدیمی مدل ۱۹۷۰ دارد.
+young | جوان، کم‌سن | Leo is very *young*. He is only ten. | لئو خیلی کم‌سن است. فقط ده سالش است.
+beautiful | زیبا، قشنگ | Shirin is wearing a *beautiful* dress. | شیرین لباس زیبایی پوشیده است.
+dark | تاریک، تیره | I can't see. It is too *dark*. | نمی‌بینم. زیادی تاریک است.
+light | نور، چراغ، روشن | Turn on the *light*, please. | چراغ را روشن کن، لطفاً.
+long | بلند، طولانی | Sara has *long* black hair. | سارا موهای بلند مشکی دارد.
+short | کوتاه، قدکوتاه | February is a *short* month. | فوریه ماه کوتاهی است.
+good | خوب | My grandmother's rice is very *good*. | برنج مادربزرگم خیلی خوب است.
+bad | بد | I am sad. I have *bad* news. | ناراحتم. خبر بدی دارم.
+clean | تمیز، تمیز کردن | The kitchen is *clean* now. | آشپزخانه حالا تمیز است.
+@grammar | صفت قبل از اسم
+در فارسی صفت بعد از اسم می‌آید: «ماشین قرمز»، «شهر بزرگ».
+در انگلیسی برعکس است: اول صفت، بعد اسم.
+`a red car` یعنی «یک ماشین قرمز»
+`a big city` یعنی «یک شهر بزرگ»
+`an old house` یعنی «یک خانه‌ی قدیمی»
+
+اشتباه رایج ما: `a car red`. این ترتیب در انگلیسی غلط است.
+
+صفت هیچ‌وقت `s` نمی‌گیرد، حتی وقتی اسم جمع است:
+`two red cars` یعنی «دو ماشین قرمز»
+
+صفت می‌تواند بعد از `is` و `are` هم بیاید، مثل فارسی:
+`The car is red.` یعنی «ماشین قرمز است.»
+
+برای «خیلی»، کلمه‌ی `very` را قبل از صفت بگذار:
+`a very old man` یعنی «یک مرد خیلی پیر»
+
+با دو صفت، معمولاً اندازه قبل از رنگ می‌آید: `a small blue box`.
+@drill
+Jack has a ___. | red car | car red | reds car | صفت قبل از اسم می‌آید: red car.
+Sara and Shirin are ___ women. | young | youngs | younges | صفت در انگلیسی جمع بسته نمی‌شود.
+This is an ___. | old house | house old | old houses | اول صفت، بعد اسمِ مفرد، چون an داریم.
+I have two ___. | black bags | blacks bags | bags black | فقط اسم s می‌گیرد و صفت اول می‌آید.
+The street is ___. | very dark | dark very | very darks | کلمه‌ی very قبل از صفت می‌آید.
+She has a ___ box. | small blue | blues small | small blues | اندازه قبل از رنگ می‌آید و صفت s ندارد.
+It is a ___. | good book | book good | good books | با a اسم مفرد است و صفت اول می‌آید.
+The apples ___. | are green | green are | is green | اسم جمع با are می‌آید و صفت بعد از فعل است.
+@scene | The woman upstairs | خانم طبقه‌ی بالا
+Mina: Leo, is this Mrs. Finch's cup? It is white and blue. | لئو، این فنجون خانم فینچه؟ سفید و آبیه.
+Leo: Yes! She has beautiful old cups. | آره! اون فنجون‌های قدیمی قشنگی داره.
+Mina: Is she a good neighbor? | همسایه‌ی خوبیه؟
+Leo: I don't know. She has long white hair and a black coat. | نمی‌دونم. موهای سفید بلند و یه پالتوی مشکی داره.
+Mina: Is she very old? | خیلی پیره؟
+Leo: Yes. Look! That is her small window. | آره. ببین! اون پنجره‌ی کوچیکشه.
+Mina: It is dark. Wait... I see a yellow light. | تاریکه. صبر کن... یه نور زرد می‌بینم.
+Leo: And now it is dark again! | و حالا دوباره تاریک شد!
+@questions
+فنجان چه رنگی است؟ | سفید و آبی | قرمز و سبز | مشکی و زرد
+موهای خانم فینچ چطور است؟ | بلند و سفید | کوتاه و سفید | بلند و مشکی
+مینا در پنجره چه می‌بیند؟ | یک نور زرد | یک فنجان قرمز | یک زن جوان
+@culture | The colors of the mountains | رنگ‌های کوهستان
+Near Kermanshah, there are big, beautiful mountains: the Zagros. | نزدیک کرمانشاه کوه‌های بزرگ و زیبایی هست: زاگرس.
+In winter, they are white. | زمستان‌ها سفیدند.
+In spring, they are green, with small red and yellow flowers. | بهارها سبزند، با گل‌های کوچک قرمز و زرد.
+In the evening light, they are brown and gold. | در نور عصر، قهوه‌ای و طلایی‌اند.

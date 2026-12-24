@@ -1,0 +1,75 @@
+# Trust and betrayal | اعتماد و خیانت | 💔 | film
+@words
+betray | خیانت کردن به | Farhad would never *betray* his best friend. | فرهاد هرگز به بهترین دوستش خیانت نمی‌کند.
+betrayal | خیانت | She saw his silence as a *betrayal*. | او سکوتش را خیانت می‌دانست.
+fall for | گولِ چیزی را خوردن، باور کردن | Don't *fall for* his sweet words. | گول حرف‌های شیرینش را نخور.
+deceive | فریب دادن، گول زدن | The seller tried to *deceive* us about the price. | فروشنده سعی کرد سر قیمت ما را گول بزند.
+mislead | گمراه کردن | The photos on the website *mislead* a lot of guests. | عکس‌های سایت خیلی از مهمان‌ها را گمراه می‌کند.
+doubt | شک داشتن، شک | I *doubt* that he will tell us everything. | شک دارم که همه‌چیز را به ما بگوید.
+faith | ایمان، اعتماد قلبی | My sister Sara never lost *faith* in me. | خواهرم سارا هیچ‌وقت ایمانش را به من از دست نداد.
+confront | رودررو شدن با، به رویِ کسی آوردن | I decided to *confront* him about the missing money. | تصمیم گرفتم موضوع پول گم‌شده را به رویش بیاورم.
+cover up | لاپوشانی کردن، پنهان کردن | They tried to *cover up* their mistake. | سعی کردند اشتباهشان را لاپوشانی کنند.
+regret | پشیمان بودن از، حسرت خوردن | I *regret* selling my grandmother's carpet. | از فروختن فرش مادربزرگم پشیمانم.
+behind someone's back | پشت سر کسی | Stop talking about me *behind my back*. | پشت سر من حرف نزن.
+keep your word | سر حرف خود ماندن | Dara promised to come for Nowruz, and he *kept his word*. | دارا قول داده بود برای نوروز بیاید و سر حرفش ماند.
+two-faced | دورو | Be careful with him, he can be very *two-faced*. | مراقبش باش، گاهی خیلی دورو می‌شود.
+trustworthy | قابل اعتماد | We need a *trustworthy* person to look after the house. | به یک آدم قابل اعتماد نیاز داریم که مراقب خانه باشد.
+revenge | انتقام | In the film, she wants *revenge* for her brother's death. | در فیلم، او می‌خواهد انتقام مرگ برادرش را بگیرد.
+come clean | راستش را گفتن، اعتراف کردن | It's time to *come clean* and tell your parents. | وقتش است راستش را بگویی و به پدر و مادرت خبر بدهی.
+turn your back on | پشت کردن به، تنها گذاشتن | Don't *turn your back on* your family. | به خانواده‌ات پشت نکن.
+the whole truth | تمام حقیقت | I don't think you're telling me *the whole truth*. | فکر نمی‌کنم داری تمام حقیقت را به من می‌گویی.
+have nothing to hide | چیزی برای پنهان کردن نداشتن | Look at my phone, I *have nothing to hide*. | گوشی‌ام را ببین، چیزی برای پنهان کردن ندارم.
+hold a grudge | کینه به دل گرفتن | Life is too short to *hold a grudge*. | زندگی کوتاه‌تر از آن است که کینه به دل بگیری.
+@grammar | شرطی نوع سوم: گذشته‌ای که دیگر عوض نمی‌شود
+وقتی درباره‌ی گذشته‌ای حرف می‌زنیم که اتفاق نیفتاده، از این ساختار استفاده می‌کنیم:
+`If + had + p.p.` و در بخش دیگر `would have + p.p.`
+
+`If you had told me, I would have helped.` = اگر به من گفته بودی، کمکت می‌کردم.
+`If I had known, I wouldn't have come.` = اگر می‌دانستم، نمی‌آمدم.
+`We would have stayed if he had asked.` = اگر خواسته بود، می‌ماندیم.
+
+در فارسی «می‌کردم» هم برای حال به کار می‌رود، هم برای گذشته. انگلیسی این دو را جدا می‌کند:
+`If I knew, I would tell you.` = اگر (الان) می‌دانستم، می‌گفتم.
+`If I had known, I would have told you.` = اگر (آن موقع) می‌دانستم، می‌گفتم.
+
+اشتباه رایج فارسی‌زبان‌ها: گذاشتن `would` بعد از `if`.
+نگو `If I would have known`؛ بگو `If I had known`.
+
+در مکالمه هر دو کوتاه می‌شوند: `If I'd known, I would've called.`
+به‌جای `would have` می‌توانی `could have` (می‌توانستم) یا `might have` (شاید) هم بگویی.
+@drill
+If you had told me the truth, I ___ you. | would have forgiven | would forgiven | had forgiven | بخش نتیجه در شرطی نوع سوم: would have + شکل سوم فعل.
+If I ___ about the photo, I would have asked you. | had known | would have known | have known | بعد از if در شرطی نوع سوم had + شکل سوم می‌آید، نه would.
+She wouldn't have cried if he ___ her. | hadn't lied to | wouldn't have lied to | doesn't lie to | بخش if حتی اگر دوم بیاید، باز هم had می‌خواهد.
+If they had kept their word, we ___ the money. | wouldn't have lost | won't have lost | wouldn't had lost | منفیِ بخش نتیجه wouldn't have + شکل سوم است.
+We could have caught the train if we ___ earlier. | had left | would leave | have left | گذشته‌ی اتفاق‌نیفتاده بعد از if با had ساخته می‌شود.
+What would you have done if you ___ in my place? | had been | would be | have been | درباره‌ی گذشته است و بعد از if باید had been بیاید.
+If Dara hadn't come clean, nobody ___ out. | would have found | would have find | had find | بعد از would have شکل سوم فعل لازم است: found.
+I ___ you if my phone hadn't died. | would have called | would have call | will have called | نتیجه‌ی خیالی در گذشته: would have + called.
+@scene | The photo | عکس
+Mina: Is this your father, Jack? Standing next to Eleanor Voss? | این پدرته، جک؟ کنار النور واس ایستاده؟
+Jack: Where did you get that? | این رو از کجا آوردی؟
+Mina: That's not an answer. | این جواب من نیست.
+Jack: Yes. It's him. I've known for a while. | آره. خودشه. مدتیه که می‌دونم.
+Mina: For a while? We searched for her for months, and you hid this behind my back! | مدتیه؟ ما ماه‌ها دنبالش گشتیم و تو پشت سر من این رو پنهان کردی!
+Jack: I didn't mean to mislead you. | نمی‌خواستم گمراهت کنم.
+Mina: But you did. You covered it up, and I fell for it. | ولی کردی. پنهانش کردی و من هم گولش رو خوردم.
+Jack: If I had told you, I would have broken a promise. | اگه بهت می‌گفتم، قولم رو زیر پا می‌ذاشتم.
+Mina: A promise to who? | قول به کی؟
+Jack: To my father. It was the last thing he ever asked me. | به پدرم. آخرین چیزی بود که از من خواست.
+Mina: So you kept your word to him and lied to me. | پس سر قولت به اون موندی و به من دروغ گفتی.
+Jack: I never lied. I just didn't tell you the whole truth. | من هیچ‌وقت دروغ نگفتم. فقط تمام حقیقت رو بهت نگفتم.
+Mina: If you'd had a little faith in me, I would have understood. | اگه یه ذره به من اعتماد داشتی، درکت می‌کردم.
+Jack: Maybe I should come clean about the rest, but I can't. | شاید باید راستِ بقیه‌اش رو هم بگم، ولی نمی‌تونم.
+Mina: The rest? There's more? | بقیه‌اش؟ مگه بازم هست؟
+Jack: I'm sorry, Mina. She made him promise, too. | متأسفم مینا. اون هم از پدرم قول گرفته بود.
+Mina: She? Jack, wait! Is Eleanor still alive? | اون؟ جک، صبر کن! النور هنوز زنده‌ست؟
+@questions
+Why didn't Jack tell Mina about the photo? | He had promised his father to stay silent. | He had never seen the photo before. | He thought the man was a stranger.
+How does Mina feel in this scene? | She feels betrayed. | She feels bored. | She feels proud of Jack.
+What does Jack admit? | He hasn't told her the whole truth. | He sold the photo to Mr. Bennett. | He has a secret sister.
+@culture | The honest side of a carpet | روی راستگوی فرش
+In Iran, people often turn a carpet over before they buy it. | در ایران، مردم خیلی وقت‌ها پیش از خریدن فرش، آن را برمی‌گردانند.
+The front can deceive you, but the back shows you the knots. | روی فرش ممکن است گولت بزند، اما پشتش گره‌ها را نشانت می‌دهد.
+Small, close knots mean a lot of patient work. | گره‌های ریز و نزدیک به هم یعنی کارِ پرحوصله‌ی زیاد.
+I sometimes think people are like that, too: the hidden side tells the whole truth. | گاهی فکر می‌کنم آدم‌ها هم همین‌طورند: طرف پنهانشان تمام حقیقت را می‌گوید.

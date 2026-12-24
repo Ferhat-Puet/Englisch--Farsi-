@@ -1,0 +1,71 @@
+# News and media | خبر و رسانه | 📰 | daily
+@words
+newspaper | روزنامه | My grandfather reads the *newspaper* with his morning tea. | پدربزرگم با چای صبحش روزنامه می‌خواند.
+journalist | روزنامه‌نگار، خبرنگار | The *journalist* asked the actor three questions. | خبرنگار سه سؤال از بازیگر پرسید.
+article | مقاله | Sara wrote an *article* about the bazaar in Kermanshah. | سارا مقاله‌ای درباره‌ی بازار کرمانشاه نوشت.
+headline | تیتر | The *headline* on the front page was very big. | تیتر صفحه‌ی اول خیلی درشت بود.
+publish | منتشر کردن | They *publish* a new magazine every month. | آن‌ها هر ماه یک مجله‌ی جدید منتشر می‌کنند.
+broadcast | پخش کردن (رادیو و تلویزیون) | The game is *broadcast* live on Sunday. | بازی یکشنبه زنده پخش می‌شود.
+report | گزارش، گزارش دادن | The police wrote a *report* about the stolen car. | پلیس گزارشی درباره‌ی ماشین دزدیده‌شده نوشت.
+source | منبع | Where is this photo from? What is your *source*? | این عکس از کجاست؟ منبعت چیست؟
+rumor | شایعه | There is a *rumor* that the boss is leaving. | شایعه شده که رئیس دارد می‌رود.
+fake | جعلی، تقلبی | The painting was *fake*, but nobody knew. | نقاشی تقلبی بود، ولی کسی نمی‌دانست.
+truth | حقیقت | Tell me the *truth*, did you break it? | راستش را بگو، تو شکستی‌اش؟
+event | رویداد، مراسم | The concert was the biggest *event* of the year. | کنسرت بزرگ‌ترین رویداد سال بود.
+local | محلی | We buy fresh bread from the *local* bakery. | ما نان تازه را از نانوایی محل می‌خریم.
+channel | کانال، شبکه | What *channel* is the movie on? | فیلم از کدام شبکه پخش می‌شود؟
+audience | تماشاگران، مخاطبان | The *audience* stood up and clapped. | تماشاگران بلند شدند و دست زدند.
+announce | اعلام کردن | On the radio, they *announce* the exact time of Nowruz. | در رادیو لحظه‌ی دقیق سال تحویل را اعلام می‌کنند.
+according to | طبق، به گفته‌ی | *According to* the radio, it will snow tomorrow. | طبق گفته‌ی رادیو فردا برف می‌بارد.
+public | عمومی، همگانی | This garden is *public*, so anyone can come in. | این باغ عمومی است، پس هر کسی می‌تواند بیاید تو.
+breaking news | خبر فوری | We interrupt this program for *breaking news*. | این برنامه را به علت خبری فوری قطع می‌کنیم.
+spread | پخش شدن، پخش کردن | Bad news *spreads* faster than good news. | خبر بد زودتر از خبر خوب پخش می‌شود.
+@grammar | ساخته می‌شود: مجهول در زمان حال
+وقتی نمی‌دانیم چه کسی کار را می‌کند، یا مهم نیست، جمله را مجهول می‌کنیم: `am / is / are` + شکل سوم فعل.
+در فارسی همین کار را با «شدن» می‌کنیم: «نوشته می‌شود، فروخته می‌شود».
+
+`English is spoken here.` = اینجا انگلیسی صحبت می‌شود.
+`The news is broadcast at eight.` = اخبار ساعت هشت پخش می‌شود.
+`These carpets are made in Iran.` = این فرش‌ها در ایران بافته می‌شوند.
+
+اگر بخواهیم بگوییم چه کسی، `by` می‌آوریم:
+`The articles are written by students.` = مقاله‌ها را دانشجوها می‌نویسند.
+
+منفی و سؤال: `It isn't sold here.` / `Is breakfast included?`
+
+اشتباه رایج: ترجمه‌ی «می‌شود» با `become`: `It becomes made` ❌. درست: `It is made`.
+اشتباه دیگر: جا انداختن `is`: `Coffee grown in Brazil` جمله‌ی کامل نیست. درست: `Coffee is grown in Brazil.`
+
+در خبرها مجهول را زیاد می‌شنوی، چون خودِ خبر مهم‌تر از آدم پشت آن است.
+@drill
+The newspaper ___ every morning. | is printed | is printing | prints by | روزنامه چاپ «می‌شود»: is + شکل سوم.
+These carpets ___ in Iran. | are made | is made | are making | carpets جمع است: are made.
+Kurdish ___ in Kermanshah. | is spoken | is speaking | becomes spoken | «صحبت می‌شود» = is spoken، نه become.
+The show is watched ___ millions of people. | by | from | of | کننده‌ی کار با by می‌آید.
+___ the rooms cleaned every day? | Are | Do | Is | rooms جمع است و سؤال مجهول با Are شروع می‌شود.
+Meat ___ sold in this shop. | isn't | doesn't | aren't | meat مفرد است و مجهول منفی isn't می‌خواهد.
+The articles are ___ by two journalists. | written | wrote | writing | در مجهول شکل سوم لازم است: written.
+Our bread ___ here every night. | is baked | baked is | is baking by | نان پخته «می‌شود»: is baked.
+@scene | Front Page | صفحه‌ی اول
+Olivia: Have you seen the local newspaper? Look at the headline! | روزنامه‌ی محلی را دیده‌ای؟ تیترش را ببین!
+Mina: "Old Street, New Future?" Oh no. | «خیابان قدیمی، آینده‌ی نو؟» وای نه.
+Olivia: According to the article, the houses here are bought one by one. | طبق مقاله، خانه‌های اینجا دانه‌دانه خریده می‌شوند.
+Jack: Who is buying them? | کی دارد می‌خردشان؟
+Olivia: The name isn't given. It only says "a rich developer". | اسمی داده نشده. فقط نوشته «یک سازنده‌ی ثروتمند».
+Jack: Maybe it's only a rumor. Fake stories are published every day. | شاید فقط شایعه است. هر روز خبر جعلی منتشر می‌شود.
+Olivia: The journalist says her source is very good. Is it your Mr. Bennett, Mina? | خبرنگار می‌گوید منبعش خیلی مطمئن است. همان آقای بنتِ توست، مینا؟
+Mina: Me? I... I don't know. Rumors spread fast. | من؟ من... نمی‌دانم. شایعه زود پخش می‌شود.
+Leo: Is the Aurora in the newspaper? | آرورا هم توی روزنامه هست؟
+Olivia: Yes, in one line: "The empty cinema is not used anymore." | آره، یک خط: «از سینمای خالی دیگر استفاده نمی‌شود.»
+Leo: That's not the truth. We use it! | این که حقیقت نیست. ما ازش استفاده می‌کنیم!
+Jack: You're very quiet, Mina. Is something wrong? | خیلی ساکتی، مینا. چیزی شده؟
+Mina: No. I just have to go to work. | نه. فقط باید بروم سر کار.
+@questions
+What does the article say about the houses? | They are bought one by one. | They are painted every year. | They are given to students.
+Whose name is missing in the article? | the developer's | the cinema's | the street's
+What does Mina do at the end? | She hides what she knows. | She tells them everything. | She calls the journalist.
+@culture | News on the Old Road | خبر در راه قدیمی
+Before newspapers, news traveled with people. | قبل از روزنامه، خبر همراه آدم‌ها سفر می‌کرد.
+Near Bisotun there is an old caravanserai, a kind of hotel for travelers and their animals. | نزدیک بیستون کاروان‌سرایی قدیمی هست، یک جور هتل برای مسافرها و چهارپاهایشان.
+Doors and rooms are built around a big yard. | درها و اتاق‌ها دور یک حیاط بزرگ ساخته شده‌اند.
+I like to imagine the evenings there: tea, tired feet, and stories from faraway cities. | دوست دارم شب‌های آنجا را تصور کنم: چای، پاهای خسته و قصه‌هایی از شهرهای دور.

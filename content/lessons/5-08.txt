@@ -1,0 +1,73 @@
+# Politics and society | سیاست و جامعه | 🗳️ | daily
+@words
+democracy | دموکراسی | In a *democracy*, people choose their leaders. | در دموکراسی، مردم رهبرانشان را انتخاب می‌کنند.
+vote | رأی دادن | Dara *votes* in every election. | دارا در هر انتخاباتی رأی می‌دهد.
+citizen | شهروند | Shirin became a *citizen* after five years. | شیرین بعد از پنج سال شهروند شد.
+protest | اعتراض، تظاهرات | Hundreds of students joined the *protest*. | صدها دانشجو به اعتراض پیوستند.
+policy | سیاست، خط‌مشی | The store has a strict *policy* on returns. | فروشگاه برای پس گرفتن جنس سیاست سخت‌گیرانه‌ای دارد.
+corruption | فساد (اداری و مالی) | The film is about *corruption* in a big city. | فیلم درباره‌ی فساد در شهری بزرگ است.
+equality | برابری | My grandmother always believed in *equality*. | مادربزرگم همیشه به برابری اعتقاد داشت.
+poverty | فقر | Shirin's grandfather grew up in *poverty*. | پدربزرگ شیرین در فقر بزرگ شد.
+minority | اقلیت | Only a small *minority* was against the idea. | فقط اقلیت کوچکی با آن فکر مخالف بود.
+majority | اکثریت | The *majority* of the guests chose the kebab. | اکثر مهمان‌ها کباب را انتخاب کردند.
+activist | فعال اجتماعی، کنشگر | A young *activist* spoke about clean water. | یک فعال جوان درباره‌ی آب پاک صحبت کرد.
+human rights | حقوق بشر | The lawyer has worked for *human rights* all her life. | آن وکیل تمام عمرش برای حقوق بشر کار کرده است.
+unemployment | بیکاری | *Unemployment* is high in small towns. | بیکاری در شهرهای کوچک زیاد است.
+immigrant | مهاجر | Many *immigrants* open their own restaurants. | خیلی از مهاجران رستوران خودشان را باز می‌کنند.
+politician | سیاستمدار | The *politician* smiled but didn't answer the question. | سیاستمدار لبخند زد، اما به سؤال جواب نداد.
+parliament | مجلس، پارلمان | The new law has to go through *parliament*. | قانون جدید باید از مجلس بگذرد.
+society | جامعه | Teachers play an important role in *society*. | معلم‌ها نقش مهمی در جامعه دارند.
+justice | عدالت | The family waited ten years for *justice*. | خانواده ده سال منتظر عدالت ماند.
+freedom | آزادی | Having my own car gives me a feeling of *freedom*. | داشتن ماشین خودم به من احساس آزادی می‌دهد.
+allegedly | گویا، بنا به ادعاها | He *allegedly* stole the money, but nobody has proof. | گویا او پول را دزدیده، اما کسی مدرکی ندارد.
+@grammar | «می‌گویند که…»: It is said that…
+در فارسی وقتی گوینده مهم نیست، می‌گوییم «می‌گویند…» یا «گفته می‌شود…». در انگلیسی، مخصوصاً در خبر و متن رسمی، دو ساختار داریم.
+
+۱) `It is said / believed / thought / reported that` + جمله‌ی کامل:
+`It is said that the house is empty.` = می‌گویند خانه خالی است.
+`It was reported that she had left.` = گزارش شد که او رفته است.
+
+۲) شخص یا چیز را اول بیاور و بعد `is said to` + فعل ساده:
+`The house is said to be empty.` = می‌گویند خانه خالی است.
+`He is believed to live abroad.` = گمان می‌رود خارج زندگی می‌کند.
+
+اگر کار پیش از آن اتفاق افتاده، بگو `to have + p.p.`:
+`She is said to have stolen it.` = می‌گویند او آن را دزدیده است.
+
+اشتباه رایج فارسی‌زبان‌ها: قاطی کردن این دو، مثل `He is said that he is rich`. یا `It is said that he is rich` یا `He is said to be rich`.
+در مکالمه‌ی روزمره راحت‌تر است بگویی `They say…` یا `People say…`.
+@drill
+It is ___ that the actress lives abroad. | said | says | saying | ساختار مجهول است: It is said that…
+The old man is said ___ very rich. | to be | that he is | being | بعد از He is said مصدر با to می‌آید.
+___ is believed that the letter is real. | It | He | There | این ساختار همیشه با It شروع می‌شود.
+She is said to have ___ the city in 1990. | left | leave | leaving | بعد از to have شکل سوم فعل می‌آید.
+It was reported ___ two people were hurt. | that | to | what | بعد از It was reported جمله‌ی کامل با that می‌آید.
+Farhad is said ___ a tunnel through the mountain. | to have cut | that he cut | having cut | درباره‌ی کاری در گذشته: is said to have + شکل سوم.
+These gardens ___ thought to be very old. | are | is | do | فاعل جمع است و فعل مجهول are می‌خواهد.
+People ___ that the street is dangerous. | say | are said | says | جمله معلوم است و people جمع حساب می‌شود.
+@scene | The old newspaper | روزنامه‌ی قدیمی
+Olivia: Thanks for coming, everyone. Tonight every citizen of Rosewood Street has a voice. | ممنون که اومدین. امشب هر شهروندِ خیابون رزوود حق حرف زدن داره.
+Leo: Even me? | حتی من؟
+Olivia: You can speak, honey, but you can't vote. | تو می‌تونی حرف بزنی عزیزم، ولی نمی‌تونی رأی بدی.
+Leo: Then this isn't a democracy! I want equality! | پس این دموکراسی نیست! من برابری می‌خوام!
+Olivia: Who wants to join a protest for the Aurora? Hands up. That's the majority! | کی می‌خواد توی اعتراض برای نجات آئورورا شرکت کنه؟ دست‌ها بالا. این شد اکثریت!
+Mrs. Finch: I... I'd rather not vote, dear. | من... ترجیح می‌دم رأی ندم عزیزم.
+Mina: Mrs. Finch? Are you all right? You're very pale. | خانم فینچ؟ حالتون خوبه؟ رنگتون خیلی پریده.
+Mrs. Finch: It's only the heat. Go on, please. | فقط از گرماست. ادامه بدین لطفاً.
+Mina: I found this in the city archive. It's the paper from the day after the premiere. | این رو توی آرشیو شهر پیدا کردم. روزنامه‌ی فردای شب اولین نمایشه.
+Olivia: "Eleanor Voss is believed to have left the country last night." | «گمان می‌رود النور واس دیشب کشور را ترک کرده باشد.»
+Mina: Keep reading. It gets worse. | بقیه‌اش رو بخون. بدتر هم می‌شه.
+Olivia: "She allegedly took all the money from the film with her." She was a thief? | «گویا تمام پول فیلم را هم با خود برده است.» دزد بوده؟
+Mrs. Finch: That is a lie! | این دروغه!
+Leo: Whoa. How do you know, Mrs. Finch? | وای. شما از کجا می‌دونین خانم فینچ؟
+Mrs. Finch: I only mean, people say many things. That isn't justice. Good night. | منظورم اینه که مردم خیلی چیزها می‌گن. این که عدالت نیست. شب به خیر.
+Mina: Did you see her hands, Olivia? She was shaking. | دست‌هاش رو دیدی اولیویا؟ داشت می‌لرزید.
+@questions
+What does the newspaper say about Eleanor? | She allegedly took the film's money. | She died in a car accident. | She became a politician.
+Why is Leo unhappy with the meeting? | He isn't allowed to vote. | He has to go to school. | He wants to go to bed.
+How does Mrs. Finch react to the story? | She says that it is a lie. | She laughs about it. | She falls asleep.
+@culture | Water for everyone | آب برای همه
+Long ago, Iranians learned to bring water from the mountains through underground tunnels. | ایرانی‌ها از خیلی وقت پیش یاد گرفتند آب را با کانال‌های زیرزمینی از کوه بیاورند.
+Such a tunnel is called a qanat. | به چنین کانالی قنات می‌گویند.
+It moves water without any pump, and little is lost in the heat. | قنات آب را بدون هیچ پمپی می‌رساند و کمی از آن در گرما هدر می‌رود.
+Whole villages shared the water, so they had to agree on fair rules. | همه‌ی روستا در آب شریک بودند، پس باید سر قاعده‌های عادلانه به توافق می‌رسیدند.

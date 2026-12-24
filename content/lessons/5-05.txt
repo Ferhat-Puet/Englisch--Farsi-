@@ -1,0 +1,71 @@
+# Health and mind | سلامت و ذهن | 🧠 | daily
+@words
+anxiety | اضطراب | Regular walks help me with my *anxiety*. | پیاده‌روی منظم به اضطرابم کمک می‌کند.
+depression | افسردگی | *Depression* is an illness, not a weakness. | افسردگی بیماری است، نه ضعف.
+therapist | روان‌درمانگر | Sara talks to her *therapist* every Tuesday. | سارا هر سه‌شنبه با روان‌درمانگرش حرف می‌زند.
+mental health | سلامت روان | Good sleep is important for your *mental health*. | خواب خوب برای سلامت روان مهم است.
+cope with | کنار آمدن با، از پسِ چیزی برآمدن | How do you *cope with* so much stress? | چطور با این‌همه استرس کنار می‌آیی؟
+meditate | مدیتیشن کردن | He *meditates* for ten minutes every morning. | او هر روز صبح ده دقیقه مدیتیشن می‌کند.
+overthink | زیادی فکر کردن به | You *overthink* every little message he sends. | تو به هر پیام کوچکش زیادی فکر می‌کنی.
+panic attack | حمله‌ی پانیک، حمله‌ی اضطرابی | She had a *panic attack* on the plane. | در هواپیما دچار حمله‌ی پانیک شد.
+heal | خوب شدن، التیام یافتن | A broken heart needs time to *heal*. | دل شکسته برای خوب شدن زمان لازم دارد.
+self-esteem | عزت‌نفس | Kind teachers build children's *self-esteem*. | معلم‌های مهربان عزت‌نفس بچه‌ها را بالا می‌برند.
+restless | بی‌قرار، ناآرام | The children get *restless* on long car trips. | بچه‌ها در سفرهای طولانی با ماشین بی‌قرار می‌شوند.
+clear your head | فکر خود را آزاد کردن | Farhad walks in the mountains to *clear his head*. | فرهاد در کوه قدم می‌زند تا فکرش را آزاد کند.
+unwind | آرام گرفتن، خستگی در کردن | A glass of tea helps me *unwind* after work. | یک استکان چای کمکم می‌کند بعد از کار خستگی در کنم.
+insomnia | بی‌خوابی | Because of my *insomnia*, I was awake until four. | به خاطر بی‌خوابی تا ساعت چهار بیدار بودم.
+refreshed | سرحال، تازه‌نفس | I woke up *refreshed* after a long sleep. | بعد از یک خواب طولانی سرحال بیدار شدم.
+well-being | سلامتی و حال خوب | The company cares about the *well-being* of its workers. | شرکت به سلامتی و حال خوب کارکنانش اهمیت می‌دهد.
+immune system | سیستم ایمنی بدن | Too much stress is bad for your *immune system*. | استرس زیاد برای سیستم ایمنی بدنت بد است.
+set boundaries | حد و مرز گذاشتن | You have to *set boundaries* with your boss. | باید با رئیست حد و مرز بگذاری.
+take a deep breath | نفس عمیق کشیدن | *Take a deep breath* and tell me what happened. | نفس عمیق بکش و بگو چه شده.
+bottle up | تو خود ریختن | Don't *bottle up* your feelings for years. | احساساتت را سال‌ها در خودت نریز.
+@grammar | فعل ‎-ing‎ به‌عنوان فاعل جمله
+در فارسی مصدر را به‌راحتی فاعل می‌کنیم: «دویدن خوب است». انگلیسی برای این کار از شکل `-ing` استفاده می‌کند:
+
+`Running is good for you.` = دویدن برایت خوب است.
+`Sleeping well helps a lot.` = خوب خوابیدن خیلی کمک می‌کند.
+`Talking to friends makes me happy.` = حرف زدن با دوستان خوشحالم می‌کند.
+
+سه نکته‌ی مهم:
+۱) فعل ساده را اول جمله نگذار. نگو `Run is good`؛ بگو `Running is good`.
+۲) چنین فاعلی مفرد است، حتی اگر اسم جمعی کنار فعل باشد:
+`Drinking eight glasses of water is healthy.` = نوشیدن هشت لیوان آب سالم است. (نه `are`)
+۳) برای منفی کردن، `not` را جلوی فعل بگذار:
+`Not sleeping makes me angry.` = نخوابیدن عصبی‌ام می‌کند.
+
+بعد از حرف اضافه هم همین شکل می‌آید: `I relax by cooking.` = با آشپزی آرام می‌شوم.
+@drill
+___ is good for your heart. | Swimming | Swim | Swims | فاعل جمله باید شکل ‎-ing‎ باشد.
+Eating too many sweets ___ bad for your teeth. | is | are | were | فاعل کل کارِ eating است و مفرد؛ sweets گولت نزند.
+___ enough makes me nervous. | Not sleeping | Don't sleeping | No sleep | منفیِ این ساختار not + فعلِ ‎-ing‎ است.
+___ to a therapist helped her a lot. | Talking | Talked | Talk | «حرف زدن» به‌عنوان فاعل می‌شود Talking.
+She unwinds by ___ in the garden. | working | work | to work | بعد از حرف اضافه‌ی by شکل ‎-ing‎ می‌آید.
+Drinking tea with my mother ___ me feel better. | makes | make | making | فاعل مفرد است، پس فعل ‎-s‎ می‌گیرد.
+Is ___ alone difficult for you? | living | live | lives | در سؤال هم فاعل همان شکل ‎-ing‎ است.
+___ your phone in bed is a bad habit. | Using | Use | Used | «استفاده کردن» فاعل است: Using.
+@scene | Tea at midnight | چای نیمه‌شب
+Mrs. Finch: You're still awake, dear? I saw your light. | هنوز بیداری عزیزم؟ چراغت رو دیدم.
+Mina: Lying in bed makes it worse. I'm restless, and I can't stop overthinking. | دراز کشیدن توی تخت بدترش می‌کنه. بی‌قرارم و نمی‌تونم فکر نکنم.
+Mrs. Finch: Insomnia is an old friend of mine. Come upstairs, I've made tea. | بی‌خوابی دوست قدیمیِ منه. بیا بالا، چای درست کردم.
+Mina: Thank you. How do you cope with it? | ممنون. شما چطور باهاش کنار میاین؟
+Mrs. Finch: Drinking tea helps. So does telling somebody the truth. | چای خوردن کمک می‌کنه. راستش رو به یکی گفتن هم همین‌طور.
+Mina: Jack is gone, and I said terrible things to him. | جک رفته، و من حرف‌های بدی بهش زدم.
+Mrs. Finch: Take a deep breath. Bottling things up never healed anyone. | نفس عمیق بکش. تو خود ریختن هیچ‌کس رو خوب نکرده.
+Mina: And I have to give Mr. Bennett an answer tomorrow. I nearly had a panic attack today. | تازه فردا باید به آقای بنت جواب بدم. امروز نزدیک بود دچار حمله‌ی پانیک بشم.
+Mrs. Finch: What does your heart say? | دلت چی می‌گه؟
+Mina: Saying yes feels wrong. Saying no feels dangerous. | قبول کردنش حس بدی داره. رد کردنش خطرناک به نظر میاد.
+Mrs. Finch: Then ask him for more time. Setting boundaries isn't a crime. | پس ازش وقت بیشتری بخواه. حد و مرز گذاشتن که جرم نیست.
+Mina: You always put me in a better mood. What's that song you're humming? | شما همیشه حالم رو بهتر می‌کنین. اون آهنگی که زیر لب می‌خونین چیه؟
+Mrs. Finch: Was I humming? Oh, it's nothing. Something from a long time ago. | داشتم زمزمه می‌کردم؟ آه، چیزی نیست. مال خیلی وقت پیشه.
+Mina: It's strange. It sounds like the tanbur music from my home town. | عجیبه. شبیه موسیقیِ تنبور شهر خودمونه.
+Narrator: Only in bed does Mina understand. It was the end of the song from "The Last Light", and the end is on the missing reel. | مینا تازه توی تخت می‌فهمد. این پایانِ آهنگ فیلم «آخرین نور» بود، و پایان آهنگ در حلقه‌ی گم‌شده است.
+@questions
+Why does Mina go upstairs? | She can't sleep, and Mrs. Finch invites her for tea. | She hears a loud noise. | She wants to borrow some sugar.
+What does Mrs. Finch tell Mina to do about Mr. Bennett? | ask for more time | say yes at once | send him a letter from a lawyer
+What is strange about the song? | It is the end of the song, from the missing reel. | It is on the radio every day. | It comes from Jack's shop.
+@culture | The sound of the tanbur | صدای تنبور
+The tanbur is an old instrument with a long neck and a warm, quiet sound. | تنبور سازی قدیمی است با دسته‌ی بلند و صدایی گرم و آرام.
+It has a special place in the music of Kermanshah. | این ساز در موسیقی کرمانشاه جایگاه ویژه‌ای دارد.
+Players use their fingers, not a small piece of plastic or metal. | نوازنده‌ها با انگشت می‌نوازند، نه با مضراب.
+After a hard day, listening to it helps me unwind. | بعد از یک روز سخت، گوش دادن به آن آرامم می‌کند.

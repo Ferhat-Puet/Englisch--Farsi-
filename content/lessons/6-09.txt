@@ -1,0 +1,68 @@
+# Detectives | کارآگاه‌ها | 🕵️ | film
+@words
+stakeout | کشیک مخفیانه، زیر نظر گرفتن | They drank cold coffee during the long *stakeout*. | در مدت کشیک مخفیانه‌ی طولانی قهوه‌ی سرد خوردند.
+undercover | مخفی، با هویت جعلی | She worked *undercover* in the gang for a year. | او یک سال با هویت جعلی در آن باند کار کرد.
+interrogate | بازجویی کردن | Two officers *interrogated* him all night long. | دو مأمور تمام شب از او بازجویی کردند.
+search warrant | حکم تفتیش | You can't come in without a *search warrant*. | بدون حکم تفتیش نمی‌توانید وارد شوید.
+tip-off | خبر محرمانه، سرنخی که لو می‌دهند | The police found the money after an anonymous *tip-off*. | پلیس بعد از یک خبر محرمانه‌ی ناشناس پول را پیدا کرد.
+cold case | پرونده‌ی حل‌نشده‌ی قدیمی | A new clue reopened the twenty-year-old *cold case*. | سرنخی تازه پرونده‌ی راکد بیست‌ساله را دوباره باز کرد.
+badge | نشان پلیس | He showed his *badge* and asked us some questions. | نشان پلیسش را نشان داد و چند سؤال از ما پرسید.
+precinct | کلانتری، حوزه‌ی پلیس | They took the thief to the *precinct*. | دزد را به کلانتری بردند.
+homicide | قتل | He has worked in *homicide* for fifteen years. | او پانزده سال است در بخش قتل کار می‌کند.
+perpetrator | عامل جرم، مجرم | The *perpetrator* escaped through the back door. | عامل جرم از در پشتی فرار کرد.
+handcuffs | دستبند پلیس | They led him out of the bank in *handcuffs*. | او را با دستبند از بانک بیرون بردند.
+person of interest | فرد مورد توجه پلیس، مظنون احتمالی | You're not a suspect, just a *person of interest*. | تو مظنون نیستی، فقط فردی هستی که پلیس می‌خواهد با او حرف بزند.
+case closed | پرونده بسته شد، ماجرا تمام | He confessed this morning. *Case closed*. | امروز صبح اعتراف کرد. پرونده بسته شد.
+on the loose | فراری، آزادانه در گشت‌وگذار | A dangerous man is *on the loose* in the city. | مردی خطرناک در شهر فراری است.
+forensics | پزشکی قانونی، تیم بررسی علمی جرم | *Forensics* found a single hair on the coat. | تیم بررسی صحنه‌ی جرم تنها یک تار مو روی پالتو پیدا کرد.
+mugshot | عکس پلیسی از بازداشتی | He's actually smiling in his *mugshot*. | جالب این‌که در عکس بازداشتش دارد لبخند می‌زند.
+accomplice | همدست | He couldn't do it alone; he had an *accomplice*. | تنهایی نمی‌توانست؛ همدست داشت.
+getaway car | ماشین فرار | The *getaway car* was found near the airport. | ماشین فرار نزدیک فرودگاه پیدا شد.
+informant | خبرچین، منبع پلیس | Our *informant* says the deal is happening tonight. | خبرچین ما می‌گوید معامله امشب انجام می‌شود.
+read someone their rights | حقوق متهم را به او گفتن | The officer cuffed him and *read him his rights*. | مأمور به او دستبند زد و حقوقش را برایش خواند.
+@grammar | حذف کلمه‌ها: `Seen him?`
+در فارسی فاعل را راحت حذف می‌کنیم: «دیدیش؟» چون شناسه‌ی فعل همه‌چیز را می‌گوید.
+انگلیسیِ معمولی فاعل می‌خواهد، ولی در گفت‌وگوی سریع و فیلم پلیسی، اول جمله حذف می‌شود:
+`Have you seen him?` ← `Seen him?` (دیدیش؟)
+`Do you want some coffee?` ← `Want some coffee?` (قهوه می‌خوای؟)
+`Are you coming?` ← `Coming?` (میای؟)
+`I don't know.` ← `Don't know.` (نمی‌دونم.)
+`It looks like rain.` ← `Looks like rain.` (انگار بارون میاد.)
+قانون: فقط اولِ جمله حذف می‌شود (فعل کمکی و ضمیر). شکل فعل اصلی همان می‌ماند، پس `See him?` با `Seen him?` فرق دارد: `Seen him?` از `Have you seen…` می‌آید.
+اشتباه رایج: حذف فاعل در وسط متن رسمی یا جمله‌ی کامل، مثل `Yesterday went to Tehran` ✗. در نوشتن و ایمیل همیشه فاعل بگذار: `Yesterday I went to Tehran.` ✓
+@drill
+"Seen Farhad?" is short for "___ you seen Farhad?" | Have | Do | Are | `seen` شکل سوم فعل است، پس `have` حذف شده.
+"Want some tea?" is short for "___ you want some tea?" | Do | Are | Have | با فعل ساده‌ی `want` کلمه‌ی `do` حذف می‌شود.
+"Going somewhere?" is short for "___ you going somewhere?" | Are | Do | Have | با فعل `-ing` کلمه‌ی `are` حذف شده است.
+Ever ___ this man before? | seen | saw | seeing | یعنی `Have you ever seen…`؛ شکل سوم لازم است.
+"___ like trouble." (It looks like trouble.) | Looks | Look | Looking | `It` حذف می‌شود، ولی `s` سوم‌شخص می‌ماند.
+"Find anything?" is short for "___ you find anything?" | Did | Are | Have | `find` فعل ساده است؛ با `have` باید `found` می‌آمد.
+(in a report) At noon ___ to the bank. | I went | went | going | در متن رسمی فاعل حذف نمی‌شود.
+Need ___ hand? (Do you need a hand?) | a | one the | an | فقط اول جمله حذف می‌شود؛ `a` سر جایش می‌ماند.
+@scene | The Cookie Box | جعبه‌ی کلوچه
+Ross: Detective Ross, Tenth Precinct. This the apartment? | کارآگاه راس، کلانتری دهم. آپارتمان اینه؟
+Mina: Yes. Second floor, next to the tea. That's where the box was. | بله. طبقه‌ی دوم، کنار چای‌ها. جعبه اون‌جا بود.
+Ross: Door's not broken. Windows closed. Anybody else got a key? | در نشکسته. پنجره‌ها بسته‌ست. کس دیگه‌ای کلید داره؟
+Jack: Me. I fix her radio. | من. رادیوش رو تعمیر می‌کنم.
+Leo: Aha! Here's my badge. You're a person of interest, Jack. Where were you last night? | آها! این هم نشان پلیسم. تو مظنون احتمالی هستی، جک. دیشب کجا بودی؟
+Jack: With you, Leo. Eating pizza. | با تو، لئو. داشتیم پیتزا می‌خوردیم.
+Leo: Hmm. Then I'm your accomplice, and the perpetrator is still on the loose. | هوم. پس من همدستتم و مجرم اصلی هنوز فراریه.
+Ross: Kid's good. Seen any strangers in the building, son? | این بچه کارش درسته. غریبه‌ای توی ساختمون ندیدی، پسرم؟
+Leo: Yeah. A man in a gray suit. Said he was checking the gas. | چرا. یه مرد با کت‌وشلوار خاکستری. گفت داره گاز رو بررسی می‌کنه.
+Olivia: Nobody checks the gas in a suit. | هیچ‌کس با کت‌وشلوار گاز رو بررسی نمی‌کنه.
+Mina: Wait. Gray suit? The man who brought the lawyer's letter wore a gray suit. | صبر کنید. کت‌وشلوار خاکستری؟ مردی که نامه‌ی وکیل رو آورد هم کت‌وشلوار خاکستری داشت.
+Ross: Interesting. Find anything on the floor? | جالبه. روی زمین چیزی پیدا کردید؟
+Jack: Just this. A silver button with a letter on it. C. | فقط این. یه دکمه‌ی نقره‌ای با یه حرف روش. C.
+Leo: C for Crane! Get the handcuffs! Case closed! | سی مثل کرین! دستبند رو بیارید! پرونده بسته شد!
+Ross: Easy, partner. A button won't get me a search warrant. | آروم، همکار. با یه دکمه به من حکم تفتیش نمی‌دن.
+Mina: But who told Crane about the reel? Only five people knew. | ولی کی به کرین درباره‌ی حلقه گفته؟ فقط پنج نفر خبر داشتن.
+Ross: Then somebody talked. Start with the people you work with. | پس یکی حرف زده. از همکارهات شروع کن.
+@questions
+What did the stranger say he was doing? | Checking the gas | Delivering a letter | Repairing the radio
+What did Jack find? | A silver button | A business card | A key
+Why can't the detective search Crane's place yet? | A button is not enough proof | He lost his badge | Crane has left the city
+@culture | The code on the mountain | رمز روی کوه
+For a long time, nobody could read cuneiform, the ancient writing of Iran and Mesopotamia. | مدت‌ها هیچ‌کس نمی‌توانست خط میخی، نوشته‌ی باستانی ایران و میان‌رودان، را بخواند.
+Bisotun became one of the great clues, because the same text stood there in three languages. | بیستون یکی از سرنخ‌های بزرگ شد، چون همان متن آن‌جا به سه زبان نوشته شده بود.
+Scholars worked out the Old Persian version first and used it to understand the others. | پژوهشگران اول نسخه‌ی فارسی باستان را رمزگشایی کردند و با کمک آن نسخه‌های دیگر را فهمیدند.
+Sometimes I tell friends that my home town helped solve a very cold case. | گاهی به دوستانم می‌گویم زادگاهم به حل یک پرونده‌ی خیلی قدیمی کمک کرده است.

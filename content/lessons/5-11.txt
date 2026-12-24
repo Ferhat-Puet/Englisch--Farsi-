@@ -1,0 +1,74 @@
+# Home and architecture | خانه و معماری | 🏛️ | work
+@words
+architect | معمار | The *architect* drew a house full of light. | معمار خانه‌ای پر از نور کشید.
+renovate | بازسازی کردن | They *renovated* the old bathroom last summer. | تابستان گذشته حمام قدیمی را بازسازی کردند.
+foundation | پی، فونداسیون | The *foundation* of the house is still strong. | پی خانه هنوز محکم است.
+beam | تیر (سقف) | A thick wooden *beam* holds up the roof. | یک تیر چوبی کلفت سقف را نگه می‌دارد.
+blueprint | نقشه‌ی فنی ساختمان | According to the *blueprint*, there is a door here. | طبق نقشه، اینجا دری هست.
+insulation | عایق‌بندی، عایق | Without good *insulation*, the rooms are freezing in winter. | بدون عایق خوب، اتاق‌ها زمستان یخ می‌زنند.
+tile | کاشی | One blue *tile* in the kitchen is broken. | یک کاشی آبی آشپزخانه شکسته است.
+brick | آجر | My grandfather's house in Kermanshah was made of *brick*. | خانه‌ی پدربزرگم در کرمانشاه از آجر بود.
+concrete | بتن | The floor is just cold, gray *concrete*. | کف فقط بتن سرد و خاکستری است.
+wiring | سیم‌کشی | Old *wiring* can start a fire. | سیم‌کشی قدیمی می‌تواند باعث آتش‌سوزی شود.
+plumbing | لوله‌کشی | There's no water because of a problem with the *plumbing*. | به خاطر مشکل لوله‌کشی آب نداریم.
+staircase | راه‌پله | A wide *staircase* leads up to the bedrooms. | راه‌پله‌ی پهنی به اتاق‌خواب‌ها می‌رسد.
+roomy | جادار، دلباز | The kitchen is *roomy* enough for a big family lunch. | آشپزخانه برای یک ناهار خانوادگی بزرگ به‌اندازه‌ی کافی جادار است.
+demolish | تخریب کردن، کوبیدن | The city wants to *demolish* the old station. | شهرداری می‌خواهد ایستگاه قدیمی را بکوبد.
+restore | مرمت کردن، به حال اول برگرداندن | Shirin *restores* old doors and windows. | شیرین در و پنجره‌های قدیمی را مرمت می‌کند.
+permit | مجوز، پروانه | You need a *permit* to build a second floor. | برای ساختن طبقه‌ی دوم مجوز لازم داری.
+contractor | پیمانکار | The *contractor* promised to finish before Nowruz. | پیمانکار قول داد پیش از نوروز کار را تمام کند.
+layout | چیدمان، نقشه‌ی داخلی | I like the *layout* of this apartment. | از نقشه‌ی این آپارتمان خوشم می‌آید.
+structure | سازه، ساختار | The *structure* is safe, but the paint is old. | سازه ایمن است، اما رنگش کهنه است.
+column | ستون | We hung lights around every *column* in the hall. | دور هر ستون تالار چراغ آویزان کردیم.
+@grammar | کاری را به کسی سپردن: have something done
+در فارسی می‌گوییم «موهایم را کوتاه کردم»، حتی وقتی آرایشگر این کار را کرده. انگلیسی فرق می‌گذارد:
+
+`I cut my hair.` = خودم موهایم را کوتاه کردم.
+`I had my hair cut.` = دادم موهایم را کوتاه کنند.
+
+ساختار: `have + چیز + p.p.`
+`We're having the roof repaired.` = داریم می‌دهیم سقف را تعمیر کنند.
+`You should have the wiring checked.` = باید بدهی سیم‌کشی را بررسی کنند.
+`Did you have the walls painted?` = دادید دیوارها را رنگ کنند؟
+
+ترتیب خیلی مهم است: اول چیز، بعد شکل سوم فعل. اگر جابه‌جا کنی، معنی عوض می‌شود:
+`I had repaired the car.` = ماشین را (خودم) تعمیر کرده بودم.
+`I had the car repaired.` = ماشین را دادم تعمیر کردند.
+
+در مکالمه `get` هم به همین معناست: `I got my phone fixed.`
+
+اگر بخواهی بگویی چه کسی، فعل ساده می‌آید: `I had the plumber fix it.` = به لوله‌کش گفتم درستش کند.
+@drill
+I can't paint the house myself, so I'm having it ___. | painted | paint | painting | ساختار have + چیز + شکل سوم فعل است.
+She had her hair ___ before the wedding. | cut | cutting | to cut | شکل سوم cut خود cut است؛ آرایشگر این کار را کرده.
+You should ___ the wiring checked. | have | having | had | بعد از should فعل ساده می‌آید: have.
+We need to have a new heater ___. | installed | install | installing | نصب را کس دیگری انجام می‌دهد: have + چیز + p.p.
+Did you ___ your carpet cleaned for Nowruz? | have | had | having | بعد از Did فعل ساده می‌آید.
+Farhad got his car ___ last week. | repaired | repair | repairing | get هم مثل have با شکل سوم می‌آید.
+I had the contractor ___ the door. | fix | fixed | to fix | وقتی انجام‌دهنده (contractor) گفته شود، بعدش فعل ساده می‌آید.
+They're having ___ this month. | the roof repaired | repaired the roof | repair the roof | اول چیز (the roof)، بعد شکل سوم فعل.
+@scene | Behind the wall | پشت دیوار
+Grace: I've had the original blueprints copied. Look at this layout! | دادم از نقشه‌های اصلی کپی بگیرن. این چیدمان رو ببین!
+Mina: It's beautiful. And so roomy. | خیلی قشنگه. چقدر هم جادار.
+Grace: This is Ray, the best contractor I know. Ray, tell her. | این رِیه، بهترین پیمانکاری که می‌شناسم. رِی، بهش بگو.
+Ray: The foundation's solid. Good brick, strong beams. They don't build them like this now. | پی‌اش محکمه. آجر خوب، تیرهای قوی. دیگه این‌جوری نمی‌سازن.
+Mina: So nobody has to demolish it? | پس لازم نیست کسی خرابش کنه؟
+Ray: Demolish it? You'd have to be crazy. But have the plumbing replaced. | خرابش کنه؟ باید دیوونه باشی. ولی بدین لوله‌کشی رو عوض کنن.
+Grace: And the wiring? | سیم‌کشی چی؟
+Ray: That's the strange part. Somebody had extra wiring installed. It goes out into the street. | قسمت عجیبش همینه. یکی داده سیم‌کشی اضافه نصب کردن. می‌ره بیرون، توی خیابون.
+Mina: To the street lamps? | به چراغ‌های خیابون؟
+Ray: Looks like it. When the cinema went dark, I guess the lamps did, too. | این‌طور به نظر میاد. وقتی سینما خاموش شده، گمونم چراغ‌ها هم خاموش شدن.
+Mina: Thirty years of darkness... and it all starts here. | سی سال تاریکی... و همه‌اش از اینجا شروع می‌شه.
+Ray: One more thing. According to the blueprint, this staircase goes up to a small room. | یه چیز دیگه. طبق نقشه، این راه‌پله به یه اتاق کوچیک می‌رسه.
+Grace: But there's only a wall. | ولی اینجا فقط یه دیواره.
+Ray: A newer wall. Someone had that room closed. | یه دیوار جدیدتر. یکی داده اون اتاق رو ببندن.
+Mina: Someone who didn't want us to see what's inside. | یکی که نمی‌خواسته ببینیم توش چیه.
+@questions
+What does Ray say about the building? | It is strong and shouldn't be demolished. | It will fall down soon. | It has no foundation.
+What is strange about the wiring? | It goes out to the street. | It is completely new. | It runs into Mina's kitchen.
+What is behind the newer wall? | a small room | a second cinema | a garden
+@culture | A house that looks inside | خانه‌ای که رو به درون دارد
+Many traditional Iranian houses are built around a courtyard. | خیلی از خانه‌های سنتی ایرانی دور یک حیاط ساخته شده‌اند.
+From the street you only see a plain wall and a door. | از کوچه فقط دیواری ساده و یک در می‌بینی.
+Inside, there is often a small pool, a few trees and colored glass windows. | داخلش بیشتر وقت‌ها حوض کوچکی هست، با چند درخت و پنجره‌هایی با شیشه‌ی رنگی.
+As someone who works with interiors, I love that the beauty is a surprise. | من که کارم طراحی داخلی است، عاشق این هستم که زیبایی‌اش غافلگیرت می‌کند.

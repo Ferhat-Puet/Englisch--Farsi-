@@ -1,0 +1,70 @@
+# On the phone | پای تلفن | 📞 | work
+@words
+call | زنگ زدن، تماس | I *call* my mother in Kermanshah every Sunday. | هر یکشنبه به مادرم در کرمانشاه زنگ می‌زنم.
+answer | جواب دادن، جواب | The phone is ringing. Can you *answer* it? | تلفن زنگ می‌خورد. می‌شود جواب بدهی؟
+number | شماره، عدد | What is your phone *number*? | شماره تلفنت چند است؟
+message | پیام | She isn't here. Can I take a *message*? | او اینجا نیست. می‌خواهید پیام بگذارید؟
+hold on | گوشی دستت باشد، صبر کن | *Hold on*, please. I need a pen. | گوشی دستتان باشد، لطفاً. خودکار لازم دارم.
+call back | دوباره زنگ زدن، جواب تماس را دادن | I am busy now. Can I *call back* at five? | الان کار دارم. می‌شود ساعت پنج زنگ بزنم؟
+ring | زنگ خوردن، زنگ زدن | My phone always *rings* at dinner. | تلفنم همیشه موقع شام زنگ می‌خورد.
+hang up | قطع کردن (تلفن) | Please don't *hang up*! Listen to me. | لطفاً قطع نکن! به من گوش بده.
+repeat | تکرار کردن | Could you *repeat* that, please? | می‌شود لطفاً تکرارش کنید؟
+slowly | آهسته، آرام | My grandfather walks very *slowly*. | پدربزرگم خیلی آهسته راه می‌رود.
+spell | هجی کردن | Can you *spell* your name? – S-A-R-A. | می‌شود اسمتان را هجی کنید؟ – S-A-R-A.
+again | دوباره | I don't understand. Say it *again*, please. | متوجه نمی‌شوم. دوباره بگو، لطفاً.
+who's calling | شما؟ (پشت تلفن) | Good morning, Harbor Studio. *Who's calling*, please? | صبح بخیر، هاربر استودیو. ببخشید، شما؟
+wrong number | شماره‌ی اشتباه | There is no Peter here. You have the *wrong number*. | اینجا پیتر نداریم. اشتباه گرفته‌اید.
+I'd like | می‌خواستم، مایلم | *I'd like* a coffee, please. | یک قهوه می‌خواستم، لطفاً.
+talk | حرف زدن، گفت‌وگو کردن | Shirin and her sister *talk* for hours. | شیرین و خواهرش ساعت‌ها حرف می‌زنند.
+listen | گوش دادن | I *listen* to Persian music in the car. | در ماشین به موسیقی ایرانی گوش می‌دهم.
+hear | شنیدن | Hello? I can't *hear* you! | الو؟ صدایت را نمی‌شنوم!
+later | بعداً | I don't have time now. Can we do it *later*? | الان وقت ندارم. می‌شود بعداً انجامش بدهیم؟
+address | آدرس، نشانی | My *address* is 12 Rosewood Street. | آدرسم خیابان رزوود، پلاک ۱۲ است.
+@grammar | خواستنِ مؤدبانه: I'd like …
+پای تلفن و سر کار، `I want` کمی تند به گوش می‌رسد. به‌جایش بگو `I'd like` که کوتاهِ `I would like` است.
+
+با اسم:
+`I'd like a coffee.` یعنی «یک قهوه می‌خواستم.»
+
+با فعل، کلمه‌ی `to` لازم است:
+`I'd like to speak to Grace.` یعنی «می‌خواستم با گریس صحبت کنم.»
+اشتباه رایج ما: `I'd like speak to Grace.` کلمه‌ی `to` را جا نینداز.
+
+مواظب این دو باش:
+`I like tea.` یعنی «چای دوست دارم.» (همیشه)
+`I'd like tea.` یعنی «چای می‌خواهم.» (الان)
+
+سؤال:
+`Would you like to wait?` یعنی «می‌خواهید صبر کنید؟»
+
+پای تلفن خودت را با `This is` معرفی کن:
+`Hello, this is Mina.` یعنی «سلام، مینا هستم.»
+@drill
+I'd like ___ to Grace, please. | to speak | speak | speaking | بعد از I'd like فعل با to می‌آید.
+I'd ___ a tea, please. | like | likes | liking | بعد از would فعل ساده می‌آید: I'd like.
+Hello, ___ is Farhad. I'm calling about the job. | this | he | there | پای تلفن خودمان را با This is معرفی می‌کنیم.
+___ you like to wait? | Would | Are | Is | پیشنهاد مؤدبانه با Would you like است.
+I'd like ___, please. | a coffee | to coffee | coffees a | بعد از I'd like اسم مستقیم می‌آید، بدون to.
+My sister ___ tea. She drinks it every day. | likes | like | is like | علاقه‌ی همیشگی با like گفته می‌شود و با she حرف s می‌گیرد.
+She'd like ___ you later. | to call | call | calls | بعد از would like همیشه to با فعل ساده می‌آید.
+Would you like ___ a message? | to leave | leave | leaving | بعد از would you like فعل با to می‌آید.
+@scene | The big call | تماس مهم
+Tom: Harbor Studio, good morning. Who's calling, please? | هاربر استودیو، صبح بخیر. ببخشید، شما؟
+Mina: Good morning. This is Mina. I'd like to speak to Grace, please. | صبح بخیر. مینا هستم. می‌خواستم با گریس صحبت کنم، لطفاً.
+Tom: She is in a meeting. Would you like to call back later? | توی جلسه‌ست. می‌خواید بعداً دوباره زنگ بزنید؟
+Mina: Sorry, could you repeat that slowly? | ببخشید، می‌شه آهسته تکرار کنید؟
+Tom: Of course. Would you like... Oh, hold on! Here is Grace. | حتماً. می‌خواید... آه، گوشی دستتون باشه! گریس اومد.
+Grace: Mina! The woman with the lamp! I'd like to see your work. | مینا! خانمِ چراغ! می‌خوام کارهات رو ببینم.
+Mina: Really? Thank you! | واقعاً؟ ممنون!
+Grace: Can you come to an interview on Monday at ten? The address is on my card. | می‌تونی دوشنبه ساعت ده برای مصاحبه بیای؟ آدرس روی کارتمه.
+Mina: Yes, I can! | بله، می‌تونم!
+Grace: Good. And Mina, bring me one idea: how do you make a dark street beautiful? | خوبه. و مینا، یه ایده برام بیار: چطور یه خیابون تاریک رو قشنگ می‌کنی؟
+@questions
+مینا می‌خواهد با چه کسی صحبت کند؟ | گریس | تام | اولیویا
+مصاحبه چه زمانی است؟ | دوشنبه ساعت ده | جمعه ساعت ده | دوشنبه ساعت دو
+گریس می‌خواهد مینا چه چیزی بیاورد؟ | یک ایده برای خیابانی تاریک | یک کلید قدیمی | چراغ کافه را
+@culture | The long goodbye | خداحافظی طولانی
+On the phone, Iranians don't hang up fast. | ایرانی‌ها پای تلفن زود قطع نمی‌کنند.
+First, we ask about the mother, the father and the children. | اول حال مادر و پدر و بچه‌ها را می‌پرسیم.
+Then we say goodbye, but we talk again! | بعد خداحافظی می‌کنیم، ولی دوباره حرف می‌زنیم!
+We often say "ghorbanat", a warm word for people we love. | خیلی وقت‌ها می‌گوییم «قربانت»، کلمه‌ای گرم برای کسانی که دوستشان داریم.

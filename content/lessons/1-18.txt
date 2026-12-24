@@ -1,0 +1,67 @@
+# Welcoming a client | خوش‌آمد به مشتری | 🤝 | work
+@words
+welcome | خوش آمدید | *Welcome* to our office, Mr. Bennett. | به دفتر ما خوش آمدید، آقای بنت.
+client | مشتری (خدمات)، موکل | The lawyer has a new *client*. | وکیل یک موکل جدید دارد.
+meeting | جلسه | I have a *meeting* with my boss at ten. | ساعت ده با رئیسم جلسه دارم.
+come in | داخل آمدن، بفرمایید تو | The door is open. Please *come in*! | در باز است. بفرمایید تو!
+sit down | نشستن | Please *sit down* on this chair. | لطفاً روی این صندلی بنشینید.
+this way | از این طرف | The office is upstairs. *This way*, please. | دفتر طبقه‌ی بالاست. از این طرف، لطفاً.
+one moment | یک لحظه | *One moment*, please. She is coming. | یک لحظه، لطفاً. دارد می‌آید.
+how can I help you | چطور می‌توانم کمکتان کنم؟ | Good morning! *How can I help you*? | صبح بخیر! چطور می‌توانم کمکتان کنم؟
+can | توانستن | Shirin *can* speak Kurdish, Persian and English. | شیرین می‌تواند کردی، فارسی و انگلیسی حرف بزند.
+could | می‌شود …؟ (مؤدبانه) | *Could* you open the door, please? | می‌شود لطفاً در را باز کنید؟
+bring | آوردن | Can you *bring* me a glass of water? | می‌شود یک لیوان آب برایم بیاورید؟
+show | نشان دادن | Sara wants to *show* me her pictures of Iran. | سارا می‌خواهد عکس‌هایش از ایران را به من نشان بدهد.
+seat | جا، صندلی | Please take a *seat*. | لطفاً بنشینید.
+desk | میز کار، میز تحریر | My computer is on my *desk*. | کامپیوترم روی میز کارم است.
+elevator | آسانسور | Take the *elevator* to the tenth floor. | با آسانسور به طبقه‌ی دهم بروید.
+business card | کارت ویزیت | My name and number are on my *business card*. | اسم و شماره‌ام روی کارت ویزیتم است.
+late | دیر | Sorry, I am *late*. The bus is slow today. | ببخشید، دیر کردم. امروز اتوبوس کند است.
+on time | سر وقت، به‌موقع | The train is never late. It is always *on time*. | قطار هیچ‌وقت دیر نمی‌کند. همیشه سر وقت است.
+ready | آماده | The tea is *ready*. Bring the cups, please. | چای آماده است. فنجان‌ها را بیاور، لطفاً.
+would you like | میل دارید؟، می‌خواهید؟ | *Would you like* tea or coffee? | چای میل دارید یا قهوه؟
+@grammar | مؤدبانه: Can I …? / Could you …?
+برای اجازه گرفتن یا پیشنهاد کمک بگو `Can I`:
+`Can I help you?` یعنی «می‌توانم کمکتان کنم؟»
+`Can I sit here?` یعنی «می‌شود اینجا بنشینم؟»
+
+برای خواهش از دیگری بگو `Can you` یا مؤدبانه‌تر `Could you`:
+`Could you wait a moment, please?` یعنی «می‌شود لطفاً یک لحظه صبر کنید؟»
+با مشتری همیشه `Could you` انتخاب خوبی است.
+
+در فارسی بعد از «می‌توانم» فعل صرف می‌شود: «می‌توانم بیایم». در انگلیسی بعد از `can` و `could` فعل کاملاً ساده می‌آید.
+اشتباه‌های رایج: `Can I to help you?` و `She can speaks.`
+درست: `Can I help you?` و `She can speak.`
+
+کلمه‌ی `can` برای همه یکی است و `s` نمی‌گیرد: `he can` و `she can`.
+
+منفی: `I can't come today.` یعنی «امروز نمی‌توانم بیایم.»
+@drill
+Can I ___ you? | help | to help | helping | بعد از can فعل ساده بدون to می‌آید.
+Could you ___ a moment, please? | wait | waiting | to wait | بعد از could you فعل ساده می‌آید.
+Dara ___ speak three languages. | can | cans | is can | فعل can هیچ‌وقت s نمی‌گیرد و is نمی‌خواهد.
+___ you open the window, please? | Could | Are | Is | خواهش مؤدبانه با Could you شروع می‌شود.
+He can ___ English. | speak | speaks | speaking | بعد از can حتی برای he هم s نمی‌آید.
+___ I sit here? | Can | Am | Does | اجازه گرفتن با Can I است.
+I'm sorry, I ___ come today. | can't | don't can | not can | منفیِ can می‌شود can't.
+Could you ___ me your card? | give | gives | to give | بعد از could you فعل ساده می‌آید.
+@scene | A guest in the café | مهمانی در کافه
+Olivia: Mina, I am late! Could you help me in the café today? | مینا، دیرم شده! می‌شه امروز توی کافه کمکم کنی؟
+Mina: Yes, I can! I am ready. | آره، می‌تونم! آماده‌ام.
+Mina: Good morning! Welcome! Please come in. How can I help you? | صبح بخیر! خوش آمدید! بفرمایید تو. چطور می‌تونم کمکتون کنم؟
+Grace: Good morning. I have a meeting here with a client at ten. | صبح بخیر. من ساعت ده اینجا با یه مشتری جلسه دارم.
+Mina: This way, please. Would you like tea or coffee? | از این طرف، لطفاً. چای میل دارید یا قهوه؟
+Grace: Coffee, please. Oh, it is very dark at this table. | قهوه، لطفاً. وای، سر این میز خیلی تاریکه.
+Mina: One moment. I can bring a lamp and put it near the white wall. | یه لحظه. می‌تونم یه چراغ بیارم و بذارمش نزدیک دیوار سفید.
+Grace: Now the room is big and warm! Are you a designer? | حالا فضا بزرگ و گرم شد! شما طراحید؟
+Mina: Yes, I am. From Iran. My name is Mina. | بله، هستم. از ایران. اسمم میناست.
+Grace: I am Grace. Here is my business card. Could you call me tomorrow? | من گریسم. این کارت ویزیت منه. می‌شه فردا بهم زنگ بزنید؟
+@questions
+چرا مینا امروز در کافه است؟ | به اولیویا کمک می‌کند | با یک مشتری قرار دارد | می‌خواهد قهوه بخورد
+گریس چرا به کافه آمده است؟ | با یک مشتری جلسه دارد | دنبال آپارتمان است | می‌خواهد چراغ بخرد
+گریس در آخر به مینا چه می‌دهد؟ | کارت ویزیتش را | یک کلید | یک چراغ
+@culture | Would you like tea? | چای میل دارید؟
+In Iran, when a guest comes in, we bring tea. | در ایران وقتی مهمان می‌آید، چای می‌آوریم.
+A polite guest often says, "No, thank you." | مهمان مؤدب خیلی وقت‌ها می‌گوید: «نه، ممنون.»
+So we ask again, and again! | پس دوباره می‌پرسیم، و باز هم دوباره!
+Here, one "no" is a real "no". I am learning that. | اینجا یک «نه» واقعاً یعنی نه. دارم این را یاد می‌گیرم.

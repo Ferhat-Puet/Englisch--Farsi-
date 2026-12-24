@@ -1,0 +1,67 @@
+# In the kitchen | در آشپزخانه | 🍳 | daily
+@words
+recipe | دستور پخت | This is my grandmother's *recipe* for chicken. | این دستور پخت مرغ مادربزرگم است.
+ingredient | ماده‌ی لازم (غذا) | This cake has only four *ingredients*. | این کیک فقط چهار ماده لازم دارد.
+pan | ماهیتابه | Put the eggs in the *pan*. | تخم‌مرغ‌ها را توی ماهیتابه بریز.
+pot | قابلمه | There is a big *pot* of rice for the family lunch. | برای ناهار خانوادگی یک قابلمه‌ی بزرگ برنج هست.
+oven | فر | The bread is still in the *oven*. | نان هنوز توی فر است.
+bowl | کاسه | Dara eats a *bowl* of yogurt every morning. | دارا هر روز صبح یک کاسه ماست می‌خورد.
+fork | چنگال | He eats rice with a *fork*. | او برنج را با چنگال می‌خورد.
+spoon | قاشق | I need a small *spoon* for my tea. | برای چایم یک قاشق کوچک لازم دارم.
+knife | چاقو | Be careful, the *knife* is very sharp. | مواظب باش، چاقو خیلی تیز است.
+onion | پیاز | I always cry when I cut an *onion*. | همیشه وقتی پیاز خرد می‌کنم اشکم درمی‌آید.
+garlic | سیر | My mother puts *garlic* in every khoresh. | مادرم توی هر خورشی سیر می‌ریزد.
+oil | روغن | Shirin needs some *oil* for the rice. | شیرین برای برنج کمی روغن لازم دارد.
+flour | آرد | You need *flour* and water for bread. | برای نان آرد و آب لازم داری.
+pepper | فلفل | Do you want salt and *pepper* on your eggs? | روی تخم‌مرغت نمک و فلفل می‌خواهی؟
+butter | کره | She puts *butter* and honey on her bread. | او روی نانش کره و عسل می‌مالد.
+boil | جوشیدن، جوشاندن، آب‌پز کردن | *Boil* the potatoes for twenty minutes. | سیب‌زمینی‌ها را بیست دقیقه آب‌پز کن.
+fry | سرخ کردن | First, *fry* the onions in a little oil. | اول پیازها را توی کمی روغن سرخ کن.
+bake | پختن (در فر) | We *bake* small rice cookies for Nowruz. | ما برای نوروز نان‌برنجی‌های کوچک می‌پزیم.
+cut | بریدن، خرد کردن | Please *cut* the tomatoes into small pieces. | لطفاً گوجه‌ها را ریز خرد کن.
+mix | مخلوط کردن، هم زدن | *Mix* the eggs and the sugar in a bowl. | تخم‌مرغ و شکر را توی یک کاسه مخلوط کن.
+@grammar | کمی یا هیچ: some و any
+در فارسی می‌گوییم «شیر داریم» و تمام. انگلیسی معمولاً قبل از چنین اسمی یک `some` یا `any` می‌خواهد.
+
+`some` در جمله‌ی مثبت می‌آید و یعنی کمی یا چندتا:
+`We have some milk.` = شیر داریم.
+`There are some eggs.` = چندتا تخم‌مرغ هست.
+
+`any` در جمله‌ی منفی و در سؤال می‌آید:
+`We don't have any milk.` = اصلاً شیر نداریم.
+`Do we have any onions?` = پیاز داریم؟
+
+ولی وقتی چیزی تعارف می‌کنی یا می‌خواهی، سؤال هم `some` می‌گیرد:
+`Would you like some tea?` = چای میل داری؟
+
+اشتباه رایج: ما در فارسی دوبار منفی می‌کنیم («هیچ شیری نداریم») و بعد می‌گوییم `We don't have no milk`. در انگلیسی معیار فقط یک منفی کافی است: `We don't have any milk.`
+@drill
+There is ___ butter in the fridge. | some | any | many | جمله مثبت است، پس some. با butter که قابل شمارش نیست many نمی‌آید.
+We don't have ___ flour. | any | some | no | جمله منفی است، پس any. دو منفی با هم نمی‌آید.
+Are there ___ onions in the kitchen? | any | much | a | سؤال است و onions جمع است، پس any.
+Would you like ___ coffee? | some | many | a few | چیزی تعارف می‌کنیم، پس some.
+I need ___ eggs for the cake. | some | any | an | جمله مثبت و eggs جمع است، پس some.
+She doesn't want ___ garlic in her soup. | any | no | a | با doesn't فقط any می‌آید، نه no.
+There aren't ___ forks on the table. | any | some | no | aren't منفی است، پس any.
+Is there ___ oil in the pan? | any | many | an | سؤال است و oil قابل شمارش نیست، پس any.
+@scene | Soup for three | سوپ برای سه نفر
+Leo: I'm hungry. Do we have any soup? | گرسنه‌ام. سوپ داریم؟
+Olivia: Not yet. Mina has her grandmother's recipe from Kermanshah. | هنوز نه. مینا دستور پخت مادربزرگش را از کرمانشاه دارد.
+Mina: Leo, cut the onion, please. Here is a knife. | لئو، لطفاً پیاز را خرد کن. این هم چاقو.
+Olivia: No, no! I cut the onion, and Leo gets the big spoon. | نه نه! پیاز را من خرد می‌کنم و لئو قاشق بزرگه را می‌گیرد.
+Mina: Good idea. Now fry the onion with some oil and garlic. | فکر خوبی است. حالا پیاز را با کمی روغن و سیر سرخ کن.
+Olivia: And then? | بعدش؟
+Mina: Then we mix some flour and water in a bowl. | بعد کمی آرد و آب را توی یک کاسه مخلوط می‌کنیم.
+Leo: Mom, we don't have any pepper! | مامان، فلفل نداریم!
+Olivia: There is some in the old cupboard, but I don't have a key for it. | توی کمد قدیمی هست، ولی کلیدش را ندارم.
+Mina: A key? Wait, I have an old key in my bag! | کلید؟ صبر کن، من یک کلید قدیمی توی کیفم دارم!
+Leo: Cool! It is too big for the cupboard. But I want to find the right door! | چه باحال! برای کمد زیادی بزرگ است. ولی من می‌خواهم در درستش را پیدا کنم!
+@questions
+Who cuts the onion? | اولیویا | لئو | مینا
+What don't they have on the table? | فلفل | سیر | روغن
+Why doesn't the key open the cupboard? | چون زیادی بزرگ است | چون شکسته است | چون کمد کلید نمی‌خواهد
+@culture | Tahdig, the golden rice | ته‌دیگ، برنج طلایی
+In Iran, we don't just boil rice. | ما در ایران برنج را فقط نمی‌جوشانیم.
+We put some oil or butter in the pot, and the rice at the bottom gets golden. | کمی روغن یا کره ته قابلمه می‌ریزیم و برنجِ ته آن طلایی می‌شود.
+We call it "tahdig". It means "bottom of the pot". | اسمش «ته‌دیگ» است؛ یعنی تهِ قابلمه.
+There is never any tahdig left after dinner! | بعد از شام هیچ‌وقت ته‌دیگی باقی نمی‌ماند!

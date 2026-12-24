@@ -1,0 +1,68 @@
+# Taking a stand | ایستادن سر حرف خود | ✊ | film
+@words
+defy | سرپیچی کردن، نافرمانی کردن | She *defied* her father and became a dancer. | او از حرف پدرش سرپیچی کرد و رقصنده شد.
+stand up for | دفاع کردن از، پشتِ کسی ایستادن | Thank you for *standing up for* me yesterday. | ممنون که دیروز از من دفاع کردی.
+take a stand | موضع گرفتن، محکم ایستادن | Sooner or later, you have to *take a stand*. | دیر یا زود باید موضعت را مشخص کنی.
+resist | مقاومت کردن، جلوی خود را گرفتن | I can't *resist* the smell of fresh barbari bread. | نمی‌توانم در برابر بوی نان بربری تازه مقاومت کنم.
+principle | اصل، اصول اخلاقی | It's not about the money; it's about the *principle*. | بحث پول نیست؛ بحث اصول است.
+injustice | بی‌عدالتی، ستم | The film tells a true story of *injustice*. | این فیلم داستانی واقعی از بی‌عدالتی را روایت می‌کند.
+outrage | خشم عمومی، برآشفتگی | The decision caused *outrage* across the country. | این تصمیم در سراسر کشور خشم مردم را برانگیخت.
+speak out | آشکارا اعتراض کردن، حرف خود را زدن | Nobody dared to *speak out* against the boss. | هیچ‌کس جرئت نداشت علناً به رئیس اعتراض کند.
+back down | کوتاه آمدن، عقب نشستن | They shouted at Farhad, but he didn't *back down*. | سر فرهاد داد زدند، ولی کوتاه نیامد.
+stick to your guns | سر حرف خود ماندن، کوتاه نیامدن | Everyone laughed at the idea, but she *stuck to her guns*. | همه به ایده‌اش خندیدند، ولی او سر حرفش ماند.
+solidarity | همبستگی، همدلی | The other workers stopped working in *solidarity*. | بقیه‌ی کارگرها به نشانه‌ی همبستگی دست از کار کشیدند.
+relentless | بی‌امان، خستگی‌ناپذیر | The rain was *relentless*, and the river kept rising. | باران بی‌امان می‌بارید و آب رودخانه مدام بالا می‌آمد.
+powerless | ناتوان، بی‌قدرت | He felt *powerless* as he watched his house burn. | وقتی سوختن خانه‌اش را تماشا می‌کرد، احساس ناتوانی کرد.
+draw the line | حد و مرز گذاشتن | I help my friends, but I *draw the line* at lying. | به دوستانم کمک می‌کنم، ولی دروغ گفتن خط قرمز من است.
+budge | تکان خوردن، کوتاه آمدن | We pushed the door, but it wouldn't *budge*. | در را هل دادیم، ولی تکان نخورد.
+at all costs | به هر قیمتی | We must protect the children *at all costs*. | باید به هر قیمتی از بچه‌ها محافظت کنیم.
+outnumbered | در اقلیت، از نظر تعداد کمتر | We were *outnumbered* three to one, but we won. | تعداد آن‌ها سه برابر ما بود، ولی ما بردیم.
+rally | گردهمایی، تجمع اعتراضی | Thousands of students came to the *rally* downtown. | هزاران دانشجو به تجمع مرکز شهر آمدند.
+uphold | پاسداری کردن از، حفظ کردن | My family still *upholds* the traditions of my grandmother's village. | خانواده‌ام هنوز رسم‌های روستای مادربزرگم را پاس می‌دارند.
+unwavering | تزلزل‌ناپذیر، استوار | Shirin always had the *unwavering* support of her parents. | شیرین همیشه از حمایت بی‌دریغ پدر و مادرش برخوردار بود.
+@grammar | وارونگی برای تأکید: `Never have I…`
+در فارسی برای تأکید، کلمه را اول جمله می‌آوری و بقیه‌ی جمله عوض نمی‌شود: «هرگز چنین چیزی ندیده‌ام».
+در انگلیسی، وقتی `never`، `rarely`، `not only`، `not once`، `no sooner` یا `under no circumstances` اول جمله بیاید، جای فعل کمکی و فاعل عوض می‌شود؛ درست مثل سؤال:
+`I have never seen this.` ← `Never have I seen this.` (هرگز چنین چیزی ندیده‌ام.)
+اگر فعل کمکی نداری، `do / does / did` بیاور و فعل اصلی را ساده بگذار:
+`Not once did he call.` (حتی یک بار هم زنگ نزد.)
+`Rarely does she complain.` (به‌ندرت شکایت می‌کند.)
+اشتباه رایج فارسی‌زبان‌ها: `Never I have seen` ✗. ترتیب را مثل سؤال بچین: `Never have I seen` ✓
+با `only when` وارونگی در بخش دوم می‌آید: `Only when he left did I cry.` (تازه وقتی رفت گریه کردم.)
+این ساختار رسمی و نمایشی است؛ در سخنرانی‌ها و صحنه‌های مهم فیلم زیاد می‌شنوی.
+@drill
+Never ___ such courage. | have I seen | I have seen | I saw | بعد از `never` در اول جمله، فعل کمکی قبل از فاعل می‌آید.
+Not once ___ me the truth. | did he tell | he told | he did tell | در گذشته‌ی ساده `did` قبل از فاعل می‌آید و فعل ساده می‌ماند.
+Rarely ___ this angry. | does Sara get | Sara gets | does Sara gets | با `does` فعل اصلی دیگر `s` نمی‌گیرد.
+Under no circumstances ___ this door. | should you open | you should open | you open | بعد از عبارت منفی در اول جمله، `should` قبل از `you` می‌آید.
+Not only ___ late, but he also forgot the tickets. | was he | he was | did he was | فعل `be` خودش جابه‌جا می‌شود و به `did` نیازی ندارد.
+Only when I left Kermanshah ___ how much I loved it. | did I realize | I realized | I did realized | با `only when` وارونگی در بخش دوم جمله اتفاق می‌افتد.
+No sooner ___ down than the phone rang. | had I sat | I had sat | I sat | الگو این است: `No sooner had + فاعل + شکل سوم فعل + than`.
+Never again ___ that man. | will I trust | I will trust | I trust | `will` قبل از فاعل می‌آید: دیگر هرگز به او اعتماد نمی‌کنم.
+@scene | Twenty-One Days | بیست‌ویک روز
+Olivia: They put this notice on my café door. Demolition starts in twenty-one days. | این اطلاعیه رو چسبوندن به در کافه‌ام. تخریب بیست‌ویک روز دیگه شروع می‌شه.
+Leo: So we just give up? | یعنی همین‌جوری تسلیم بشیم؟
+Mina: No. I'm tired of feeling powerless. It's time to take a stand. | نه. از این احساس ناتوانی خسته شدم. وقتشه محکم بایستیم.
+Jack: Mina, he's your client. You could lose your job. | مینا، اون مشتری توئه. ممکنه کارت رو از دست بدی.
+Mina: I know. But this is about principle, and here I draw the line. | می‌دونم. ولی بحث اصوله، و این‌جا دیگه خط قرمز منه.
+Olivia: We're outnumbered, honey. He has lawyers, money, everything. | تعدادمون کمه، عزیزم. اون وکیل داره، پول داره، همه‌چی داره.
+Mina: Where I come from, there's a legend about a man who carved a whole mountain. Alone. For love. | جایی که من ازش میام، افسانه‌ای هست درباره‌ی مردی که یه کوه رو تراشید. تنها. به‌خاطر عشق.
+Jack: Farhad. From the film. | فرهاد. توی همون فیلم.
+Mina: Exactly. The mountain wouldn't budge, and neither would he. | دقیقاً. کوه کوتاه نمی‌اومد، اون هم کوتاه نمی‌اومد.
+Mrs. Finch: Never have I heard it told so well. | هرگز نشنیده بودم کسی این‌قدر قشنگ تعریفش کنه.
+Mina: Mrs. Finch! You came down the stairs! | خانم فینچ! شما از پله‌ها اومدید پایین!
+Mrs. Finch: For thirty years I hid up there. Not once did I stand up for this street. I won't back down again. | سی سال اون بالا قایم شدم. حتی یک بار هم از این خیابون دفاع نکردم. دیگه عقب نمی‌شینم.
+Olivia: Okay. So what do we do? A rally? Signs? Free coffee? | باشه. خب چی کار کنیم؟ تجمع؟ پلاکارد؟ قهوه‌ی مجانی؟
+Leo: Definitely free coffee. And cake. | حتماً قهوه‌ی مجانی. و کیک.
+Mina: First, city hall. If we speak out, they have to listen. | اول شهرداری. اگه حرفمون رو بزنیم، مجبورن گوش بدن.
+Jack: Look at the notice. The last day to object is this Friday. | به اطلاعیه نگاه کن. آخرین روز اعتراض همین جمعه‌ست.
+Mina: Then we have three days. | پس سه روز وقت داریم.
+@questions
+What does the notice on the café door say? | Demolition starts in twenty-one days | The café must pay more rent | The council has already voted
+Why does Jack warn Mina? | She could lose her job | She might miss her flight | She has no signs yet
+What does Mrs. Finch regret? | Not defending the street before | Moving into the building | Coming down the stairs
+@culture | Three voices | سه صدا
+In Kermanshah, many people grow up with both Kurdish and Persian. | در کرمانشاه خیلی‌ها با هر دو زبان کردی و فارسی بزرگ می‌شوند.
+When I speak English, I sometimes feel like a quieter version of myself. | وقتی انگلیسی حرف می‌زنم، گاهی حس می‌کنم نسخه‌ی کم‌صداتری از خودم هستم.
+But a new language doesn't replace the old ones. | ولی زبان تازه جای زبان‌های قبلی را نمی‌گیرد.
+It gives you one more voice to stand up with. | یک صدای دیگر به تو می‌دهد تا با آن پای حرفت بایستی.

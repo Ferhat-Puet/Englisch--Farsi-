@@ -1,0 +1,76 @@
+# Fast speech | انگلیسی با سرعت واقعی | 🏃‍♀️ | film
+@words
+whaddya | شکل گفتاری what do you | *Whaddya* want for dinner? | شام چی می‌خوای؟
+whatcha | شکل گفتاری what are you | *Whatcha* doing in the kitchen? | تو آشپزخونه چی‌کار می‌کنی؟
+coulda | شکل گفتاری could have | You *coulda* called me last night! | می‌تونستی دیشب بهم زنگ بزنی!
+shoulda | شکل گفتاری should have | I *shoulda* brought an umbrella. | باید چتر می‌آوردم.
+woulda | شکل گفتاری would have | Grandma *woulda* loved this song. | مادربزرگ عاشق این آهنگ می‌شد.
+musta | شکل گفتاری must have | He *musta* left his keys at work. | حتماً کلیدهاش رو سر کار جا گذاشته.
+lemme | بذار من (let me) | *Lemme* see that photo again. | بذار دوباره اون عکس رو ببینم.
+gimme | بده به من (give me) | *Gimme* two minutes and I'll be ready. | دو دقیقه وقت بده، حاضرم.
+dunno | نمی‌دونم (don't know) | I *dunno* where Dara put the tea. | نمی‌دونم دارا چای رو کجا گذاشته.
+outta | از، بیرون از (out of) | Let's get *outta* here before it rains. | بیا پیش از بارون از اینجا بریم.
+lotta | یه عالمه (lot of) | There's a *lotta* food left from lunch. | یه عالمه غذا از ناهار مونده.
+sorta | یه جورایی (sort of) | I *sorta* like this old sofa. | یه جورایی از این مبل قدیمی خوشم میاد.
+gotcha | گرفتم، فهمیدم | *Gotcha*, I'll be there at eight. | گرفتم، ساعت هشت اونجام.
+betcha | شرط می‌بندم (bet you) | I *betcha* she already knows. | شرط می‌بندم که دیگه خبر داره.
+doncha | شکل گفتاری don't you | Why *doncha* come to Kermanshah with us? | چرا با ما نمیای کرمانشاه؟
+oughta | بهتره، باید (ought to) | You *oughta* see a doctor about that cough. | باید برای اون سرفه بری دکتر.
+hafta | مجبور بودن، باید (have to) | We *hafta* leave before six. | باید پیش از شش راه بیفتیم.
+'em | اونا رو، بهشون (them) | The cookies are hot, don't touch *'em* yet. | شیرینی‌ها داغن، هنوز بهشون دست نزن.
+'cause | چون (because) | I'm tired *'cause* the neighbors were dancing all night. | خسته‌ام چون همسایه‌ها تمام شب می‌رقصیدن.
+c'mon | بجنب، بیا دیگه | *C'mon*, the movie starts in five minutes! | بجنب، فیلم پنج دقیقه‌ی دیگه شروع می‌شه!
+@grammar | صداهایی که گم می‌شوند
+فارسی هم موقع حرف زدن کوتاه می‌شود: «می‌خواهم بروم» می‌شود «می‌خوام برم». در فیلم‌ها با انگلیسی همین اتفاق می‌افتد.
+
+۱) `have` بعد از فعل کمکی می‌شود `a`:
+`should have` → `shoulda`: `I shoulda known.` = باید می‌فهمیدم.
+۲) `t / d` و `you` به هم می‌چسبند و صدای «چ / ج» می‌دهند:
+`don't you` → `doncha`، `did you` → `didja`
+۳) `to` و `of` می‌شوند `a`:
+`have to` → `hafta`، `out of` → `outta`
+۴) `h` و `th` اول ضمیرها می‌افتد:
+`Tell him` → `Tell 'im`، `I like them` → `I like 'em`
+۵) `do / are` در سؤال تقریباً شنیده نمی‌شود:
+`What do you want?` → `Whaddya want?`
+
+این شکل‌ها را بشنو و بشناس، ولی ننویس! در ایمیل و پیام کاری همیشه شکل کامل را بنویس.
+
+اشتباه رایج: دوباره گذاشتنِ کلمه‌ای که در شکل کوتاه هست. نگو `I hafta to go` یا `a lotta of people`؛ `to` و `of` همان داخل‌اند.
+@drill
+"Whaddya want?" means "What ___ want?" | do you | did he | have you | whaddya شکل سریع what do you است.
+"I shoulda called" means "I should ___ called." | have | of | had | صدای a در shoulda همان have است.
+There were a lotta ___ at the wedding. | people | of people | to people | of داخل lotta هست و تکرار نمی‌شود.
+We hafta ___ now. | go | to go | going | to داخل hafta هست، پس فعل ساده می‌آید.
+"Get outta here" means "Get out ___ here." | of | to | off | outta شکل سریع out of است.
+In an email to a client, you should write: "___ send you the file." | Let me | Lemme | Lemme to | در نوشته‌ی رسمی شکل کامل می‌آید: Let me.
+She coulda ___ us the truth. | told | tell | telling | coulda یعنی could have و شکل سوم فعل می‌خواهد.
+"Where did you put 'em?" Here 'em means ___. | them | him | am | 'em شکل کوتاه them است.
+@scene | The last reel | حلقه‌ی آخر
+Leo: Whatcha doing up there, Jack? | اون بالا چی‌کار می‌کنی جک؟
+Jack: Taking down this wall, brick by brick. Gimme that hammer. | دارم این دیوار رو آجر به آجر برمی‌دارم. اون چکش رو بده.
+Leo: Lemme do one! C'mon, just one! | بذار یکی رو من بزنم! بجنب دیگه، فقط یکی!
+Mina: Careful, both of you. I can see a mirror! | مواظب باشین، هر دوتون. یه آینه می‌بینم!
+Mrs. Finch: My dressing room. It musta been closed the week I left. | اتاق گریم من. حتماً همون هفته‌ای که رفتم بستنش.
+Jack: Flowers, letters... There's a lotta dust in here. | گل، نامه... یه عالمه خاک اینجاست.
+Mina: But no film. I coulda sworn it was here. | ولی فیلمی نیست. می‌تونستم قسم بخورم اینجاست.
+Mrs. Finch: Oh, my dear. It was never in there. | آه، عزیزم. هیچ‌وقت اون تو نبوده.
+Mina: Whaddya mean? | یعنی چی؟
+Mrs. Finch: You've had tea next to it a hundred times. Open my bag. | صد بار کنارش چای خوردی. کیفم رو باز کن.
+Leo: The big cookie box from your kitchen? I thought it was full of cookies! | جعبه‌ی بزرگِ کلوچه از آشپزخونه‌تون؟ فکر می‌کردم پر از کلوچه‌ست!
+Mrs. Finch: I shoulda shown you sooner. I was waiting for someone who loves Farhad as much as I do. | باید زودتر نشونتون می‌دادم. منتظر کسی بودم که فرهاد رو به‌اندازه‌ی من دوست داشته باشه.
+Jack: It's the last reel. Dad was right. She kept it safe. | حلقه‌ی آخره. بابا راست می‌گفت. سالم نگهش داشته.
+Mina: Eleanor... I dunno what to say. | النور... نمی‌دونم چی بگم.
+Olivia: Mina! You hafta come outside. Now! They're putting a sign on the door! | مینا! باید بیای بیرون. همین الان! دارن یه تابلو می‌زنن روی در!
+Mina: "This building is unsafe. Demolition: June thirtieth." | «این ساختمان ایمن نیست. تاریخ تخریب: سی‌ام ژوئن.»
+Leo: But that's in four weeks! | ولی این که چهار هفته‌ی دیگه‌ست!
+Jack: Then we've got four weeks to save her. | پس چهار هفته وقت داریم نجاتش بدیم.
+@questions
+Where was the last reel? | in Mrs. Finch's cookie box | behind the mirror | in Jack's shop
+What does the sign on the door say? | The building will be demolished on June thirtieth. | The cinema will open on June thirtieth. | The building is for sale.
+Why did Eleanor wait so long to show the reel? | She was waiting for someone who loves Farhad. | She had forgotten where it was. | Jack told her to burn it.
+@culture | Films that speak Persian | فیلم‌هایی که فارسی حرف می‌زنند
+Many Iranians grew up with foreign films dubbed into Persian. | خیلی از ایرانی‌ها با فیلم‌های خارجیِ دوبله به فارسی بزرگ شده‌اند.
+Our dubbing artists are so good that some actors feel like family to us. | دوبلورهای ما آن‌قدر خوب‌اند که بعضی بازیگرها برایمان مثل فامیل‌اند.
+Now I'm learning to hear the same films in their own language. | حالا دارم یاد می‌گیرم همان فیلم‌ها را به زبان خودشان بشنوم.
+It's fast, but I betcha I'll understand 'em soon! | سریع حرف می‌زنند، ولی شرط می‌بندم به‌زودی می‌فهممشان!

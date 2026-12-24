@@ -1,0 +1,68 @@
+# Experiences | تجربه‌ها | 🧭 | daily
+@words
+familiar | آشنا | This song sounds *familiar* to me. | این آهنگ به گوشم آشناست.
+once | یک بار | I have been to Tabriz only *once*. | فقط یک بار به تبریز رفته‌ام.
+already | قبلاً، همین حالا هم | Don't cook, I have *already* eaten. | غذا نپز، من غذایم را خورده‌ام.
+yet | هنوز (در منفی و سؤال) | The bus hasn't arrived *yet*. | اتوبوس هنوز نرسیده.
+so far | تا الان | We have visited three cities *so far*. | تا الان از سه شهر دیدن کرده‌ایم.
+recently | به‌تازگی، اخیراً | I have *recently* changed my phone number. | به‌تازگی شماره‌ی تلفنم را عوض کرده‌ام.
+several | چندین | I have called Farhad *several* times today. | امروز چندین بار به فرهاد زنگ زده‌ام.
+adventure | ماجراجویی | The children wanted a real *adventure* in the forest. | بچه‌ها یک ماجراجویی واقعی در جنگل می‌خواستند.
+journey | سفر، راه | The *journey* by train took nine hours. | سفر با قطار نه ساعت طول کشید.
+explore | گشتن، کاوش کردن | On Friday we want to *explore* the old bazaar. | جمعه می‌خواهیم در بازار قدیمی بگردیم.
+discover | کشف کردن | They *discovered* a small room behind the wall. | پشت دیوار یک اتاق کوچک کشف کردند.
+foreign | خارجی | He speaks two *foreign* languages. | او دو زبان خارجی صحبت می‌کند.
+ancient | باستانی | Bisotun is an *ancient* place near Kermanshah. | بیستون جایی باستانی نزدیک کرمانشاه است.
+unusual | غیرمعمول | It is *unusual* to see her without a hat. | دیدن او بدون کلاه غیرمعمول است.
+unforgettable | فراموش‌نشدنی | Our first Nowruz with the baby was *unforgettable*. | اولین نوروزمان با بچه فراموش‌نشدنی بود.
+risk | خطر، ریسک | Buying that old car was a big *risk*. | خریدن آن ماشین قدیمی ریسک بزرگی بود.
+dive | شیرجه زدن، غواصی کردن | He has learned to *dive* in the Red Sea. | او غواصی را در دریای سرخ یاد گرفته.
+desert | بیابان، کویر | The *desert* is very cold at night. | بیابان شب‌ها خیلی سرد است.
+ghost | روح، شبح | My son thinks there is a *ghost* under his bed. | پسرم فکر می‌کند زیر تختش یک روح هست.
+taste | چشیدن، مزه دادن | Have you ever *tasted* saffron ice cream? | تا حالا بستنی زعفرانی چشیده‌ای؟
+@grammar | تا حالا کرده‌ای؟ حال کامل (present perfect)
+برای تجربه‌های زندگی، وقتی زمان دقیقش مهم نیست، می‌گوییم `have / has` + شکل سوم فعل.
+این شبیه «رفته‌ام، دیده‌ام، خورده‌ام» در فارسی است.
+
+`I have seen this film.` = این فیلم را دیده‌ام.
+`She has never tried sushi.` = او هیچ‌وقت سوشی نخورده.
+`Have you ever been to Italy?` = تا حالا ایتالیا رفته‌ای؟
+
+سه کلمه‌ی کمکی مهم:
+`ever` در سؤال، `already` یعنی «کار انجام شده»، و `yet` آخر جمله‌ی منفی یا سؤال: `I haven't finished yet.` = هنوز تمام نکرده‌ام.
+
+اشتباه رایج ۱: در فارسی می‌گوییم «دیروز دیده‌ام»، ولی در انگلیسی با زمان مشخص گذشته نمی‌شود: `I have seen him yesterday` ❌. درست: `I saw him yesterday`.
+اشتباه رایج ۲: `never` خودش منفی است: `I haven't never` ❌. درست: `I have never`.
+
+با `he / she / it` همیشه `has` بیاور. در حرف زدن کوتاه می‌شود: `I've`، `she's`.
+@drill
+Have you ever ___ a ghost? | seen | saw | see | بعد از have شکل سوم فعل می‌آید: seen.
+She ___ never been to the desert. | has | have | is | با she از has استفاده می‌کنیم.
+I ___ him yesterday. | saw | have seen | seen | yesterday زمان مشخص گذشته است، پس گذشته‌ی ساده.
+We haven't had dinner ___. | yet | already | never | در جمله‌ی منفی، «هنوز» در آخر جمله yet است.
+Have you ___ tasted Persian food? | ever | yet | twice | برای «تا حالا» در سؤال، قبل از شکل سوم ever می‌آید.
+They have ___ three countries so far. | visited | visit | visiting | بعد از have شکل سوم لازم است: visited.
+He has ___ driven a truck. | never | ever | yet | «هیچ‌وقت» در جمله‌ی مثبت‌شکل never است؛ ever برای سؤال است.
+___ she finished her book? | Has | Have | Did | با she و شکل سومِ finished سؤال با Has شروع می‌شود؛ بعد از Did باید finish بیاید.
+@scene | The Metal Cans | قوطی‌های فلزی
+Leo: This is the best adventure I have ever had! | این بهترین ماجراجویی‌ای است که تا حالا داشته‌ام!
+Mina: So far, we've cleaned twenty seats. How many are there? | تا الان بیست تا صندلی تمیز کرده‌ایم. چند تا هست؟
+Olivia: Two hundred. I'm already tired, and we haven't cleaned the floor yet. | دویست تا. من از همین حالا خسته‌ام و هنوز زمین را هم تمیز نکرده‌ایم.
+Leo: Have you ever seen a ghost, Mina? This place needs one. | مینا، تا حالا روح دیده‌ای؟ اینجا یک روح کم دارد.
+Mina: Never. But I've heard an unusual noise up there several times. | هیچ‌وقت. ولی چندین بار از آن بالا صدای غیرعادی شنیده‌ام.
+Jack: That's only the wind. Let's explore the room with the projector. | فقط باد است. بیایید اتاق پروژکتور را بگردیم.
+Leo: Look! I've discovered something under the table! | نگاه کنید! زیر میز یک چیزی کشف کردم!
+Mina: Metal cans. There is a name on them: "The Last Light". | قوطی‌های فلزی. رویشان یک اسم هست: «آخرین نور».
+Olivia: Is it a film? I have never heard of it. | فیلم است؟ من هیچ‌وقت اسمش را نشنیده‌ام.
+Jack: It's a film, yes. A very unusual one. | بله، فیلم است. یک فیلم خیلی غیرمعمول.
+Mina: Have you seen it, Jack? | تو دیده‌ای‌اش، جک؟
+Jack: Nobody has seen all of it. | هیچ‌کس همه‌اش را ندیده.
+@questions
+How many seats have they cleaned so far? | twenty | two hundred | two
+Where were the metal cans? | under a table | on a seat | behind the café
+What does Jack say about the film? | Nobody has seen all of it. | Everyone knows it. | It is about the wind.
+@culture | A Cave in the Mountain | غاری در دل کوه
+Have you ever been inside a deep cave? | تا حالا داخل یک غار عمیق رفته‌ای؟
+There is a famous one near Kermanshah called Paraw. | نزدیک کرمانشاه یک غار معروف هست به اسم پراو.
+It goes down and down into the mountain, and it is cold and dark. | همین‌طور به عمق کوه پایین می‌رود و سرد و تاریک است.
+It is too dangerous for normal visitors, but cavers from many countries have explored it. | برای بازدیدکننده‌ی معمولی زیادی خطرناک است، ولی غارنوردهایی از کشورهای زیادی در آن کاوش کرده‌اند.

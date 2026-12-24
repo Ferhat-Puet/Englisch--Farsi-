@@ -1,0 +1,67 @@
+# What did you do? | چه کار کردی؟ | 👣 | daily
+@words
+visit | سر زدن به، دیدن کردن از | We *visited* my aunt in Kermanshah last summer. | تابستان پیش در کرمانشاه به خاله‌ام سر زدیم.
+invite | دعوت کردن | They *invited* all the neighbors for dinner. | آن‌ها همه‌ی همسایه‌ها را برای شام دعوت کردند.
+arrive | رسیدن | The train *arrived* ten minutes late. | قطار ده دقیقه دیر رسید.
+decide | تصمیم گرفتن | She *decided* to learn English. | او تصمیم گرفت انگلیسی یاد بگیرد.
+cry | گریه کردن | My mother *cried* at the airport in Tehran. | مادرم توی فرودگاه تهران گریه کرد.
+stay | ماندن | We *stayed* at home because of the rain. | به خاطر باران خانه ماندیم.
+move | اسباب‌کشی کردن، جابه‌جا شدن | He *moved* to a new city last year. | او پارسال به یک شهر جدید رفت.
+laugh | خندیدن | Everyone *laughed* at his joke. | همه به شوخی‌اش خندیدند.
+dance | رقصیدن | We *danced* at Sara's wedding until midnight. | توی عروسی سارا تا نیمه‌شب رقصیدیم.
+happen | اتفاق افتادن | What *happened* to your hand? | چه اتفاقی برای دستت افتاد؟
+carry | حمل کردن، بردن | Jack *carried* the heavy box upstairs. | جک جعبه‌ی سنگین را بالا برد.
+drop | انداختن، از دست افتادن | I *dropped* my phone in the street. | گوشی‌ام توی خیابان از دستم افتاد.
+follow | دنبال کردن | A small cat *followed* me home. | یک گربه‌ی کوچک تا خانه دنبالم آمد.
+knock | در زدن | Someone *knocked* on the door at midnight. | نیمه‌شب یک نفر در زد.
+remember | به یاد آوردن، به خاطر داشتن | She *remembered* my name after ten years. | بعد از ده سال اسمم را به یاد آورد.
+believe | باور کردن | Nobody *believed* the boy's story. | هیچ‌کس قصه‌ی پسر را باور نکرد.
+touch | دست زدن، لمس کردن | Don't *touch* the pan. It is hot. | به ماهیتابه دست نزن. داغ است.
+smile | لبخند زدن | The baby *smiled* at her grandfather. | نوزاد به پدربزرگش لبخند زد.
+notice | متوجه شدن | I *noticed* a strange light in the window. | متوجه نور عجیبی توی پنجره شدم.
+return | برگشتن، برگرداندن | Dara *returned* to Iran in 2015. | دارا سال ۲۰۱۵ به ایران برگشت.
+@grammar | گذشته‌ی ساده با ed-
+در فارسی فعل گذشته برای هر شخص عوض می‌شود: رفتم، رفتی، رفت. در انگلیسی فقط `-ed` اضافه می‌کنی و برای همه یکسان است:
+`I worked.` = کار کردم.
+`She worked.` = او کار کرد.
+
+املای بعضی‌ها کمی عوض می‌شود: `decide` ← `decided`، `try` ← `tried`، `drop` ← `dropped`.
+
+برای منفی و سؤال، `did` می‌آید و گذشته بودن را به دوش می‌کشد. پس فعل دوباره ساده می‌شود:
+`I didn't call.` = زنگ نزدم.
+`Did you visit her?` = به او سر زدی؟
+`What did you do?` = چه کار کردی؟
+
+اشتباه رایج، دو بار گذشته کردن است: نه `Did you visited?` و نه `I didn't called.` یک `did` کافی است!
+
+در تلفظ هم `-ed` معمولاً هجای جدا نیست: `worked` تقریباً «وُرکت» است. فقط بعد از t و d هجای جدا دارد: `invited`، `decided`.
+@drill
+We ___ my grandparents last Nowruz. | visited | visit | visiting | last Nowruz یعنی گذشته، پس visited.
+Did you ___ the door? | try | tried | tries | بعد از did فعل ساده می‌آید.
+She didn't ___ my name. | remember | remembered | remembers | بعد از didn't فعل ساده می‌آید.
+Leo ___ the box to the car an hour ago. | carried | carryed | carry | y بعد از حرف بی‌صدا به ied تبدیل می‌شود: carried.
+What ___ last night? | happened | did happened | happen | وقتی what خودش فاعل است، did لازم نیست: What happened?
+___ they stay at a hotel last summer? | Did | Do | Were | سؤال درباره‌ی گذشته با فعل معمولی: Did.
+Farhad ___ call me yesterday. I called him. | didn't | doesn't | wasn't | منفی گذشته با فعل معمولی didn't است.
+He ___ his glass and it broke. | dropped | droped | drops | اتفاق در گذشته افتاده و p دوبار نوشته می‌شود: dropped.
+@scene | Ten doors | ده تا در
+Olivia: Leo, it is late! What did you do all afternoon? | لئو، دیر شده! تمام بعدازظهر چه کار کردی؟
+Leo: Mina and I tried the key in ten doors! | من و مینا کلید را توی ده تا در امتحان کردیم!
+Mina: We knocked, we smiled, and we tried. No door opened. | در زدیم، لبخند زدیم و امتحان کردیم. هیچ دری باز نشد.
+Leo: One old man laughed at us. And I dropped the key in the grass. | یک پیرمرد به ما خندید. من هم کلید از دستم افتاد توی چمن.
+Olivia: And the big old building on the corner? | آن ساختمان بزرگ قدیمی سر نبش چی؟
+Leo: No, Mom! I remembered your words: "Never go there." | نه مامان! حرفت یادم بود: «هیچ‌وقت آنجا نرو.»
+Olivia: Good boy. | آفرین پسرم.
+Leo: But then I noticed something. A woman followed us! | ولی بعد متوجه چیزی شدم. یک زن دنبال ما آمد!
+Mina: I didn't believe him at first. But she stayed behind the trees. | اولش حرفش را باور نکردم. ولی آن زن پشت درخت‌ها ماند.
+Olivia: And who was she? | خب کی بود؟
+Leo: I don't know. But she had a cup of tea in her hand! | نمی‌دانم. ولی یک فنجان چای توی دستش بود!
+@questions
+How many doors did they try? | ده تا | دو تا | دوازده تا
+Where did Leo drop the key? | توی چمن | توی کافه | زیر میز
+What did the woman have in her hand? | یک فنجان چای | یک کلید | یک چتر
+@culture | Jumping over the fire | پریدن از روی آتش
+The last Tuesday night of our year is Chaharshanbe Suri. | آخرین سه‌شنبه‌شب سال ما چهارشنبه‌سوری است.
+When I was a child, we all jumped over small fires in the street. | بچه که بودم، همه توی کوچه از روی آتش‌های کوچک می‌پریدیم.
+We asked the fire for its red color and gave it our yellow. | از آتش سرخی‌اش را می‌خواستیم و زردی خودمان را به او می‌دادیم.
+Yellow was for illness, and red was for health. | زردی نشانه‌ی بیماری بود و سرخی نشانه‌ی سلامتی.

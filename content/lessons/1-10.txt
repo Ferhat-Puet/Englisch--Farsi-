@@ -1,0 +1,67 @@
+# One week on Rosewood Street | یک هفته در خیابان رزوود | 📅 | review
+@words
+go | رفتن | I *go* to work by bus. | با اتوبوس سر کار می‌روم.
+come | آمدن | My cousins *come* to our house on Friday. | جمعه‌ها دخترخاله‌هایم به خانه‌ی ما می‌آیند.
+see | دیدن | I *see* a man at the window. | مردی را دم پنجره می‌بینم.
+look | نگاه کردن | *Look* at this old picture! | به این عکس قدیمی نگاه کن!
+want | خواستن | I *want* a cup of tea. | یک فنجان چای می‌خواهم.
+need | نیاز داشتن، لازم داشتن | We *need* bread and milk. | نان و شیر لازم داریم.
+have | داشتن | I *have* two brothers and one sister. | من دو برادر و یک خواهر دارم.
+make | درست کردن، ساختن | I *make* breakfast for my son. | برای پسرم صبحانه درست می‌کنم.
+give | دادن | Please *give* me your phone number. | لطفاً شماره تلفنت را به من بده.
+take | برداشتن، گرفتن، بردن | *Take* your umbrella with you. | چترت را با خودت ببر.
+find | پیدا کردن | I can't *find* my glasses. | عینکم را پیدا نمی‌کنم.
+know | دانستن، شناختن | I *know* Farhad. He is my cousin. | فرهاد را می‌شناسم. پسرعمویم است.
+think | فکر کردن | I *think* he is right. | فکر می‌کنم حق با اوست.
+say | گفتن | How do you *say* "delam" in English? | «دلم» را به انگلیسی چطور می‌گویی؟
+help | کمک کردن، کمک | Can you *help* me with this box? | می‌توانی با این جعبه کمکم کنی؟
+open | باز کردن، باز | *Open* the window, please. It is hot. | پنجره را باز کن، لطفاً. گرم است.
+close | بستن | They *close* the café at six. | کافه را ساعت شش می‌بندند.
+put | گذاشتن | *Put* the cups on the table. | فنجان‌ها را روی میز بگذار.
+try | امتحان کردن، سعی کردن | *Try* this Persian cheese. It is very good. | این پنیر ایرانی را امتحان کن. خیلی خوب است.
+use | استفاده کردن | Can I *use* your phone? | می‌توانم از گوشی‌ات استفاده کنم؟
+@grammar | ترتیب جمله: فاعل، فعل، مفعول
+مهم‌ترین قانون انگلیسی همین است. در فارسی فعل آخر جمله می‌آید:
+«من چای می‌خواهم.»
+در انگلیسی فعل بلافاصله بعد از فاعل می‌آید و مفعول بعد از آن:
+`I want tea.`
+
+ترتیب همیشه این است: کی؟ چه‌کار می‌کند؟ چه چیزی را؟
+`Mina opens the door.` یعنی «مینا در را باز می‌کند.»
+`We need bread.` یعنی «ما نان لازم داریم.»
+
+اشتباه رایج ما: `I tea want.` یعنی همان ترتیب فارسی با کلمه‌های انگلیسی!
+
+جا و زمان معمولاً آخر جمله می‌آیند، اول جا، بعد زمان:
+`I see Jack in the café on Monday.` یعنی «دوشنبه جک را در کافه می‌بینم.»
+
+در انگلیسی «را» وجود ندارد. خودِ جای کلمه نشان می‌دهد مفعول کدام است.
+فاعل را هم حذف نکن: «می‌دانم» می‌شود `I know.`
+@drill
+Mina ___. | opens the door | the door opens | door the opens | اول فعل، بعد مفعول: opens the door.
+I ___. | want tea | tea want | tea wants | فعل want قبل از tea می‌آید.
+___ a new lamp. | We need | Need we | A lamp we need | جمله با فاعل شروع می‌شود، بعد فعل.
+Leo ___ in the kitchen. | finds a key | a key finds | finds key a | ترتیب درست: فعل، a، اسم.
+I see Jack ___. | in the café on Monday | on in the café Monday | Monday on the café in | اول جا، بعد زمان، و حرف اضافه قبل از اسم است.
+___ tired today. | I am | Am | Is | در انگلیسی فاعل حذف نمی‌شود: I am tired.
+Shirin ___ every morning. | makes tea | tea makes | tea make | فعل قبل از مفعول می‌آید.
+They ___. | help my mother | my mother help | my help mother | اول فعل help، بعد مفعول my mother.
+@scene | The key and the doors | کلید و درها
+Leo: Mina, I have a plan! We try the key on every door! | مینا، من یه نقشه دارم! کلید رو روی همه‌ی درها امتحان می‌کنیم!
+Mina: Good! On Monday, we open my bedroom door. | خوبه! دوشنبه درِ اتاق‌خواب من رو باز می‌کنیم.
+Leo: It is Monday now. Give me the key... No! | الان دوشنبه‌ست. کلید رو بده... نه!
+Mina: On Wednesday, we go to Jack. | چهارشنبه می‌ریم پیش جک.
+Leo: He has ten doors! I need your help, Mina. | اون ده تا در داره! کمکت رو لازم دارم، مینا.
+Mina: It is Wednesday now. No, no and no! | الان چهارشنبه‌ست. نه، نه و نه!
+Leo: Look at the key. It is very big. | کلید رو ببین. خیلی بزرگه.
+Mina: Yes! I think we need a very big door. | آره! فکر کنم یه درِ خیلی بزرگ لازم داریم.
+Leo: A big door... I know a big door, Mina! But my mom says, "Never go there." | یه درِ بزرگ... من یه درِ بزرگ می‌شناسم مینا! ولی مامانم می‌گه «هیچ‌وقت اونجا نرو.»
+@questions
+چهارشنبه مینا و لئو پیش چه کسی می‌روند؟ | جک | اولیویا | خانم فینچ
+مینا فکر می‌کند چه چیزی لازم دارند؟ | یک درِ خیلی بزرگ | یک کلید جدید | یک جعبه‌ی کوچک
+مادر لئو درباره‌ی آن درِ بزرگ چه می‌گوید؟ | هیچ‌وقت آنجا نرو | با جک به آنجا برو | آن در را باز کن
+@culture | We speak Kurdish, too | ما کردی هم حرف می‌زنیم
+Many people in Kermanshah speak Kurdish. | خیلی از مردم کرمانشاه کردی حرف می‌زنند.
+At school, we use Persian. | در مدرسه از فارسی استفاده می‌کنیم.
+So many children know two languages. | برای همین خیلی از بچه‌ها دو زبان بلدند.
+Now I learn English. That makes one more! | حالا من انگلیسی یاد می‌گیرم. این هم یکی دیگر!

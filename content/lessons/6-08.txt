@@ -1,0 +1,70 @@
+# In the hospital | در بیمارستان | 🏥 | film
+@words
+stat | فوراً، بی‌درنگ (اصطلاح پزشکی) | Get me two bags of blood, *stat*! | فوراً دو کیسه خون به من برسانید!
+vital signs | علائم حیاتی | The nurse checks her *vital signs* every hour. | پرستار هر ساعت علائم حیاتی او را بررسی می‌کند.
+flatline | ایستادن قلب، صاف شدن خط نوار قلب | The patient *flatlined* on the way to the hospital. | قلب بیمار در راه بیمارستان ایستاد.
+code blue | کد آبی، اعلام ایست قلبی | *Code blue* in room twelve! Everybody move! | کد آبی در اتاق دوازده! همه بجنبید!
+intensive care | بخش مراقبت‌های ویژه | He spent a week in *intensive care*. | یک هفته در بخش مراقبت‌های ویژه بستری بود.
+operating room | اتاق عمل | Take her to the *operating room* right now! | همین حالا او را به اتاق عمل ببرید!
+paramedic | امدادگر اورژانس، تکنسین فوریت‌ها | The *paramedics* got there in six minutes. | امدادگرها شش‌دقیقه‌ای رسیدند.
+stretcher | برانکارد | They carried the injured climber down on a *stretcher*. | کوهنورد مجروح را با برانکارد پایین آوردند.
+critical condition | وضعیت وخیم | The driver is still in *critical condition*. | حال راننده هنوز وخیم است.
+internal bleeding | خونریزی داخلی | The scan showed signs of *internal bleeding*. | اسکن نشانه‌های خونریزی داخلی را نشان داد.
+concussion | ضربه‌ی مغزی خفیف | Dara fell off his bike and got a *concussion*. | دارا از دوچرخه افتاد و ضربه‌ی مغزی خفیفی دید.
+seizure | تشنج، حمله‌ی تشنجی | She's having a *seizure*! Protect her head! | دارد تشنج می‌کند! مراقب سرش باشید!
+stitches | بخیه | The cut on his hand needed five *stitches*. | بریدگی دستش پنج تا بخیه لازم داشت.
+anesthesia | بیهوشی، بی‌حسی | You won't feel anything under *anesthesia*. | زیر بیهوشی چیزی حس نخواهی کرد.
+next of kin | نزدیک‌ترین خویشاوند | Has anyone called her *next of kin*? | کسی به نزدیک‌ترین خویشاوندش زنگ زده؟
+visiting hours | ساعت ملاقات | *Visiting hours* end at eight o'clock. | ساعت ملاقات هشت تمام می‌شود.
+prognosis | پیش‌بینی روند بیماری | The doctor says the *prognosis* is very good. | دکتر می‌گوید چشم‌انداز بهبودی خیلی خوب است.
+discharge | مرخص کردن از بیمارستان | They *discharged* my father on Thursday morning. | پنجشنبه صبح پدرم را از بیمارستان مرخص کردند.
+life support | دستگاه حفظ حیات | She has been on *life support* since the accident. | از وقت تصادف به دستگاه حفظ حیات وصل است.
+sedate | آرام‌بخش دادن به | They had to *sedate* him before the scan. | مجبور شدند قبل از اسکن به او آرام‌بخش بدهند.
+@grammar | دستورهای فوری
+در موقعیت اضطراری، انگلیسی کوتاه و مستقیم است: فعل ساده، بدون `you` و بدون `please`.
+`Call an ambulance!` (آمبولانس خبر کن!)
+`Don't move her!` (تکانش نده!)
+`Keep pressing!` (به فشار دادن ادامه بده!)
+الگوهای مهم:
+`Get` + کسی/چیزی: `Get the doctor!` (دکتر را بیاور!)
+`Keep` + `-ing`: `Keep breathing.` (به نفس کشیدن ادامه بده.)
+`Stay` + صفت یا `with me`: `Stay with me!` (بیدار بمان، نرو!)
+فعل هم گاهی حذف می‌شود: `Scalpel! Now!` (چاقوی جراحی! همین حالا!)
+در فارسی از روی ادب می‌گوییم «لطف کنید یک آمبولانس خبر کنید». در خطر واقعی، `Could you possibly…` وقت را تلف می‌کند.
+اشتباه رایج: `Don't to move` ✗ و `Keep to press` ✗. درستش: `Don't move` و `Keep pressing` ✓
+@drill
+___ an ambulance, quick! | Call | Calling | To call | دستور با فعل ساده شروع می‌شود.
+Don't ___ her until the paramedics arrive. | move | to move | moving | بعد از `don't` فعل ساده می‌آید.
+Keep ___ on the wound! | pressing | to press | press | بعد از `keep` فعل با `-ing` می‌آید.
+Stay ___ me, Farhad! Open your eyes! | with | at | by to | `Stay with me!` یعنی «بیدار بمان، نرو».
+Everybody, ___ back! Give him some air. | stand | standing | to stand | دستور است، پس فعل ساده لازم داریم.
+___ the doctor! She can't breathe! | Get | Getting | Gets | `Get` + کسی یعنی «برو بیاورش».
+___ panic. Help is on the way. | Don't | Not | No | دستور منفی با `don't` ساخته می‌شود.
+Let me ___ your pulse. | check | to check | checking | بعد از `let me` فعل ساده می‌آید.
+@scene | Stay with Me | نرو، بمون پیشم
+Paramedic: Stand back, everyone! Ma'am, can you hear me? What's her name? | همه برید عقب! خانم، صدام رو می‌شنوید؟ اسمش چیه؟
+Mina: Eleanor. Eleanor, stay with me! Open your eyes! | النور. النور، نرو! چشم‌هات رو باز کن!
+Paramedic: Her vital signs are weak. Get the stretcher! Move, move! | علائم حیاتیش ضعیفه. برانکارد رو بیارید! بجنبید، بجنبید!
+Narrator: One hour later, at the hospital. | یک ساعت بعد، در بیمارستان.
+Olivia: Leo, sit down, sweetheart. Don't look at the machines. | لئو، بشین عزیزم. به دستگاه‌ها نگاه نکن.
+Leo: Is she on life support? | به دستگاه حفظ حیات وصله؟
+Doctor: No, no. Which one of you is her next of kin? | نه، نه. کدومتون نزدیک‌ترین خویشاوندشه؟
+Mina: She has no family here. She has us. | این‌جا خانواده نداره. ما رو داره.
+Doctor: That'll do. She has a concussion and four stitches, but there's no internal bleeding. | همین کافیه. یه ضربه‌ی مغزی خفیف داره و چهار تا بخیه، ولی خونریزی داخلی نداره.
+Jack: So she'll pull through? | پس خوب می‌شه؟
+Doctor: The prognosis is excellent. We'll discharge her in a few days. She's already complaining about our tea. | چشم‌انداز بهبودیش عالیه. چند روز دیگه مرخصش می‌کنیم. از همین حالا داره از چای ما شکایت می‌کنه.
+Olivia: Oh, thank God. | وای، خدا رو شکر.
+Doctor: Visiting hours are over, but go in. Two minutes. Keep it calm. | ساعت ملاقات تموم شده، ولی برید تو. دو دقیقه. آروم باشید.
+Mrs. Finch: Mina. Come closer. My kitchen. The cookie box, next to the tea. | مینا. بیا نزدیک‌تر. آشپزخونه‌ام. جعبه‌ی کلوچه، کنار چای‌ها.
+Mina: Shh. Don't talk. Rest now. | هیس. حرف نزن. حالا استراحت کن.
+Mrs. Finch: I put the last reel back in it. This morning, I opened the box. | حلقه‌ی آخر رو دوباره گذاشته بودم توش. امروز صبح در جعبه رو باز کردم.
+Mrs. Finch: It's empty, Mina. Somebody took it. | خالیه، مینا. یکی برداشته‌تش.
+@questions
+What does the doctor say about Eleanor? | She will recover well | She needs an operation | She is on life support
+What does Eleanor complain about? | The tea | The stitches | The visitors
+What is missing? | The last reel | The key to her apartment | Her medicine
+@culture | A doctor for two worlds | پزشکی برای دو جهان
+Avicenna, or Ibn Sina, was a Persian physician and philosopher who lived a thousand years ago. | ابن سینا پزشک و فیلسوفی ایرانی بود که هزار سال پیش زندگی می‌کرد.
+His book, the Canon of Medicine, was translated into Latin and taught in Europe for centuries. | کتابش «قانون» به لاتین ترجمه شد و قرن‌ها در اروپا تدریس می‌شد.
+He is buried in Hamadan, not far from Kermanshah. | آرامگاه او در همدان است، نه‌چندان دور از کرمانشاه.
+My grandmother mostly trusted hot tea with nabat, but she respected him, too. | مادربزرگم بیشتر به چای‌نبات داغ اعتماد داشت، ولی به او هم احترام می‌گذاشت.

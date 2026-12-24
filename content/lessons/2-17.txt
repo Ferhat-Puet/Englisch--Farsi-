@@ -1,0 +1,69 @@
+# Handling a customer's question | پاسخ به سؤال مشتری | 🙋 | work
+@words
+fabric | پارچه | This *fabric* is soft and very light. | این پارچه نرم و خیلی سبک است.
+service | خدمات، سرویس | The *service* in this hotel is excellent. | خدمات این هتل عالی است.
+product | محصول | This is our most popular *product*. | این پرطرفدارترین محصول ماست.
+explain | توضیح دادن | Sara, can you *explain* that again, please? | سارا، می‌شود لطفاً دوباره توضیح بدهی؟
+detail | جزئیات، جزء | I'll send you all the *details* tomorrow. | فردا همه‌ی جزئیات را برایتان می‌فرستم.
+material | جنس، ماده | What *material* is this dress? | جنس این پیراهن چیست؟
+sample | نمونه | Would you like to see a *sample* of the carpet? | مایلید نمونه‌ی فرش را ببینید؟
+delivery | تحویل، ارسال | *Delivery* to Kermanshah takes about two weeks. | ارسال به کرمانشاه حدود دو هفته طول می‌کشد.
+discount | تخفیف | The man in the bazaar gave me a *discount*. | مرد بازاری به من تخفیف داد.
+option | گزینه | We have three *options* for the kitchen. | برای آشپزخانه سه گزینه داریم.
+measure | اندازه گرفتن | We need to *measure* the windows first. | اول باید پنجره‌ها را اندازه بگیریم.
+suggest | پیشنهاد دادن | I *suggest* a lighter color for this room. | برای این اتاق رنگ روشن‌تری پیشنهاد می‌کنم.
+solution | راه‌حل | Don't worry, we will find a *solution*. | نگران نباشید، راه‌حلی پیدا می‌کنیم.
+include | شامل شدن | Does the price *include* breakfast? | قیمت شامل صبحانه هم می‌شود؟
+exactly | دقیقاً | What *exactly* are you looking for? | دقیقاً دنبال چه هستید؟
+furniture | مبلمان، اثاثیه | All the *furniture* in this room is new. | همه‌ی اثاثیه‌ی این اتاق نو است.
+design | طرح، طراحی | This carpet has a beautiful Persian *design*. | این فرش طرح ایرانی قشنگی دارد.
+in stock | موجود (در انبار) | Do you have this lamp *in stock*? | این چراغ را موجود دارید؟
+budget | بودجه | What is your *budget* for the project? | بودجه‌تان برای پروژه چقدر است؟
+warranty | ضمانت‌نامه، گارانتی | This machine has a two-year *warranty*. | این دستگاه دو سال گارانتی دارد.
+@grammar | ترتیب کلمه‌ها در سؤال
+در فارسی فقط لحن را عوض می‌کنیم: «قیمت را می‌دانی.» و «قیمت را می‌دانی؟» در انگلیسی خود ترتیب عوض می‌شود.
+
+فرمول: کلمه‌ی سؤالی + فعل کمکی + فاعل + فعل
+`Where do you live?` = کجا زندگی می‌کنی؟
+`When does the store open?` = فروشگاه کِی باز می‌شود؟
+`What did he say?` = او چه گفت؟
+
+اگر جمله `is / are` یا `can / will` دارد، همان جلو می‌آید و `do` لازم نیست:
+`How much is the delivery?` = هزینه‌ی ارسال چقدر است؟
+`When can we start?` = کِی می‌توانیم شروع کنیم؟
+
+ولی اگر `who` یا `what` خودش فاعل باشد، ترتیب مثل جمله‌ی عادی است:
+`Who has the key?` = کلید دست کیست؟
+
+اشتباه‌های رایج: `Where you live?` (یعنی `do` جا افتاده) و `What means this?` که درستش `What does this mean?` است.
+@drill
+Where ___ you live? | do | are | does | فعل اصلی live است و فاعل you، پس do.
+What ___ this word mean? | does | is | do | «این کلمه یعنی چه؟» می‌شود What does … mean?
+When ___ you start the project? | can | does | are | با you و فعل ساده‌ی start، از این سه فقط can درست است.
+How much ___ the delivery? | is | does | do | بعدش فعلی نیامده، پس is لازم داریم.
+What did the customer ___? | say | said | says | بعد از did فعل ساده می‌آید.
+Who ___ the key now? | has | does have | have | who خودش فاعل است، پس has بدون does می‌آید.
+How long ___ to finish the design? | does it take | it takes | takes it | در سؤال فعل کمکی جلو می‌آید: does it take.
+Why ___ late yesterday, Sara? | were you | you were | did you | در سؤال، were قبل از you می‌آید.
+@scene | Too many questions | سؤال‌های زیادی
+Mina: Good morning, Mr. Bennett. How can I help you? | صبح بخیر آقای بنت. چطور می‌توانم کمکتان کنم؟
+Mr. Bennett: I have some questions about your design. What material is this? | چند سؤال درباره‌ی طرحتان دارم. جنس این چیست؟
+Mina: It is wood. I can show you a sample. | چوب است. می‌توانم نمونه‌اش را نشانتان بدهم.
+Mr. Bennett: How long does the delivery take? | ارسالش چقدر طول می‌کشد؟
+Mina: About three weeks. All the furniture is in stock. | حدود سه هفته. همه‌ی اثاثیه موجود است.
+Mr. Bennett: And does the price include the lamps? | قیمت شامل چراغ‌ها هم می‌شود؟
+Mina: Yes, exactly. I'll explain all the details in an email. | بله، دقیقاً. همه‌ی جزئیات را در ایمیل توضیح می‌دهم.
+Mr. Bennett: Very good service. One more question. You live on Rosewood Street. | خدماتتان خیلی خوب است. یک سؤال دیگر. شما در خیابان رزوود زندگی می‌کنید.
+Mina: Yes. Why do you ask? | بله. چرا می‌پرسید؟
+Mr. Bennett: There is an old building on the corner. It has a second door with a very old lock. | سر نبش یک ساختمان قدیمی هست. یک در دوم با قفل خیلی قدیمی دارد.
+Mina: A second door? | یک در دوم؟
+Mr. Bennett: Yes. Who has the key? Do you know? | بله. کلیدش دست کیست؟ شما می‌دانید؟
+@questions
+What is the material? | چوب | شیشه | پارچه
+How long does the delivery take? | حدود سه هفته | سه روز | سه ماه
+What does Mr. Bennett want to know at the end? | کلیدِ در دوم دست کیست | مینا چقدر حقوق می‌گیرد | قیمت چراغ‌ها چقدر است
+@culture | Is there a discount? | تخفیف هم دارد؟
+How do Iranians shop in the bazaar? They ask questions! | ایرانی‌ها توی بازار چطور خرید می‌کنند؟ سؤال می‌پرسند!
+What is this material? Where is it from? Is there a discount? | جنسش چیست؟ مال کجاست؟ تخفیف هم دارد؟
+The seller names a price, and the customer smiles and suggests a lower one. | فروشنده قیمتی می‌گوید و مشتری لبخند می‌زند و قیمت پایین‌تری پیشنهاد می‌دهد.
+It isn't rude. It is a friendly conversation, often with a glass of tea. | این بی‌ادبی نیست. گپی دوستانه است، خیلی وقت‌ها هم با یک استکان چای.

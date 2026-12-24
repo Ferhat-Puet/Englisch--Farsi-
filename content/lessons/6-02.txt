@@ -1,0 +1,69 @@
+# City Hall | شهرداری | 🏛️ | daily
+@words
+petition | طومار، دادخواست | More than five hundred people signed the *petition*. | بیش از پانصد نفر طومار را امضا کردند.
+city council | شورای شهر | The *city council* voted to build a new park. | شورای شهر به ساختن پارک جدید رأی داد.
+eligible | واجد شرایط، مجاز | Everyone over eighteen is *eligible* to vote. | هر کسی که بالای هجده سال دارد، واجد شرایط رأی دادن است.
+public hearing | جلسه‌ی علنی، جلسه‌ی استماع عمومی | Anyone can speak at the *public hearing* tonight. | هر کسی می‌تواند امشب در جلسه‌ی علنی صحبت کند.
+zoning | منطقه‌بندی شهری، کاربری زمین | *Zoning* laws don't allow factories near schools. | قوانین کاربری زمین اجازه نمی‌دهد نزدیک مدرسه‌ها کارخانه باشد.
+landmark | بنای شاخص، نشانه‌ی شهری | Taq-e Bostan is the most famous *landmark* in my city. | طاق‌بستان معروف‌ترین بنای شاخص شهر من است.
+heritage | میراث، میراث فرهنگی | These Kurdish songs are part of our cultural *heritage*. | این ترانه‌های کردی بخشی از میراث فرهنگی ما هستند.
+turnout | میزان حضور، میزان مشارکت | *Turnout* was low because of the snow. | به‌خاطر برف، میزان مشارکت پایین بود.
+municipal | شهری، مربوط به شهرداری | The *municipal* swimming pool is closed on Mondays. | استخر شهرداری دوشنبه‌ها تعطیل است.
+on behalf of | از طرفِ، به نمایندگی از | I'm calling *on behalf of* my mother. | از طرف مادرم تماس می‌گیرم.
+bureaucracy | دیوان‌سالاری، بوروکراسی | It took months to get through the *bureaucracy*. | ماه‌ها طول کشید تا از پیچ‌وخم بوروکراسی رد شویم.
+red tape | کاغذبازی اداری | Opening a restaurant involves a lot of *red tape*. | باز کردن رستوران کلی کاغذبازی دارد.
+clerk | کارمند اداری، کارمند دفتری | The *clerk* stamped my form and smiled. | کارمند فرمم را مهر زد و لبخند زد.
+civic duty | وظیفه‌ی شهروندی | My grandfather believes voting is a *civic duty*. | پدربزرگم معتقد است رأی دادن وظیفه‌ی شهروندی است.
+grievance | شکایت، گلایه | Employees can report a *grievance* to the manager. | کارمندان می‌توانند شکایتشان را به مدیر گزارش کنند.
+eyesore | منظره‌ی زشت، وصله‌ی ناجور شهر | That empty concrete building is an *eyesore*. | آن ساختمان بتنی خالی واقعاً منظره‌ی زشتی است.
+in favor of | موافقِ، به نفعِ | Everyone was *in favor of* a picnic by the river. | همه موافق پیک‌نیک کنار رودخانه بودند.
+at your earliest convenience | در اولین فرصتِ ممکن | Please reply *at your earliest convenience*. | لطفاً در اولین فرصت پاسخ دهید.
+designate | تعیین کردن، رسماً نامیدن | The city *designated* the area a nature park. | شهر آن منطقه را رسماً پارک طبیعی اعلام کرد.
+preserve | حفظ کردن، نگه داشتن | They worked for years to *preserve* the old bazaar. | سال‌ها کار کردند تا بازار قدیمی را حفظ کنند.
+@grammar | رسمی یا خودمانی؟
+در فارسی هم «می‌خوام» و «خواهشمند است» دو دنیای جدا هستند. در انگلیسی فرق بیشتر در انتخاب کلمه است.
+خودمانی: `I want to talk about…`
+رسمی: `I would like to discuss…` (مایلم درباره‌ی … گفت‌وگو کنم.)
+خودمانی: `Can you help me?`
+رسمی: `I would appreciate your assistance.` (از کمک شما سپاسگزار خواهم شد.)
+خودمانی: `Sorry, we can't come.`
+رسمی: `Unfortunately, we are unable to attend.` (متأسفانه نمی‌توانیم حضور یابیم.)
+چند جفت مهم: `get` ← `receive / obtain`، `ask for` ← `request`، `help` ← `assist`، `need` ← `require`، `about` ← `regarding`.
+در متن رسمی شکل کوتاه نمی‌آید: `do not`، نه `don't`.
+اشتباه رایج: قاطی کردن دو سبک، مثل `Dear Sir, what's up?`، یا برعکس، خیلی رسمی حرف زدن با دوستان. فارسی‌زبان‌ها گاهی از روی ادب به دوستشان می‌گویند `I request you to…`؛ طبیعی‌اش این است: `Could you…?`
+@drill
+(formal letter) We ___ to inform you that your application was rejected. | regret | feel bad | are super sorry | در نامه‌ی رسمی برای خبر بد `We regret to inform you` می‌گویند.
+(formal letter) I am writing ___ the public hearing on May 5. | regarding | talking about | what about | `regarding` معادل رسمی `about` است.
+(to a close friend) Hey, Dara, ___ grab a tea? | wanna | would you be so kind as to | I hereby request you to | با دوست صمیمی لحن خودمانی طبیعی است.
+(formal email) Please find the documents ___. | attached | stuck on here | in there somewhere | `Please find attached` عبارت ثابت نامه‌های اداری است.
+(formal letter) We would ___ your support. | appreciate | be cool with | love love love | `We would appreciate` درخواست مؤدبانه و رسمی است.
+(formal letter) Residents are ___ to submit the form by Friday. | required | gotta | having | `be required to` یعنی «ملزم بودن» و رسمی است.
+(formal email) I look forward to ___ from you. | hearing | hear | heard | بعد از `look forward to` فعل با `-ing` می‌آید.
+(formal letter) We are ___ to attend the meeting. | unable | can't | not possible | `be unable to` شکل رسمی `can't` است؛ `we are not possible` غلط است.
+@scene | Window Number Four | باجه‌ی شماره‌ی چهار
+Mina: Good morning. I'm here on behalf of the residents of Rosewood Street. | صبح بخیر. من به نمایندگی از ساکنان خیابان رزوود اومدم.
+Clerk: Do you have an appointment? | وقت قبلی دارید؟
+Mina: No, but we have a petition with two hundred signatures. | نه، ولی یه طومار داریم با دویست تا امضا.
+Clerk: For an objection, you need form 27, form 31, and three copies of each. | برای اعتراض، فرم ۲۷ لازم دارید، فرم ۳۱، و از هرکدوم سه نسخه.
+Jack: Seriously? By the time we're done, the street will be gone. | جدی؟ تا کارمون تموم بشه، دیگه خیابونی نمونده.
+Mina: Jack, please. Sir, we would really appreciate your assistance. | جک، خواهش می‌کنم. آقا، واقعاً از کمکتون ممنون می‌شیم.
+Clerk: Well, at least somebody here is polite. What's the building? | خب، دست‌کم یه نفر این‌جا مؤدبه. کدوم ساختمونه؟
+Mina: The Aurora. It's a cinema, closed for thirty years. We want to preserve it. | آرورا. یه سینماست که سی ساله تعطیله. می‌خوایم حفظش کنیم.
+Clerk: The Aurora? I had my first kiss in the Aurora. Row twelve. | آرورا؟ من اولین بوسه‌ام توی آرورا بود. ردیف دوازدهم.
+Jack: Row twelve still squeaks. | ردیف دوازدهم هنوز جیرجیر می‌کنه.
+Clerk: Listen. Forget form 31. Ask the council to designate it a landmark. | گوش کنید. فرم ۳۱ رو ول کنید. از شورا بخواید به‌عنوان بنای شاخص ثبتش کنه.
+Mina: Would that stop the demolition? | این جلوی تخریب رو می‌گیره؟
+Clerk: It would force them to hold a public hearing first. | مجبورشون می‌کنه اول جلسه‌ی علنی برگزار کنن.
+Jack: You cut through all that red tape in one sentence. I love you. | شما کل این کاغذبازی رو با یه جمله دور زدید. عاشقتونم.
+Clerk: Easy, sir. The next hearing is tomorrow evening at seven. | آروم، آقا. جلسه‌ی بعدی فردا شب ساعت هفته.
+Mina: Tomorrow? And who speaks for the residents? | فردا؟ و کی از طرف ساکنان حرف می‌زنه؟
+Clerk: The person who signs here. That would be you, miss. | کسی که این‌جا رو امضا کنه. یعنی شما، خانم.
+@questions
+What does the clerk remember about the Aurora? | His first kiss | His first job | A terrible fire
+What does the clerk advise them to do? | Ask for landmark status | Fill in form 31 twice | Talk to Mr. Bennett
+When is the hearing? | Tomorrow evening at seven | Next Friday morning | In twenty-one days
+@culture | One message, three languages | یک پیام به سه زبان
+Near Kermanshah, there's an ancient inscription high on the rock of Bisotun. | نزدیک کرمانشاه، بر بلندای صخره‌ی بیستون، کتیبه‌ای باستانی هست.
+King Darius had his message carved in three languages: Old Persian, Elamite, and Babylonian. | داریوش شاه دستور داد پیامش را به سه زبان بتراشند: فارسی باستان، ایلامی و بابلی.
+So official documents in several languages are nothing new to us. | پس سند رسمی چندزبانه برای ما چیز تازه‌ای نیست.
+I think of that rock whenever I fill in a form in English. | هر وقت فرمی را به انگلیسی پر می‌کنم، یاد آن صخره می‌افتم.

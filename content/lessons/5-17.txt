@@ -1,0 +1,78 @@
+# Courage and fear | شجاعت و ترس | 🦁 | film
+@words
+courage | شجاعت | It takes *courage* to say you were wrong. | شجاعت می‌خواهد که بگویی اشتباه کردی.
+coward | ترسو، بزدل | Only a *coward* sends an anonymous letter. | فقط یک آدم بزدل نامه‌ی بی‌نام می‌فرستد.
+threaten | تهدید کردن | The man *threatened* to call the police. | آن مرد تهدید کرد که به پلیس زنگ می‌زند.
+dare | جرئت کردن | Nobody *dared* to open the door. | هیچ‌کس جرئت نکرد در را باز کند.
+overcome | غلبه کردن بر | Swimming lessons helped her *overcome* her fear of water. | کلاس شنا کمکش کرد بر ترسش از آب غلبه کند.
+bold | جسور، بی‌پروا | Leaving Kermanshah was a *bold* decision. | رفتن از کرمانشاه تصمیم جسورانه‌ای بود.
+tremble | لرزیدن | Shirin's hands *trembled* as she opened the letter. | وقتی شیرین نامه را باز می‌کرد، دست‌هایش می‌لرزید.
+nightmare | کابوس | I had a terrible *nightmare* last night. | دیشب کابوس وحشتناکی دیدم.
+phobia | ترس بیمارگونه، فوبیا | My brother Dara has a *phobia* of spiders. | برادرم دارا فوبیای عنکبوت دارد.
+confidence | اعتمادبه‌نفس | Speaking English every day gives you *confidence*. | هر روز انگلیسی حرف زدن به تو اعتمادبه‌نفس می‌دهد.
+fearless | نترس، بی‌باک | The *fearless* little girl climbed the highest rock. | دختر کوچولوی نترس از بلندترین صخره بالا رفت.
+take a chance | دل به دریا زدن، ریسک کردن | *Take a chance* and ask her to dance. | دل به دریا بزن و از او بخواه با تو برقصد.
+pull yourself together | به خود مسلط شدن | Stop crying and *pull yourself together*. | گریه نکن و به خودت مسلط شو.
+hold back | جلوی خود را گرفتن، مانع شدن | She couldn't *hold back* her tears at the airport. | در فرودگاه نتوانست جلوی اشک‌هایش را بگیرد.
+dread | وحشت داشتن از (چیزی که در پیش است) | I *dread* going to the dentist. | از رفتن به دندان‌پزشکی وحشت دارم.
+heroic | قهرمانانه | The firefighters made a *heroic* effort to save the family. | آتش‌نشان‌ها برای نجات خانواده تلاشی قهرمانانه کردند.
+goosebumps | سیخ شدن موی تن | The sound of the daf gives me *goosebumps*. | صدای دف مو به تنم سیخ می‌کند.
+hold your breath | نفس خود را حبس کردن | We *held our breath* while the doctor read the results. | وقتی دکتر جواب آزمایش را می‌خواند، نفسمان را حبس کردیم.
+scared to death | تا سر حد مرگ ترسیده | You didn't answer, and I was *scared to death*. | جواب ندادی و من از ترس مُردم.
+leap of faith | دل به دریا زدن با امید و توکل | Moving to a new country is a *leap of faith*. | رفتن به کشوری تازه یعنی با امید دل به دریا زدن.
+@grammar | make، let، help: وقتی کسی روی کار دیگری اثر می‌گذارد
+در فارسی بعد از «گذاشت که…»، «مجبورم کرد که…» و «کمک کرد که…» جمله‌ی کامل می‌آوریم. در انگلیسی خیلی کوتاه‌تر است: `فعل + شخص + فعل ساده`.
+
+`make` = وادار کردن، باعث شدن:
+`The film made me cry.` = فیلم اشکم را درآورد.
+`let` = اجازه دادن:
+`She let me stay.` = گذاشت بمانم.
+`help` = کمک کردن (با `to` یا بدون آن):
+`He helped me carry the box.` = کمکم کرد جعبه را ببرم.
+
+اما با این فعل‌ها `to` لازم است:
+`encourage / allow / force / want / ask + شخص + to + فعل`
+`She allowed me to stay.` = اجازه داد بمانم.
+`I want you to try.` = می‌خواهم تو امتحان کنی.
+
+سه اشتباه رایج فارسی‌زبان‌ها:
+۱) `She let me to stay`؛ بدون `to` بگو.
+۲) `I want that you come`؛ بگو `I want you to come`.
+۳) زمان را فقط روی فعل اول نشان بده: `It made me laugh`، نه `made me laughed`.
+
+و اگر `make` مجهول شود، `to` برمی‌گردد: `I was made to wait.` = مجبورم کردند منتظر بمانم.
+@drill
+Her story made me ___. | cry | to cry | crying | بعد از make + شخص، فعل ساده بدون to می‌آید.
+My parents let me ___ alone when I was sixteen. | travel | to travel | traveled | let + شخص + فعل ساده.
+Dara encouraged me ___ English every day. | to speak | speak | speaking | encourage + شخص + to + فعل.
+I want you ___ with us to Kermanshah. | to come | come | that you come | want + شخص + to + فعل؛ ترجمه‌ی «که بیایی» نداریم.
+They didn't ___ us to take photos in the museum. | allow | let | make | چون to آمده، allow درست است؛ let و make بدون to می‌آیند.
+The loud noise made the baby ___ up. | wake | woke | to wake | زمان گذشته روی made است و فعل دوم ساده می‌ماند.
+Can you help me ___ the carpet? | carry | carrying | carried | help + شخص + فعل ساده.
+We were made ___ outside for an hour. | to wait | wait | waiting | وقتی make مجهول می‌شود، to برمی‌گردد.
+@scene | After thirty years | بعد از سی سال
+Mina: Eleanor? Look, you're trembling. Let me get you a chair. | النور؟ ببینین، دارین می‌لرزین. بذارین یه صندلی براتون بیارم.
+Mrs. Finch: I've had nightmares about this door for thirty years. | سی ساله که کابوس این در رو می‌بینم.
+Jack: Nobody's forcing you to go in. | هیچ‌کس مجبورتون نکرده برین تو.
+Mrs. Finch: You have your father's voice, Jack. It makes me feel young. | صدای پدرت رو داری جک. باعث می‌شه حس کنم جوونم.
+Leo: Are you scared, Mrs. Finch? | می‌ترسین خانم فینچ؟
+Mrs. Finch: Scared to death, my boy. | تا سر حد مرگ، پسرم.
+Leo: I had a phobia of the dark here. Mina let me hold the big flashlight. You can have it. | من اینجا از تاریکی فوبیا داشتم. مینا گذاشت چراغ‌قوه‌ی بزرگه رو من بگیرم. مال شما.
+Mrs. Finch: That is the most heroic thing anyone has done for me in years. | این قهرمانانه‌ترین کاریه که سال‌هاست کسی برام کرده.
+Mina: You don't need to be bold. Just one step. | لازم نیست جسور باشین. فقط یه قدم.
+Mrs. Finch: Crane threatened me, and I ran like a coward. He's been dead for years, and I'm still hiding. | کرین تهدیدم کرد و من مثل بزدل‌ها فرار کردم. سال‌هاست که مرده و من هنوز قایم می‌شم.
+Jack: A coward? You saved my father. That took courage. | بزدل؟ شما پدرم رو نجات دادین. این شجاعت می‌خواست.
+Narrator: She holds her breath, takes Jack's arm and walks in. | نفسش را حبس می‌کند، بازوی جک را می‌گیرد و وارد می‌شود.
+Mrs. Finch: Oh... The blue ceiling. The little stars. You've cleaned them all. | وای... سقف آبی. ستاره‌های کوچولو. همه‌شون رو تمیز کردین.
+Leo: Mina says the sky is the best part. | مینا می‌گه آسمونش بهترین قسمته.
+Mrs. Finch: But why is there a wall here? This was the way to my dressing room. | ولی چرا اینجا دیواره؟ این راهِ اتاق گریم من بود.
+Mina: Your dressing room? Eleanor, what did you leave in there? | اتاق گریم شما؟ النور، چی اونجا جا گذاشتین؟
+@questions
+What does Leo give Mrs. Finch? | a flashlight | a chair | a cup of tea
+Why does Jack think Eleanor was brave? | She protected his father. | She fought with the police. | She cleaned the ceiling.
+What was behind the wall? | Eleanor's dressing room | Jack's old shop | Mr. Bennett's office
+@culture | Afraid of a rope | ترس از ریسمان
+Our proverb about fear has a snake in it, too. | ضرب‌المثل ما درباره‌ی ترس هم مار دارد.
+"A person bitten by a snake is afraid of a black and white rope." | «مارگزیده از ریسمان سیاه و سفید می‌ترسد.»
+In English, it's much shorter: "Once bitten, twice shy." | انگلیسی‌اش خیلی کوتاه‌تر است: «یک بار گزیده، دو بار محتاط.»
+Both remind me to be patient with people who seem scared. | هر دو یادم می‌اندازند با آدم‌هایی که ترسیده به نظر می‌رسند صبور باشم.

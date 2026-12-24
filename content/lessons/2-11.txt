@@ -1,0 +1,67 @@
+# Comparing things | مقایسه کردن | ⚖️ | daily
+@words
+compare | مقایسه کردن | *Compare* the two prices before you buy. | قبل از خرید دو قیمت را با هم مقایسه کن.
+better | بهتر | My mother's rice is *better* than mine. | برنج مادرم از برنج من بهتر است.
+worse | بدتر | The weather is *worse* today than yesterday. | هوا امروز از دیروز بدتر است.
+wide | پهن، عریض | The river is very *wide* here. | رودخانه اینجا خیلی پهن است.
+narrow | باریک، تنگ | The street is too *narrow* for a bus. | خیابان برای اتوبوس زیادی باریک است.
+heavy | سنگین | This table is *heavier* than it looks. | این میز سنگین‌تر از آن است که به نظر می‌رسد.
+thin | نازک، لاغر | This jacket is too *thin* for winter. | این کت برای زمستان زیادی نازک است.
+strong | قوی، محکم | Iranian tea is *stronger* than this tea. | چای ایرانی از این چای پررنگ‌تر و قوی‌تر است.
+weak | ضعیف | I still feel *weak* after the flu. | بعد از آنفولانزا هنوز احساس ضعف می‌کنم.
+comfortable | راحت | This chair is more *comfortable* than the old one. | این صندلی از قبلی راحت‌تر است.
+modern | مدرن، امروزی | Our office is in a *modern* building. | دفتر ما در یک ساختمان مدرن است.
+safe | امن | This street is *safer* at night now. | این خیابان حالا شب‌ها امن‌تر است.
+dangerous | خطرناک | Driving fast in the rain is *dangerous*. | تند راندن زیر باران خطرناک است.
+similar | شبیه، مشابه | Your bag is *similar* to mine. | کیف تو شبیه مال من است.
+different | متفاوت، فرق‌دار | Sara and Shirin are sisters, but they are very *different*. | سارا و شیرین خواهرند، ولی خیلی با هم فرق دارند.
+quality | کیفیت | The *quality* of these shoes is very good. | کیفیت این کفش‌ها خیلی خوب است.
+thick | ضخیم، کلفت | You need a *thick* blanket in Kermanshah in winter. | زمستان توی کرمانشاه یک پتوی ضخیم لازم داری.
+noisy | پرسروصدا | The café is *noisier* than the library. | کافه از کتابخانه پرسروصداتر است.
+healthy | سالم | Fruit is *healthier* than chocolate. | میوه از شکلات سالم‌تر است.
+simple | ساده | The plan is *simple*, but it works. | نقشه ساده است، ولی جواب می‌دهد.
+@grammar | بزرگ‌تر، راحت‌تر: صفت تفضیلی
+در فارسی به همه‌ی صفت‌ها «تر» می‌چسبانیم. انگلیسی دو راه دارد.
+
+صفت کوتاه: `-er`
+`old` ← `older` (قدیمی‌تر)، `big` ← `bigger` (بزرگ‌تر)، `heavy` ← `heavier` (سنگین‌تر)
+
+صفت بلند: `more` قبل از آن
+`more comfortable` (راحت‌تر)، `more modern` (مدرن‌تر)
+
+«از» در مقایسه می‌شود `than`:
+`My bag is heavier than your bag.` = کیف من از کیف تو سنگین‌تر است.
+
+سه‌تا بی‌قاعده‌اند: `good` ← `better`، `bad` ← `worse`، `far` ← `farther`.
+
+دو اشتباه رایج: اول، ترجمه‌ی «از» به `from`؛ نه `bigger from`، بلکه `bigger than`. دوم، دوبار «تر» گفتن؛ نه `more better`، فقط `better`.
+@drill
+This key is ___ than my house key. | older | more old | oldest | old کوتاه است، پس er می‌گیرد: older.
+Your sofa is ___ than mine. | more comfortable | comfortabler | comfortable | صفت بلند است، پس more می‌آید.
+Tehran is bigger ___ Kermanshah. | than | from | that | «از» در مقایسه than است، نه from.
+The second film was ___ than the first. | better | more good | gooder | good بی‌قاعده است: better.
+My cough is ___ today than last night. | worse | badder | more bad | bad بی‌قاعده است: worse.
+This box is ___ than that one. | heavier | heavyer | more heavier | y به i تبدیل می‌شود: heavier، و more هم اضافه است.
+A car is ___ than a bike. | more expensive | expensiver | most expensive | expensive بلند است و دو چیز را مقایسه می‌کنیم: more expensive.
+Our new house is ___ than the old one. | bigger | biger | more big | g دوبار نوشته می‌شود: bigger.
+@scene | A key for a bigger door | کلیدی برای یک در بزرگ‌تر
+Leo: Mina, I have an idea. Let's compare the key with our keys. | مینا، یک فکری دارم. بیا کلید را با کلیدهای خودمان مقایسه کنیم.
+Mina: Good idea. This is my house key. | فکر خوبی است. این کلید خانه‌ی من است.
+Leo: The old key is longer, thicker and much heavier. | کلید قدیمی بلندتر و کلفت‌تر و خیلی سنگین‌تر است.
+Mina: It is stronger, too. The quality is better than modern keys. | محکم‌تر هم هست. کیفیتش از کلیدهای امروزی بهتر است.
+Olivia: So the door is different from our doors. | پس درش هم با درهای ما فرق دارد.
+Leo: Yes! It is wider and more important! Like a door for hundreds of people. | آره! پهن‌تر و مهم‌تر است! مثل دری برای صدها نفر.
+Mina: You are smarter than all of us, Leo. | لئو، تو از همه‌ی ما باهوش‌تری.
+Olivia: But our street is narrow, and the houses are small. | ولی خیابان ما باریک است و خانه‌ها کوچک‌اند.
+Mina: Only one building is bigger than the others. The one on the corner. | فقط یک ساختمان از بقیه بزرگ‌تر است. همان که سر نبش است.
+Leo: Mom, you always say, "Never go there." Why? | مامان، تو همیشه می‌گویی «هیچ‌وقت آنجا نرو.» چرا؟
+Olivia: Because old buildings are more dangerous than you think! | چون ساختمان‌های قدیمی از آنچه فکر می‌کنی خطرناک‌ترند!
+@questions
+How is the old key different from Mina's key? | سنگین‌تر و کلفت‌تر است | کوتاه‌تر است | سبک‌تر است
+What does Leo say about the door? | باید پهن‌تر باشد | باید خیلی کوچک باشد | باید شیشه‌ای باشد
+Which building do they think of? | ساختمان بزرگ سر نبش | دفتر مینا | کافه‌ی اولیویا
+@culture | The bazaar and the supermarket | بازار و سوپرمارکت
+A supermarket is quieter and simpler than a bazaar. | سوپرمارکت از بازار ساکت‌تر و ساده‌تر است.
+But for me, the bazaar is more beautiful. | ولی برای من بازار قشنگ‌تر است.
+You smell spices, see bright fabrics and hear many voices. | بوی ادویه می‌آید، پارچه‌های رنگارنگ می‌بینی و صداهای زیادی می‌شنوی.
+Before Nowruz it is more crowded than ever, because everyone buys something new. | قبل از نوروز از همیشه شلوغ‌تر است، چون همه یک چیز نو می‌خرند.

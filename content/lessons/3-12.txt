@@ -1,0 +1,72 @@
+# Money and banking | پول و بانک | 🏦 | daily
+@words
+bank account | حساب بانکی | I opened a *bank account* on my second day here. | روز دومی که اینجا بودم حساب بانکی باز کردم.
+savings | پس‌انداز | They bought the house with their *savings*. | خانه را با پس‌اندازشان خریدند.
+save up | پول جمع کردن | I'm *saving up* for a trip to Kermanshah. | دارم برای سفر به کرمانشاه پول جمع می‌کنم.
+wallet | کیف پول | I left my *wallet* on the kitchen table. | کیف پولم را روی میز آشپزخانه جا گذاشتم.
+loan | وام | Farhad took a *loan* to open his restaurant. | فرهاد برای باز کردن رستورانش وام گرفت.
+debt | بدهی | It took them five years to pay their *debt*. | پنج سال طول کشید تا بدهی‌شان را بدهند.
+owe | بدهکار بودن | I still *owe* my cousin fifty dollars. | هنوز به پسرخاله‌ام پنجاه دلار بدهکارم.
+withdraw | برداشتن (پول از حساب) | I need to *withdraw* some cash for the bazaar. | باید برای بازار کمی پول نقد از حساب بردارم.
+deposit | واریز کردن، بیعانه | She *deposits* money into her account every Friday. | او هر جمعه پول به حسابش واریز می‌کند.
+transfer | انتقال دادن (پول) | You can *transfer* the money from your phone. | می‌توانی پول را با گوشی‌ات انتقال بدهی.
+afford | از پسِ هزینه برآمدن | We can't *afford* a new car this year. | امسال پولمان به ماشین نو نمی‌رسد.
+currency | واحد پول، ارز | The dollar is the *currency* of the United States. | دلار واحد پول آمریکاست.
+raise | افزایش حقوق | After two good years, she asked for a *raise*. | بعد از دو سال خوب، تقاضای افزایش حقوق کرد.
+earn | درآمد داشتن، پول درآوردن | How much does a teacher *earn* here? | اینجا یک معلم چقدر درآمد دارد؟
+tax | مالیات | The price on the menu doesn't include *tax*. | قیمت روی منو بدون مالیات است.
+waste | هدر دادن | Don't *waste* your money on things you don't need. | پولت را برای چیزهایی که لازم نداری هدر نده.
+income | درآمد | The café is their only *income*. | کافه تنها درآمدشان است.
+broke | بی‌پول، آس‌وپاس | I can't go out tonight, I'm *broke*. | امشب نمی‌توانم بیرون بیایم، آه در بساط ندارم.
+interest rate | نرخ بهره، نرخ سود | The bank offers a low *interest rate* this month. | بانک این ماه نرخ بهره‌ی پایینی پیشنهاد می‌دهد.
+worth | ارزش داشتن | Grandma's old carpet is *worth* a lot of money. | فرش قدیمی مادربزرگ خیلی می‌ارزد.
+@grammar | to یا -ing؟ دو فعل کنار هم
+در فارسی می‌گوییم «تصمیم گرفتم بخرم» یا «از خریدن لذت می‌برم». در انگلیسی فعلِ اول تعیین می‌کند فعل دوم چه شکلی باشد.
+
+با `to`: `want, need, decide, plan, hope, promise, can't afford`
+`I decided to save money.` = تصمیم گرفتم پول پس‌انداز کنم.
+`We can't afford to travel.` = پولمان به سفر نمی‌رسد.
+
+با `-ing`: `enjoy, finish, avoid, keep, mind, suggest`
+`She enjoys cooking.` = از آشپزی لذت می‌برد.
+`He keeps losing his keys.` = مدام کلیدهایش را گم می‌کند.
+
+بعضی فعل‌ها مثل `like, love, start` با هر دو درست‌اند:
+`It started to rain.` / `It started raining.`
+
+اشتباه رایج ۱: آوردن فعل ساده: `I decided buy` ❌. درست: `I decided to buy`.
+اشتباه رایج ۲: `I enjoy to read` ❌. درست: `I enjoy reading`.
+
+بهترین راه: فعل‌ها را جفتی حفظ کن، مثلاً `decide to` و `enjoy doing`.
+@drill
+I decided ___ a new car. | to buy | buying | buy | بعد از decide همیشه to می‌آید.
+We enjoy ___ for our guests. | cooking | to cook | cook | بعد از enjoy فعل ing می‌گیرد.
+He promised ___ me the money. | to give | giving | give | بعد از promise کلمه‌ی to می‌آید.
+She avoids ___ by card. | paying | to pay | pay | بعد از avoid فعل ing می‌گیرد.
+They can't afford ___ a house. | to buy | buying | buy | can't afford با to می‌آید.
+Have you finished ___ the bills? | paying | to pay | pay | بعد از finish فعل ing می‌گیرد.
+Shirin hopes ___ enough money for the trip. | to save | saving | save | بعد از hope کلمه‌ی to می‌آید.
+My phone keeps ___. | crashing | to crash | crash | «مدام» = keep + ing.
+@scene | An Offer for Olivia | پیشنهادی برای اولیویا
+Olivia: Mina, can I ask you something? You understand numbers. | مینا، می‌شود یک چیزی بپرسم؟ تو از عدد و رقم سر درمی‌آوری.
+Mina: Of course. What are all these papers? | البته. این همه کاغذ چیست؟
+Olivia: My debt. I took a loan for the café, and I still owe the bank a lot. | بدهی‌ام. برای کافه وام گرفتم و هنوز کلی به بانک بدهکارم.
+Mina: But the café is always full! | ولی کافه که همیشه پر است!
+Olivia: Coffee is cheap. My income is small, and the interest rate keeps going up. | قهوه ارزان است. درآمدم کم است و نرخ بهره مدام بالا می‌رود.
+Mina: My grandmother avoided borrowing money. She used to hide her savings in a rice bag. | مادربزرگم از قرض گرفتن پرهیز می‌کرد. پس‌اندازش را توی کیسه‌ی برنج قایم می‌کرد.
+Olivia: Smart woman! I can't even afford to buy rice. | چه زن باهوشی! من پول برنج خریدن هم ندارم.
+Mina: What's in that white envelope? | توی آن پاکت سفید چیست؟
+Olivia: Mr. Bennett wants to buy the café. He promised to pay all my debt. | آقای بنت می‌خواهد کافه را بخرد. قول داده همه‌ی بدهی‌ام را بدهد.
+Mina: All of it? That's much more than the café is worth. | همه‌اش را؟ این خیلی بیشتر از ارزش کافه است.
+Olivia: I know. I don't want to sell. But I must think of Leo. | می‌دانم. نمی‌خواهم بفروشم. ولی باید به فکر لئو باشم.
+Mina: Have you decided to say yes? | تصمیم گرفته‌ای قبول کنی؟
+Olivia: He needs an answer in ten days. Please don't tell Leo. | تا ده روز دیگر جواب می‌خواهد. خواهش می‌کنم به لئو نگو.
+@questions
+Why does Olivia owe the bank money? | She took a loan for the café. | She bought a big house. | She lost her savings on a trip.
+Where did Mina's grandmother hide her savings? | in a rice bag | under the bed | in the bank
+What did Mr. Bennett promise Olivia? | to pay all her debt | to repair the café | to find her a new house
+@culture | The Bazaar of Tabriz | بازار تبریز
+Long before modern banks, big business happened in the bazaar. | خیلی پیش از بانک‌های امروزی، معامله‌های بزرگ در بازار انجام می‌شد.
+The covered bazaar of Tabriz was an important stop on the Silk Road. | بازار سرپوشیده‌ی تبریز ایستگاه مهمی در راه ابریشم بود.
+Traders from many places enjoyed drinking tea there while they talked about prices. | بازرگانانی از جاهای گوناگون آنجا با لذت چای می‌خوردند و درباره‌ی قیمت‌ها حرف می‌زدند.
+Today you can still walk under its brick roofs and buy carpets, spices and gold. | امروز هم می‌شود زیر سقف‌های آجری‌اش قدم زد و فرش و ادویه و طلا خرید.

@@ -1,0 +1,66 @@
+# Free time and hobbies | وقت آزاد و سرگرمی‌ها | 🎨 | review
+@words
+hobby | سرگرمی | My favorite *hobby* is cooking. | سرگرمی محبوبم آشپزی است.
+free time | وقت آزاد | What do you do in your *free time*? | توی وقت آزادت چه کار می‌کنی؟
+painting | نقاشی | There is an old *painting* on the wall. | یک نقاشی قدیمی روی دیوار هست.
+photography | عکاسی | She loves *photography* and has three cameras. | او عاشق عکاسی است و سه تا دوربین دارد.
+gardening | باغبانی | My father enjoys *gardening* in the spring. | پدرم از باغبانی در بهار لذت می‌برد.
+hiking | کوه‌پیمایی، طبیعت‌گردی پیاده | We often go *hiking* in the mountains near Kermanshah. | ما زیاد به کوه‌های نزدیک کرمانشاه می‌رویم.
+swim | شنا کردن | Can you *swim* in deep water? | می‌توانی توی آب عمیق شنا کنی؟
+instrument | ساز | The tanbur is a very old *instrument*. | تنبور ساز خیلی قدیمی‌ای است.
+sing | آواز خواندن | He *sings* in the shower every morning. | او هر روز صبح زیر دوش آواز می‌خواند.
+novel | رمان | I read a *novel* on the train. | توی قطار یک رمان خواندم.
+board game | بازی رومیزی | We played a *board game* with the children. | با بچه‌ها یک بازی رومیزی کردیم.
+puzzle | پازل، معما | This *puzzle* has a thousand pieces. | این پازل هزار تکه دارد.
+camera | دوربین | I forgot my *camera* at the hotel. | دوربینم را توی هتل جا گذاشتم.
+practice | تمرین کردن | You should *practice* a little every day. | باید هر روز کمی تمرین کنی.
+join | پیوستن، ملحق شدن | Do you want to *join* us for a family lunch? | می‌خواهی برای ناهار خانوادگی به ما ملحق شوی؟
+relax | استراحت کردن، آرام گرفتن | On Sundays I just *relax* at home. | یکشنبه‌ها فقط توی خانه استراحت می‌کنم.
+enjoy | لذت بردن | Did you *enjoy* the concert? | از کنسرت لذت بردی؟
+collect | جمع کردن، کلکسیون کردن | Uncle Farhad *collects* old coins. | عمو فرهاد سکه‌های قدیمی جمع می‌کند.
+outdoors | بیرون، در فضای باز | The children like playing *outdoors*. | بچه‌ها دوست دارند بیرون بازی کنند.
+interested in | علاقه‌مند به | Are you *interested in* old films? | به فیلم‌های قدیمی علاقه داری؟
+@grammar | من عاشق خواندنم: فعل با ing-
+در فارسی بعد از «دوست دارم» می‌گوییم «کتاب بخوانم» یا «کتاب خواندن را». انگلیسی شکل دوم را دوست دارد: خواندن = `reading`.
+
+بعد از `like`، `love`، `hate` و `enjoy` فعل را با `-ing` بیاور:
+`I like reading.` = کتاب خواندن را دوست دارم.
+`She loves dancing.` = او عاشق رقصیدن است.
+`We enjoy cooking together.` = ما از آشپزی با هم لذت می‌بریم.
+`He doesn't like waiting.` = او از منتظر ماندن خوشش نمی‌آید.
+
+بعد از `like` و `love`، فعل با `to` هم درست است: `I like to read.` ولی بعد از `enjoy` فقط `-ing` می‌آید.
+
+بعد از حرف اضافه هم همین‌طور: `I'm interested in learning English.`
+
+اشتباه‌های رایج: `I like read` و `I enjoy to read`. هر دو غلط‌اند؛ بگو `I like reading` و `I enjoy reading`.
+@drill
+I enjoy ___ old films. | watching | watch | to watch | بعد از enjoy فقط فعل با ing می‌آید.
+She loves ___ in the sea. | swimming | swim | swims | بعد از loves فعل با ing می‌آید: swimming.
+Do you like ___ outdoors? | eating | eat | eats | بعد از like فعل خالی نمی‌آید؛ eating درست است.
+He is interested in ___ photos. | taking | take | to take | بعد از حرف اضافه‌ی in فعل ing می‌گیرد.
+We don't enjoy ___ for the bus. | waiting | wait | to wait | enjoy در جمله‌ی منفی هم ing می‌خواهد.
+Dara hates ___ his room. | cleaning | clean | cleans | بعد از hate فعل با ing می‌آید.
+Jack ___ repairing old machines. | enjoys | enjoy | enjoying | فاعل سوم‌شخص مفرد است، پس enjoys.
+Shirin doesn't like ___ alone. | being | be | is | بعد از like شکل ing می‌آید: being.
+@scene | Jack's hobby | سرگرمی جک
+Mina: Wow, Jack! Is this your hobby? | وای جک! این سرگرمی توست؟
+Jack: Yes. I love repairing old projectors in my free time. | آره. عاشق این‌ام که توی وقت آزادم پروژکتورهای قدیمی تعمیر کنم.
+Leo: He collects them! He has eleven! | کلکسیونشان را دارد! یازده تا!
+Jack: My father loved old films. He taught me. What about you, Mina? | پدرم عاشق فیلم‌های قدیمی بود. او یادم داد. تو چی مینا؟
+Mina: I enjoy painting and photography. At home I loved hiking near Bisotun. | من از نقاشی و عکاسی لذت می‌برم. توی شهر خودمان عاشق کوه‌پیمایی نزدیک بیستون بودم.
+Leo: I like solving puzzles. And the key is the best puzzle! | من حل کردن معما را دوست دارم. این کلید هم بهترین معماست!
+Mina: I took a picture of the hotel photo with my camera. Look, Jack. | با دوربینم از عکس توی هتل عکس گرفتم. ببین جک.
+Jack: Oh. Rosewood Street, a long time ago. | آه. خیابان رزوود، خیلی وقت پیش.
+Mina: It is the old building on the corner. What was it? | این همان ساختمان قدیمی سر نبش است. قبلاً چه بود؟
+Jack: I don't know, sorry. Who would like some coffee? | نمی‌دانم، ببخشید. کی قهوه می‌خواهد؟
+Leo: That's strange. Jack never stops talking about old things! | عجیب است. جک که حرفش درباره‌ی چیزهای قدیمی هیچ‌وقت تمام نمی‌شود!
+@questions
+What does Jack do in his free time? | پروژکتور قدیمی تعمیر می‌کند | نقاشی می‌کند | کوه می‌رود
+What does Mina enjoy? | نقاشی | آواز خواندن | باغبانی
+What does Jack say about the building? | می‌گوید نمی‌داند چه بوده | می‌گوید مال پدرش بود | می‌گوید خیلی زشت است
+@culture | A carpet on the grass | یک قالیچه روی چمن
+Iranians love eating outdoors. | ایرانی‌ها عاشق غذا خوردن در فضای بازند.
+We put a carpet or a blanket on the grass, and the picnic starts. | یک قالیچه یا پتو روی چمن می‌اندازیم و پیک‌نیک شروع می‌شود.
+Somebody makes tea, somebody grills kebab, and the children play. | یکی چای دم می‌کند، یکی کباب درست می‌کند و بچه‌ها بازی می‌کنند.
+We don't bring just sandwiches. We bring half of the kitchen! | ما فقط ساندویچ نمی‌بریم. نصف آشپزخانه را با خودمان می‌بریم!

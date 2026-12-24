@@ -1,0 +1,71 @@
+# Friendship | دوستی | 🤝 | review
+@words
+friendship | دوستی، رفاقت | Their *friendship* started at school in Kermanshah. | دوستی‌شان از مدرسه در کرمانشاه شروع شد.
+secret | راز | Can you keep a *secret*? | می‌توانی رازی را نگه داری؟
+support | حمایت کردن، پشتیبانی | My family always *supports* me. | خانواده‌ام همیشه از من حمایت می‌کند.
+trust | اعتماد کردن، اعتماد | I *trust* him with my house keys. | آن‌قدر به او اعتماد دارم که کلید خانه‌ام را بهش می‌دهم.
+loyal | وفادار | A dog is a very *loyal* friend. | سگ دوست خیلی وفاداری است.
+stranger | غریبه | Don't open the door to a *stranger*. | در را به روی غریبه باز نکن.
+get along | با هم خوب کنار آمدن | My cat and my dog *get along* very well. | گربه و سگم خیلی خوب با هم کنار می‌آیند.
+spend time with | وقت گذراندن با | I love *spending time with* my cousins in Kermanshah. | عاشق وقت گذراندن با فامیل‌هایم در کرمانشاهم.
+keep in touch | در تماس ماندن | Let's *keep in touch* after you move. | بعد از اسباب‌کشی‌ات با هم در تماس باشیم.
+in common | مشترک | Shirin and I have a lot *in common*. | من و شیرین وجه مشترک زیادی داریم.
+count on | روی کسی حساب کردن | You can always *count on* your sister. | همیشه می‌توانی روی خواهرت حساب کنی.
+do a favor | لطفی در حق کسی کردن | Could you *do me a favor* and water my plants? | می‌شود لطفی کنی و به گلدان‌هایم آب بدهی؟
+gossip | غیبت کردن، پشت سر حرف زدن | They drink coffee and *gossip* about the neighbors. | قهوه می‌خورند و پشت سر همسایه‌ها حرف می‌زنند.
+joke | شوخی، جوک | Nobody laughed at his *joke*. | هیچ‌کس به جوکش نخندید.
+forgive | بخشیدن | Please *forgive* me, I forgot your birthday. | خواهش می‌کنم مرا ببخش، تولدت را یادم رفت.
+encourage | تشویق کردن، دلگرمی دادن | My teacher *encouraged* me to speak English every day. | معلمم تشویقم کرد هر روز انگلیسی حرف بزنم.
+cheer up | سرحال شدن، سرحال آوردن | *Cheer up*, tomorrow will be a better day! | غصه نخور، فردا روز بهتری است!
+hug | بغل کردن | Grandma *hugged* everyone at the door on Nowruz. | نوروز مادربزرگ دم در همه را بغل کرد.
+close friend | دوست صمیمی | Dara has been my *close friend* since school. | دارا از دوران مدرسه دوست صمیمی من است.
+care about | اهمیت دادن به | Good friends *care about* each other. | دوستان خوب به هم اهمیت می‌دهند.
+@grammar | دوستی که…: who، which، that
+در فارسی برای همه چیز «که» می‌گوییم. در انگلیسی فرق می‌کند:
+برای آدم‌ها `who`، برای چیزها `which`، و `that` معمولاً برای هر دو.
+
+`I have a friend who speaks Kurdish.` = دوستی دارم که کردی حرف می‌زند.
+`This is the key which opens the door.` = این کلیدی است که در را باز می‌کند.
+`The film that we found is old.` = فیلمی که پیدا کردیم قدیمی است.
+
+اشتباه رایج ۱: در فارسی می‌گوییم «مردی که دیدمش». در انگلیسی این «ش» نباید بیاید:
+`The man that I saw him` ❌. درست: `The man that I saw`.
+`The book that I bought it` ❌. درست: `The book that I bought`.
+
+اشتباه رایج ۲: برای آدم `which` نگو: `the woman which helped me` ❌. درست: `the woman who helped me`.
+
+بعد از `everything` و `something` معمولاً `that` می‌آید، نه `what`:
+`Everything that he said was true.` = هر چیزی که گفت راست بود.
+@drill
+I have a friend ___ lives in Canada. | who | which | where | برای آدم‌ها who می‌آید.
+The cup ___ is on the table is mine. | which | who | where | cup چیز است، پس which.
+The man that I ___ yesterday was kind. | met | met him | him met | ضمیر him تکرار نمی‌شود: that I met.
+This is the café ___ sells saffron ice cream. | that | who | where | فاعلِ sells خودِ کافه است: that.
+Sara is the woman ___ helped me on my first day. | who | which | she | برای آدم who می‌آید.
+The book that I bought ___ very good. | is | it is | are | نهاد book است و it تکرار نمی‌شود.
+People who ___ secrets are good friends. | keep | keeps | they keep | people جمع است و they تکرار نمی‌شود.
+Everything ___ he said was true. | that | who | what | بعد از everything کلمه‌ی that می‌آید.
+@scene | The Truth at the Café | حقیقت در کافه
+Mina: I have a secret, and I can't keep it anymore. | من رازی دارم و دیگر نمی‌توانم نگهش دارم.
+Olivia: You can trust us. What is it? | می‌توانی به ما اعتماد کنی. چی شده؟
+Mina: The man who is buying our street is Mr. Bennett. And I'm the designer who is drawing his plan. | مردی که دارد خیابانمان را می‌خرد آقای بنت است. و طراحی که دارد نقشه‌اش را می‌کشد منم.
+Jack: So the plan that everyone is afraid of is your plan? | پس نقشه‌ای که همه ازش می‌ترسند نقشه‌ی توست؟
+Mina: It's my job, Jack. I wanted to tell you. Please forgive me. | کارم است، جک. می‌خواستم بهتان بگویم. خواهش می‌کنم مرا ببخشید.
+Leo: Is this a joke? You're our friend! | شوخی می‌کنی؟ تو دوست مایی!
+Olivia: She is, Leo. A close friend is someone who tells the truth, even late. | هست، لئو. دوست صمیمی کسی است که حقیقت را می‌گوید، حتی دیر.
+Mina: In Kermanshah, we say a guest is a gift. You took me in when I was a stranger. I won't forget that. | در کرمانشاه می‌گوییم مهمان هدیه است. شما وقتی غریبه بودم مرا پذیرفتید. این را فراموش نمی‌کنم.
+Olivia: Cheer up. Come here, I need to hug you. | غصه نخور. بیا اینجا، باید بغلت کنم.
+Leo: You can do us a favor, Mina. You can be our spy! | می‌توانی یک لطفی به ما بکنی، مینا. می‌توانی جاسوس ما باشی!
+Mina: No, Leo. But you can count on me. I'll look for a plan that saves the Aurora. | نه، لئو. ولی می‌توانید روی من حساب کنید. دنبال نقشه‌ای می‌گردم که آرورا را نجات بدهد.
+Jack: Then we should all be honest. | پس همه‌مان باید روراست باشیم.
+Mina: Do you have a secret, too, Jack? | تو هم رازی داری، جک؟
+Jack: Everybody has secrets. More coffee? | همه راز دارند. باز هم قهوه؟
+@questions
+What secret does Mina tell her friends? | She is drawing Mr. Bennett's plan. | She has bought the cinema. | She is leaving the street.
+What does Olivia do? | She hugs Mina. | She closes the café. | She calls Mr. Bennett.
+What does Mina want to find? | a plan that saves the Aurora | a new job in another city | a cheaper apartment
+@culture | Friends Under the Bridge | دوستان زیر پل
+In Isfahan there is a beautiful old bridge called Khaju. | در اصفهان پل قدیمی و زیبایی هست به اسم خواجو.
+It is a bridge, but it is also a place where friends hang out. | پل است، ولی جایی هم هست که دوستان دور هم جمع می‌شوند.
+In the evening, people who love singing stand under it and sing. | عصرها کسانی که عاشق آوازند زیرش می‌ایستند و می‌خوانند.
+Strangers stop, listen, and sometimes sing along. | غریبه‌ها می‌ایستند، گوش می‌دهند و گاهی هم همراهی می‌کنند.

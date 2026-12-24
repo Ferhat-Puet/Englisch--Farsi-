@@ -1,0 +1,66 @@
+# Emails and messages | ایمیل و پیام | 📧 | work
+@words
+text | پیامک، پیام دادن | I got a *text* from my cousin in Kermanshah. | از دخترخاله‌ام در کرمانشاه پیامک داشتم.
+attach | پیوست کردن، ضمیمه کردن | I *attached* two photos to the email. | دو تا عکس به ایمیل پیوست کردم.
+send | فرستادن | I'll *send* you the address. | آدرس را برایت می‌فرستم.
+receive | دریافت کردن | Did you *receive* my letter? | نامه‌ام به دستت رسید؟
+reply | جواب دادن | He never *replies* to my emails. | او هیچ‌وقت به ایمیل‌هایم جواب نمی‌دهد.
+forward | فوروارد کردن، ارسال برای دیگری | Can you *forward* this email to Grace? | می‌شود این ایمیل را برای گریس فوروارد کنی؟
+delete | پاک کردن، حذف کردن | I *deleted* all the old photos from my phone. | همه‌ی عکس‌های قدیمی را از گوشی‌ام پاک کردم.
+subject | موضوع | Write a short *subject* for your email. | برای ایمیلت یک موضوع کوتاه بنویس.
+inbox | صندوق ورودی | There are sixty new emails in my *inbox*. | شصت ایمیل جدید توی صندوق ورودی‌ام هست.
+document | سند، مدرک | Please read this *document* before the meeting. | لطفاً قبل از جلسه این سند را بخوانید.
+copy | کپی، نسخه | I need a *copy* of your passport. | یک کپی از پاسپورتتان لازم دارم.
+link | لینک، پیوند | Click on the *link* to watch the video. | برای دیدن ویدئو روی لینک کلیک کن.
+sign | امضا کردن | Please *sign* here at the bottom. | لطفاً این پایین را امضا کنید.
+urgent | فوری | It is *urgent*. Please call me now. | فوری است. لطفاً همین الان به من زنگ بزن.
+promise | قول دادن | I'll be home for Nowruz, I *promise*. | قول می‌دهم نوروز خانه باشم.
+offer | تعارف کردن، پیشنهاد کمک دادن | Shirin *offered* me a cup of tea. | شیرین یک فنجان چای به من تعارف کرد.
+contact | تماس گرفتن با | You can *contact* us by phone or email. | می‌توانید با تلفن یا ایمیل با ما تماس بگیرید.
+Best regards | با احترام (پایان نامه) | I finish work emails with "*Best regards*, Mina". | من ایمیل‌های کاری را با «با احترام، مینا» تمام می‌کنم.
+information | اطلاعات | We need more *information* about the house. | درباره‌ی خانه اطلاعات بیشتری لازم داریم.
+right away | فوراً، همین الان | I'll do it *right away*. | همین الان انجامش می‌دهم.
+@grammar | قول و پیشنهاد کمک: will
+وقتی همان لحظه تصمیم می‌گیری، کمک پیشنهاد می‌کنی یا قول می‌دهی، `will` بگو. کوتاهش `'ll` است. در فارسی معمولاً همان زمان حال را می‌گوییم:
+
+`I'll help you.` = کمکت می‌کنم.
+`I'll send it right away.` = همین الان می‌فرستمش.
+`We'll call you tomorrow.` = فردا به شما زنگ می‌زنیم.
+
+منفی‌اش `won't` است:
+`I won't forget, I promise.` = یادم نمی‌رود، قول می‌دهم.
+
+فرقش با `going to`: آن برای برنامه‌ی از قبل است و `will` برای تصمیم همین لحظه.
+`The phone is ringing.` `I'll get it!` = تلفن زنگ می‌زند. من برمی‌دارم!
+
+اشتباه رایج: از روی فارسی می‌گوییم `I help you` یا `I send it now`. برای پیشنهاد و قول بگو `I'll help you`. بعد از `will` هم فعل ساده و بدون `to` است: نه `I will to send`.
+@drill
+That bag looks heavy. I ___ help you. | 'll | am | going | همین لحظه کمک پیشنهاد می‌کنیم: I'll help.
+I'll ___ you the document right away. | send | sending | to send | بعد از will فعل ساده و بدون to می‌آید.
+I ___ tell anyone. I promise! | won't | don't will | not will | منفی will می‌شود won't.
+Sara will ___ you tomorrow. | contact | contacts | contacting | بعد از will فعل s نمی‌گیرد.
+___ you sign this, please? | Will | Are | Have | درخواست با فعل ساده: Will you sign?
+Don't worry, we ___ be late. | won't | aren't | don't | قول می‌دهیم که دیر نکنیم: won't be.
+"The phone is ringing!" "OK, I'll ___ it." | answer | answered | to answer | تصمیم همین لحظه با will و فعل ساده.
+He ___ reply today, he promised. | will | wills | is | will برای همه یکسان است و s نمی‌گیرد.
+@scene | An email from Mr. Bennett | ایمیلی از آقای بنت
+Grace: Good morning, Mina! How was your Saturday? | صبح بخیر مینا! شنبه چطور بود؟
+Mina: Wet! We tried my key in a big door, but the lock was new. | خیس! کلیدم را توی یک در بزرگ امتحان کردیم، ولی قفلش نو بود.
+Grace: Oh, no. Look, there is an urgent email in your inbox. | ای وای. ببین، یک ایمیل فوری توی صندوق ورودی‌ات هست.
+Mina: I'll open it right away. The subject is "Rosewood Street, first documents". | همین الان بازش می‌کنم. موضوعش «خیابان رزوود، اولین مدارک» است.
+Grace: From Mr. Bennett! Forward it to me, please. I'll print a copy. | از آقای بنت! لطفاً برایم فورواردش کن. یک نسخه چاپ می‌کنم.
+Mina: He attached an old map. Look, the building on the corner has a name: "Aurora"! | یک نقشه‌ی قدیمی پیوست کرده. ببین، ساختمان سر نبش اسم دارد: «آرورا»!
+Grace: Aurora? He didn't send any information about that. | آرورا؟ درباره‌ی آن هیچ اطلاعاتی نفرستاده.
+Mina: "A" for Aurora. Like the letter on my key! | «A» مثل آرورا. مثل حرف روی کلید من!
+Grace: Be careful, Mina. He is our client. | مواظب باش مینا. او مشتری ماست.
+Mina: I will, I promise. I'll reply and say thank you. | هستم، قول می‌دهم. جوابش را می‌دهم و تشکر می‌کنم.
+Grace: Wait, here is a second email: "Please delete the map. It was a mistake." | صبر کن، یک ایمیل دوم آمد: «لطفاً نقشه را پاک کنید. اشتباه شده بود.»
+@questions
+What did Mr. Bennett attach to his email? | یک نقشه‌ی قدیمی | یک عکس از خودش | صورت‌حساب
+What is the name of the building on the corner? | آرورا | هاربر | رزوود
+What does Mr. Bennett want in his second email? | نقشه را پاک کنند | نقشه را امضا کنند | نقشه را چاپ کنند
+@culture | Happy New Year in March | سال نو مبارک، در ماه مارس
+In March, my phone is full of messages from Iran. | ماه مارس گوشی من پر از پیام از ایران است.
+Everyone writes "Nowruz mobarak!" It means "Happy Nowruz!" | همه می‌نویسند «نوروز مبارک!»
+We wish each other a year full of health and happiness. | برای هم سالی پر از سلامتی و شادی آرزو می‌کنیم.
+Write "Nowruz mobarak" to an Iranian colleague. You'll make them very happy! | برای یک همکار ایرانی بنویس «نوروز مبارک». خیلی خوشحالش می‌کنی!

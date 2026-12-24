@@ -1,0 +1,68 @@
+# Weather and seasons | آب‌وهوا و فصل‌ها | ⛅ | daily
+@words
+weather | هوا، آب‌وهوا | The *weather* is bad today. It is raining. | امروز هوا بد است. دارد باران می‌بارد.
+sun | خورشید، آفتاب | The *sun* is yellow and very hot. | خورشید زرد و خیلی داغ است.
+sunny | آفتابی | It is *sunny*. Take your hat. | آفتابی است. کلاهت را بردار.
+rain | باران، باران آمدن | I need my umbrella in the *rain*. | در باران چترم را لازم دارم.
+snow | برف، برف آمدن | There is white *snow* on the mountains of Kermanshah. | روی کوه‌های کرمانشاه برف سفید نشسته است.
+wind | باد | The *wind* takes my hat! | باد کلاهم را می‌برد!
+cloud | ابر | There isn't one *cloud* in the blue sky. | حتی یک ابر هم در آسمان آبی نیست.
+cold | سرد، سرماخوردگی | It is *cold*. Put on your coat. | سرد است. پالتویت را بپوش.
+hot | داغ، خیلی گرم | Be careful, the tea is very *hot*. | مواظب باش، چای خیلی داغ است.
+warm | گرم | My bed is *warm*, and I don't want to get up. | تختم گرم است و نمی‌خواهم بلند شوم.
+cool | خنک، باحال | The nights are *cool* after a hot day. | بعد از یک روز داغ، شب‌ها خنک‌اند.
+spring | بهار | In Iran, the new year starts in *spring*. | در ایران سال نو در بهار شروع می‌شود.
+summer | تابستان | It is very hot in *summer*. | تابستان هوا خیلی گرم است.
+fall | پاییز | In *fall*, the trees are red and yellow. | پاییز درخت‌ها قرمز و زردند.
+winter | زمستان | It snows here in *winter*. | اینجا زمستان برف می‌آید.
+season | فصل | Spring is Shirin's favorite *season*. | بهار فصل مورد علاقه‌ی شیرین است.
+month | ماه (سال) | January is the first *month* of the year. | ژانویه اولین ماه سال است.
+year | سال | There are four seasons in a *year*. | هر سال چهار فصل دارد.
+sky | آسمان | At night, the *sky* is black. | شب‌ها آسمان سیاه است.
+storm | توفان | Close the windows! A big *storm* is coming. | پنجره‌ها را ببند! توفان بزرگی در راه است.
+@grammar | هوا و ساعت با it is
+در فارسی می‌گوییم «سرد است» و جمله فاعل ندارد. در انگلیسی جمله فاعل می‌خواهد، پس `it` را می‌گذاریم. این `it` معنی خاصی ندارد و فقط جای خالی را پر می‌کند.
+`It is cold.` یعنی «سرد است.»
+`It is nine o'clock.` یعنی «ساعت نه است.»
+`It is Monday.` یعنی «دوشنبه است.»
+
+اشتباه رایج ما: `Is cold today.` همیشه با `It` شروع کن.
+
+باران و برف در انگلیسی خودشان فعل‌اند. «باران می‌آید» را با `come` نساز:
+`It is raining.` یعنی «دارد باران می‌آید.»
+`It snows in winter.` یعنی «زمستان برف می‌آید.»
+
+فرق این دو را هم ببین:
+`It is cold.` یعنی «هوا سرد است.»
+`I am cold.` یعنی «سردم است.»
+
+سؤال: `Is it cold today?` یعنی «امروز سرد است؟»
+@drill
+___ is Monday today. | It | He | There | برای روز و ساعت و هوا فاعل It لازم است.
+___ raining. Take an umbrella. | It's | Is | Its | شکل کوتاه It is می‌شود It's و It حذف نمی‌شود.
+Is ___ hot in Kermanshah in summer? | it | there | the | در سؤال هم it لازم است.
+It ___ in winter here. | snows | snow | is snow | فعل snow با it حرف s می‌گیرد.
+___ ten o'clock now. | It is | There are | Is | ساعت را با It is می‌گوییم.
+I need a coat. I ___ cold. | am | have | is | «سردم است» می‌شود I am cold.
+It ___ sunny today. The sky is dark. | isn't | doesn't | not | صفت sunny با is منفی می‌شود: isn't.
+Look at the street! It is ___. | raining | rain | rains | بعد از is فعل ing می‌گیرد.
+@scene | The storm | توفان
+Mina: The sky is very dark today. Is it always cold in fall? | آسمون امروز خیلی تاریکه. پاییز همیشه سرده؟
+Jack: No, it is usually cool and sunny. But a storm is coming. | نه، معمولاً خنک و آفتابیه. ولی توفان تو راهه.
+Mina: Look! It is raining now. | ببین! داره بارون میاد.
+Jack: And the wind is very bad. Close the window! | باد هم خیلی شدیده. پنجره رو ببند!
+Mina: In Kermanshah, we have rain in spring, and snow in winter. | ما توی کرمانشاه بهارها بارون داریم و زمستون‌ها برف.
+Jack: Snow? In Iran? Isn't it always hot there? | برف؟ توی ایران؟ اونجا همیشه گرم نیست؟
+Mina: No! Everyone here says that. Oh! The lights! | نه! اینجا همه همین رو می‌گن. ای وای! برق رفت!
+Jack: It is the storm. All the houses are dark. | از توفانه. همه‌ی خونه‌ها تاریکن.
+Mina: Not all, Jack. Look at the big old building on the corner. There is a light! | همه نه، جک. اون ساختمون بزرگ قدیمی سر نبش رو ببین. اونجا یه نوره!
+@questions
+به گفته‌ی جک، پاییز اینجا معمولاً چطور است؟ | خنک و آفتابی | خیلی داغ | برفی
+جک درباره‌ی ایران چه فکر می‌کرد؟ | همیشه گرم است | همیشه باران می‌آید | همیشه سرد است
+وقتی برق می‌رود، کجا نور هست؟ | در ساختمان قدیمی سر نبش | در کافه‌ی اولیویا | در آپارتمان مینا
+@culture | Four real seasons | چهار فصل واقعی
+Many people think it is always hot in Iran. | خیلی‌ها فکر می‌کنند ایران همیشه گرم است.
+But Kermanshah is near the Zagros Mountains, and it has four real seasons. | ولی کرمانشاه نزدیک کوه‌های زاگرس است و چهار فصل واقعی دارد.
+In winter, it is cold, and sometimes it snows. | زمستان سرد است و گاهی برف می‌آید.
+In spring, it rains, and the hills are green. | بهار باران می‌آید و تپه‌ها سبز می‌شوند.
+Spring is the best time to visit! | بهار بهترین وقت برای سفر است!

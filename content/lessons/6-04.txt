@@ -1,0 +1,69 @@
+# In the press | در مطبوعات | 📰 | daily
+@words
+front page | صفحه‌ی اول | Her photo was on the *front page* of every newspaper. | عکسش صفحه‌ی اول همه‌ی روزنامه‌ها بود.
+tabloid | روزنامه‌ی زرد | Don't believe everything you read in the *tabloids*. | هر چیزی را که در روزنامه‌های زرد می‌خوانی باور نکن.
+scoop | خبر دست‌اول، خبر اختصاصی | The young reporter got the *scoop* of the year. | خبرنگار جوان خبر اختصاصی سال را به دست آورد.
+press conference | نشست خبری، کنفرانس مطبوعاتی | The coach held a *press conference* after the game. | مربی بعد از بازی نشست خبری برگزار کرد.
+off the record | غیررسمی، غیرقابل انتشار | He told me *off the record* that he's leaving. | خارج از مصاحبه به من گفت که دارد می‌رود.
+coverage | پوشش خبری | The earthquake got *coverage* around the world. | زلزله در سراسر جهان پوشش خبری پیدا کرد.
+columnist | ستون‌نویس روزنامه | She's a *columnist* who writes about food and travel. | او ستون‌نویسی است که درباره‌ی غذا و سفر می‌نویسد.
+allegation | ادعا، اتهام اثبات‌نشده | The minister denied all the *allegations*. | وزیر همه‌ی اتهام‌ها را رد کرد.
+spokesperson | سخنگو | A company *spokesperson* refused to comment. | سخنگوی شرکت از اظهارنظر خودداری کرد.
+backlash | واکنش منفی شدید | The ad was removed after a *backlash* online. | بعد از واکنش منفی در فضای مجازی، آگهی را برداشتند.
+go public | علنی کردن، رسانه‌ای کردن | She decided to *go public* with her story. | تصمیم گرفت داستانش را علنی کند.
+make headlines | خبرساز شدن | A tiny village in the Zagros *made headlines* with its honey. | روستای کوچکی در زاگرس با عسلش خبرساز شد.
+slam | به‌شدت انتقاد کردن از | Critics *slammed* the film for its weak ending. | منتقدان فیلم را به‌خاطر پایان ضعیفش کوبیدند.
+vow | عهد کردن، سوگند خوردن | He *vowed* never to gamble again. | عهد کرد دیگر هرگز قمار نکند.
+plea | التماس، درخواست عاجزانه | The mother made a *plea* for her son's return. | مادر عاجزانه درخواست کرد که پسرش را برگردانند.
+probe | تحقیق رسمی، بررسی | The police opened a *probe* into the missing money. | پلیس درباره‌ی پول گمشده تحقیقی را آغاز کرد.
+biased | جانبدارانه، مغرضانه | That article is totally *biased* against teachers. | آن مقاله کاملاً علیه معلم‌ها جانبدارانه است.
+retract | پس گرفتن (حرف یا خبر) | The paper had to *retract* the story and apologize. | روزنامه مجبور شد خبر را پس بگیرد و عذرخواهی کند.
+press release | بیانیه‌ی مطبوعاتی | We'll send out a *press release* tomorrow morning. | فردا صبح بیانیه‌ی مطبوعاتی می‌فرستیم.
+misquote | نقل‌قول اشتباه کردن | They *misquoted* Sara; she never said that. | حرف سارا را اشتباه نقل کردند؛ او هرگز این را نگفت.
+@grammar | زبان تیترها
+تیتر انگلیسی دستور زبان خودش را دارد. در فارسی هم در تیتر فعل را حذف می‌کنیم: «سه کشته در تصادف».
+۱. `a / an / the` و `be` حذف می‌شوند:
+`Actress found alive` = `An actress was found alive.` (بازیگر زنده پیدا شد.)
+۲. زمان حال یعنی گذشته‌ی نزدیک:
+`Mayor resigns` = `The mayor has resigned.` (شهردار استعفا داد.)
+۳. `to` + فعل یعنی آینده:
+`Cinema to reopen` = `The cinema is going to reopen.` (سینما دوباره باز می‌شود.)
+۴. کلمه‌های کوتاه و محکم: `probe` (تحقیق)، `slam` (انتقاد شدید)، `vow` (عهد کردن)، `axe` (حذف کردن).
+اشتباه رایج: فارسی‌زبان‌ها `Three killed in crash` را «سه نفر کشتند» می‌فهمند. این مجهول است: `Three people were killed`، یعنی «سه نفر کشته شدند».
+یادت باشد: این زبان فقط مال تیتر است؛ در مکالمه و ایمیل جمله‌ی کامل بگو.
+@drill
+"President to visit Paris" means the president ___ Paris. | is going to visit | visited | has visited | در تیتر `to` + فعل یعنی آینده.
+"Two hurt in fire" means two people ___. | were hurt | hurt others | will be hurt | `were` حذف شده و جمله مجهول است.
+"Star quits show" means the star ___ the show. | has quit | will quit | never quit | زمان حال در تیتر یعنی اتفاقی که تازه افتاده است.
+"Mayor slams plan" means the mayor ___ the plan. | strongly criticized | happily supported | quietly signed | `slam` در تیتر یعنی انتقاد شدید.
+A typical headline: "Bank robber ___ in airport" | arrested | was being arrest | he arrested | `was` حذف می‌شود و فقط شکل سوم فعل می‌ماند.
+A typical headline about next month: "Old bazaar ___ in June" | to reopen | reopened yesterday | was reopening | آینده در تیتر با `to` نشان داده می‌شود.
+Full sentence: ___ dog has saved a little boy. | A | An | Some of | در جمله‌ی کامل حرف تعریف لازم است، برخلاف تیتر.
+"Police launch probe" means the police have started ___. | an investigation | a rocket | a party | `probe` کلمه‌ی کوتاه تیترها برای `investigation` است.
+@scene | Front Page | صفحه‌ی اول
+Leo: Wake up, everybody! We're on the front page! | بیدار شید، همه! ما صفحه‌ی اولیم!
+Olivia: Give me that. "Residents slam plan, vow to save cinema." Wow. | بدش به من. «انتقاد شدید ساکنان از طرح؛ عهد نجات سینما». واو.
+Jack: "Neighbor in love with old projector." They misquoted me. I said "I respect it." | «همسایه عاشق پروژکتور قدیمی». حرفم رو اشتباه نقل کردن. من گفتم «براش احترام قائلم».
+Mina: You said love, Jack. I was standing right there. | گفتی عاشقشم، جک. من همون‌جا ایستاده بودم.
+Olivia: Here's a tabloid. "Mystery actress to return?" Who told them that? | این هم یه روزنامه‌ی زرد. «بازگشت بازیگر مرموز؟» کی این رو بهشون گفته؟
+Mina: Not me! Nora asked about Eleanor, but I said it was off the record. | من نه! نورا درباره‌ی النور پرسید، ولی گفتم غیرقابل انتشاره.
+Nora: And I kept my word. Morning, everyone. The tabloids got it from somebody else. | منم سر قولم موندم. صبح بخیر، همگی. روزنامه‌های زرد از یکی دیگه شنیدن.
+Jack: From who? | از کی؟
+Nora: No idea. But it's the scoop of the year, and they'll be here by lunch. | نمی‌دونم. ولی خبر اختصاصی ساله و تا ظهر می‌ریزن این‌جا.
+Olivia: Poor Eleanor. She hates cameras. | بیچاره النور. از دوربین متنفره.
+Mina: Then we go public first. We hold a press conference about the cinema, not about her. | پس اول خودمون علنیش می‌کنیم. یه نشست خبری می‌ذاریم درباره‌ی سینما، نه درباره‌ی اون.
+Nora: Smart. Control the story or it controls you. | هوشمندانه‌ست. یا تو داستان رو کنترل می‌کنی یا اون تو رو.
+Jack: What does Mr. Bennett say about all this? | آقای بنت درباره‌ی این‌ها چی می‌گه؟
+Nora: Nothing yet. His spokesperson hung up on me. Twice. | هنوز هیچی. سخنگوش تلفن رو روم قطع کرد. دو بار.
+Leo: Mina, your phone's ringing. It says "Grace, Boss." | مینا، گوشیت داره زنگ می‌خوره. نوشته «گریس، رئیس».
+Mina: Oh no. Hello, Grace? Yes. Yes, I've seen the paper. | وای نه. الو، گریس؟ بله. بله، روزنامه رو دیدم.
+Mina: She wants me in her office in one hour. And she didn't say good morning. | می‌خواد یه ساعت دیگه توی دفترش باشم. و صبح بخیر هم نگفت.
+@questions
+What is Jack unhappy about? | The paper changed his words | His photo looks old | He wasn't mentioned
+Why does Mina want a press conference? | To control the story | To make Eleanor famous again | To attack Nora
+Who calls Mina at the end? | Her boss | Mr. Bennett's spokesperson | A tabloid reporter
+@culture | Words that travel | کلمه‌هایی که سفر می‌کنند
+You already use Persian words in English without knowing it. | شما همین حالا بدون این‌که بدانید در انگلیسی کلمه‌های فارسی به کار می‌برید.
+"Bazaar" and "caravan" both come from Persian. | هم «بازار» و هم «کاروان» از فارسی آمده‌اند.
+News, stories, and goods once travelled along the same roads as those words. | روزگاری خبرها، قصه‌ها و کالاها از همان راه‌هایی می‌رفتند که این کلمه‌ها رفتند.
+When a friend says "bazaar," I can almost smell the spices of Kermanshah. | وقتی دوستی می‌گوید «بازار»، انگار بوی ادویه‌های کرمانشاه به مشامم می‌رسد.

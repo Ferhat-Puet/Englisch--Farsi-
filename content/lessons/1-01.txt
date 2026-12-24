@@ -1,0 +1,70 @@
+# Hello and goodbye | سلام و خداحافظ | 👋 | daily
+@words
+hello | سلام | *Hello*! I am Mina. | سلام! من مینا هستم.
+hi | سلام (خودمانی) | *Hi*, Sara! How are you? | سلام سارا! چطوری؟
+good morning | صبح بخیر | *Good morning*! Coffee, please. | صبح بخیر! یک قهوه، لطفاً.
+good evening | عصر بخیر، شب بخیر (هنگام سلام) | *Good evening*, Mrs. Finch. Please come in. | عصر بخیر خانم فینچ. بفرمایید تو.
+goodbye | خداحافظ | *Goodbye*, Olivia! See you tomorrow. | خداحافظ اولیویا! فردا می‌بینمت.
+bye | خداحافظ (خودمانی)، فعلاً | *Bye*, Mom! I love you. | خداحافظ مامان! دوستت دارم.
+good night | شب بخیر (هنگام خداحافظی یا خواب) | *Good night*, Leo. Sleep well. | شب بخیر لئو. خوب بخوابی.
+yes | بله، آره | *Yes*, I am ready. | بله، آماده‌ام.
+no | نه | *No*, I am not Olivia. | نه، من اولیویا نیستم.
+please | لطفاً | One Persian tea, *please*. | یک چای ایرانی، لطفاً.
+thank you | ممنون، متشکرم | *Thank you* for the tea. | ممنون بابت چای.
+you're welcome | خواهش می‌کنم (در جواب تشکر) | Thank you! – *You're welcome*. | ممنون! – خواهش می‌کنم.
+excuse me | ببخشید (برای جلب توجه) | *Excuse me*, are you Mr. Bennett? | ببخشید، شما آقای بنت هستید؟
+sorry | ببخشید، متأسفم | I am late. I am *sorry*. | دیر کردم. ببخشید.
+name | اسم، نام | My *name* is Farhad. | اسم من فرهاد است.
+I | من | *I* am from Kermanshah. | من اهل کرمانشاه هستم.
+you | تو، شما | Are *you* okay? | حالت خوب است؟
+how are you | حالت چطور است؟، چطوری؟ | Hi, Olivia! *How are you*? | سلام اولیویا! حالت چطور است؟
+fine | خوب | I am *fine*, thank you. | خوبم، ممنون.
+nice to meet you | از آشنایی‌ات خوشوقتم | My name is Jack. *Nice to meet you*. | اسم من جک است. از آشنایی‌ات خوشوقتم.
+@grammar | من هستم، تو هستی: I am / you are
+در فارسی فعل «هستم» آخر جمله می‌آید: «من مینا هستم».
+در انگلیسی `am` و `are` بلافاصله بعد از `I` و `you` می‌آیند.
+`I am Mina.` یعنی «من مینا هستم.»
+`You are Jack.` یعنی «تو جک هستی.»
+
+در فارسی می‌توانی فقط بگویی «خوبم». در انگلیسی `I` را نمی‌شود حذف کرد:
+`I am fine.` درست است، ولی `Am fine.` غلط است.
+یادت باشد `I` همیشه با حرف بزرگ نوشته می‌شود.
+
+کلمه‌ی `you` هم «تو» است و هم «شما». پس با مشتری و دوست یک‌جور حرف می‌زنی.
+
+برای سؤال، جای دو کلمه را عوض کن:
+`Are you okay?` یعنی «حالت خوب است؟»
+
+برای منفی کردن `not` بیاور:
+`I am not Olivia.` یعنی «من اولیویا نیستم.»
+
+در گفتار کوتاهشان می‌کنند: `I'm` و `you're`.
+@drill
+I ___ Mina. | am | is | are | با I همیشه am می‌آید.
+You ___ my friend. | are | am | is | با you همیشه are می‌آید.
+___ am fine, thank you. | I | You | My | قبل از am فقط I می‌آید و نمی‌شود حذفش کرد.
+Are ___ Jack? | you | I | your | فعل are با you می‌آید؛ your یعنی «مالِ تو».
+I am ___ Olivia. I am Mina. | not | no | don't | برای منفی کردن am از not استفاده می‌کنیم.
+___ you okay? | Are | Am | Is | سؤال با you با Are شروع می‌شود.
+Hello! ___ Leo. | I'm | You | I | شکل کوتاه I am می‌شود I'm؛ بدون فعل، جمله ناقص است.
+Yes, you ___ right. | are | is | am | با you از are استفاده می‌کنیم.
+@scene | A dark street | یک خیابان تاریک
+Mina: Excuse me. Hello! | ببخشید. سلام!
+Jack: Good evening! Are you okay? | عصر بخیر! حالت خوبه؟
+Mina: Yes, I am fine, thank you. I am Mina. | بله، خوبم، ممنون. من مینا هستم.
+Jack: Hi, Mina. My name is Jack. | سلام مینا. اسم من جکه.
+Mina: Nice to meet you, Jack. | از آشنایی‌ات خوشوقتم، جک.
+Jack: You are my new neighbor! Welcome to Rosewood Street. | تو همسایه‌ی جدید منی! به خیابان رزوود خوش آمدی.
+Mina: Thank you. But the street is very dark. | ممنون. ولی خیابان خیلی تاریکه.
+Jack: Yes. Sorry! The lamps are old. No light. | آره. ببخشید! چراغ‌ها قدیمی‌ان. روشن نمی‌شن.
+Mina: No light? Why? | روشن نمی‌شن؟ چرا؟
+Jack: Good question. Good night, Mina! | سؤال خوبیه. شب بخیر مینا!
+@questions
+جک کیست؟ | همسایه‌ی مینا | برادر مینا | رئیس مینا
+مشکل خیابان چیست؟ | تاریک است و چراغ‌ها روشن نمی‌شوند | خیلی شلوغ است | خیلی کثیف است
+جک در آخر به مینا چه می‌گوید؟ | شب بخیر | صبح بخیر | خواهش می‌کنم
+@culture | Hello in Iran | سلام در ایران
+In Iran, we say "salaam". It is our hello. | در ایران می‌گوییم «سلام». این همان hello ماست.
+Then we ask: "How are you? How is your family?" | بعد می‌پرسیم: «حالت چطور است؟ خانواده خوب‌اند؟»
+We ask two or three times, with a smile. | دو سه بار می‌پرسیم، با لبخند.
+It is our way to say: you are important to me. | این‌طوری می‌گوییم: تو برایم مهمی.

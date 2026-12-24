@@ -1,0 +1,68 @@
+# Slang | زبان کوچه‌بازاری | 😎 | film
+@words
+dude | رفیق، پسر (خطاب خودمانی) | *Dude*, you left your phone in my car. | رفیق، گوشیت رو توی ماشینم جا گذاشتی.
+legit | واقعی، درست‌حسابی | Is this website *legit*, or is it a scam? | این سایت درست‌حسابی است یا کلاهبرداری؟
+bummer | ضدحال، حیف شد | You can't come to the party? What a *bummer*! | نمی‌تونی بیای مهمونی؟ چه ضدحالی!
+no biggie | چیزی نیست، مهم نیست | You broke a glass? *No biggie*. We have plenty. | لیوان شکستی؟ مهم نیست. کلی داریم.
+epic | محشر، ترکوندنی | The party last night was *epic*. | مهمونی دیشب محشر بود.
+cringe | معذب‌کننده، خجالت‌آور | My old photos are so *cringe*. | عکس‌های قدیمیم خیلی خجالت‌آورن.
+ghost someone | ناگهان جواب کسی را ندادن، غیب شدن | We had three dates, and then he *ghosted me*. | سه بار قرار گذاشتیم و بعد یهو غیبش زد و دیگه جواب نداد.
+vibe | حال‌وهوا، انرژی | This teahouse has such a relaxed *vibe*. | این چای‌خونه حال‌وهوای خیلی آرومی داره.
+savage | بی‌رحم و بامزه، کوبنده | Your grandma's reply was *savage*. | جواب مادربزرگت کوبنده بود.
+hype | سروصدا و تبلیغات زیاد، هیاهو | I don't understand the *hype* about that phone. | نمی‌فهمم این همه هیاهو برای اون گوشی چیه.
+bucks | دلار، پول (خودمانی) | Can you lend me twenty *bucks*? | می‌تونی بیست دلار بهم قرض بدی؟
+badass | خفن، دل‌وجگردار | Her aunt is a *badass* who drives a truck. | عمه‌اش زن خفنیه که کامیون می‌رونه.
+nail it | ترکوندن، عالی انجام دادن | You were amazing at the interview. You *nailed it*! | توی مصاحبه عالی بودی. ترکوندی!
+for real | جدی؟، واقعاً | Are you moving to Canada, *for real*? | جدی داری می‌ری کانادا؟
+spill the tea | غیبت‌های داغ را تعریف کردن | Come on, *spill the tea*! Who was she with? | زود باش، تعریف کن ببینم! با کی بود؟
+binge-watch | پشت سر هم سریال دیدن | We *binge-watched* the whole season during Nowruz. | توی تعطیلات نوروز کل فصل رو پشت سر هم دیدیم.
+low-key | یه‌جورایی، بی‌سروصدا | I'm *low-key* jealous of your new apartment. | یه‌جورایی به آپارتمان جدیدت حسودیم می‌شه.
+sketchy | مشکوک، ناجور | Don't park there; the place looks *sketchy*. | اون‌جا پارک نکن؛ جای مشکوکی به نظر میاد.
+flaky | بدقول، غیرقابل‌اعتماد | He's fun but *flaky*; he always cancels. | باحاله ولی بدقوله؛ همیشه قرار رو به هم می‌زنه.
+salty | دلخور، شاکی (سر یک چیز کوچک) | Are you still *salty* because I ate your cake? | هنوز دلخوری چون کیکت رو خوردم؟
+@grammar | شدت دادن خودمانی: `so`، `super`، `way`، `totally`
+در فارسی خودمانی می‌گوییم «خیلی»، «کلی»، «بدجور». انگلیسی خودمانی هم ابزار خودش را دارد:
+`super` / `so` / `pretty` + صفت: `It's super easy.` (خیلی راحته.)
+`way too` + صفت: `This is way too loud.` (این بیش از حد بلنده.)
+`way` + صفت تفضیلی: `She's way smarter than me.` (خیلی باهوش‌تر از منه.)
+`totally` / `literally` + فعل: `I totally forgot!` (پاک یادم رفت!)
+`such a` + اسم: `He's such a nice guy.` (چه پسر خوبیه!)
+واکنش‌های کوتاه: `No way!` (نه بابا!)، `For real?` (جدی؟)، `Tell me about it.` (نگو که دلم خونه!)، `Same.` (منم همین‌طور.)
+اشتباه رایج: `very smarter` ✗؛ قبل از صفت تفضیلی `way` یا `much` می‌آید، نه `very`.
+دام دوم: `so a nice guy` ✗ ← `such a nice guy` ✓
+مواظب باش: این کلمه‌ها مال دوستان است؛ به مشتری `dude` نگو!
+@drill
+This game is ___ better than the old one. | way | very | too | قبل از صفت تفضیلی `way` یا `much` می‌آید، نه `very`.
+Your brother is ___ a funny guy. | such | so | very | قبل از `a` + صفت + اسم کلمه‌ی `such` می‌آید.
+The music is way ___ loud. I can't hear you. | too | much | more | `way too` + صفت یعنی «خیلی بیش از حد».
+I ___ forgot your birthday. Sorry! | totally | way | very | قبل از فعل `totally` می‌آید؛ `very` به فعل نمی‌چسبد.
+"I'm so tired of this snow." "___ me about it!" | Tell | Say | Speak | `Tell me about it!` یعنی «کاملاً می‌فهمم، من هم همین‌طور».
+"I won a car!" "No ___!" | way | road | street | `No way!` یعنی «نه بابا! باورم نمی‌شه».
+Shirin's ghormeh sabzi is ___ good! | so | such | such a | قبل از صفتِ تنها `so` می‌آید.
+The test was ___ easy. I finished in five minutes. | super | much | many | `super` + صفت یعنی «خیلی»؛ `much` قبل از صفت ساده نمی‌آید.
+@scene | Two Million Views | دو میلیون بازدید
+Leo: Dude! Two million views! Your aunt vibes are off the charts! | پسر! دو میلیون بازدید! حس‌وحال خاله‌ایت ترکونده!
+Mina: Is "dude" me? And what are aunt vibes? | «پسر» یعنی من؟ و حس‌وحال خاله‌ای دیگه چیه؟
+Sahar: He means you nailed it. Look, it's your city hall speech, with Mom's old Kurdish song under it. | یعنی ترکوندی. ببین، سخنرانیت توی شهرداریه، با اون آهنگ قدیمی کردی مامان زیرش.
+Mina: Oh no. My face at 0:12. That's so cringe. | وای نه. قیافه‌ام توی ثانیه‌ی دوازده. خیلی ضایع‌ست.
+Leo: It's not cringe, it's epic. Read the comments! | ضایع نیست، محشره. نظرها رو بخون!
+Sahar: "This woman is a badass." "Take my twenty bucks and save that cinema." | «این زن خیلی خفنه.» «بیا این بیست دلار من رو بگیر و اون سینما رو نجات بده.»
+Mina: People are sending money? For real? | مردم دارن پول می‌فرستن؟ جدی؟
+Sahar: For real. Way more than we asked for. | جدی. خیلی بیشتر از چیزی که خواستیم.
+Leo: And this one is savage: "Mr. Crane has the charm of a parking garage." | این یکی هم کوبنده‌ست: «آقای کرین به اندازه‌ی یه پارکینگ طبقاتی جذابیت داره.»
+Mina: Okay, that one I like. | باشه، از این یکی خوشم اومد.
+Sahar: So, spill the tea. What's going on with you and Jack? | خب، تعریف کن ببینم. بین تو و جک چه خبره؟
+Mina: Nothing! He's just… he fixed my window. | هیچی! اون فقط… پنجره‌ام رو تعمیر کرد.
+Sahar: Twelve times, Mina. Nobody's window is that broken. | دوازده بار، مینا. پنجره‌ی هیچ‌کس این‌قدر خراب نیست.
+Leo: Uh, guys? This account looks super sketchy. No name, no photo. | اِ، بچه‌ها؟ این حساب خیلی مشکوکه. نه اسم داره، نه عکس.
+Mina: What does it say? | چی نوشته؟
+Leo: "The reel is safe. Look where Farhad put down his axe." | «جای حلقه امنه. همون‌جایی رو بگرد که فرهاد تیشه‌اش رو زمین گذاشت.»
+@questions
+What is in the video? | Mina's speech and a Kurdish song | Leo's birthday party | Mr. Crane's parking garage
+What are viewers doing besides writing comments? | Sending money | Sending old films | Calling Mr. Crane
+What does the strange comment say about the reel? | It is safe | It is destroyed | It belongs to Crane
+@culture | Warm breath | دمت گرم
+Every language has slang that you can't look up easily. | هر زبانی اصطلاح‌های خودمانی‌ای دارد که راحت در لغت‌نامه پیدا نمی‌شوند.
+In Persian, we say "damet garm" to somebody who has done something great. | در فارسی به کسی که کار فوق‌العاده‌ای کرده می‌گوییم «دمت گرم».
+Word for word, it means "may your breath be warm." | معنی کلمه‌به‌کلمه‌اش این است: «نفست گرم باشد».
+My English friends have started saying it to each other, and it makes my day. | دوستان انگلیسی‌زبانم حالا این را به هم می‌گویند و روزم را می‌سازند.

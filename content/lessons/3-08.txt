@@ -1,0 +1,71 @@
+# Technology and internet | فناوری و اینترنت | 💻 | daily
+@words
+device | دستگاه | You can use this app on any *device*. | می‌توانی این برنامه را روی هر دستگاهی استفاده کنی.
+battery | باتری | My *battery* is almost empty. | باتری‌ام تقریباً خالی است.
+charge | شارژ کردن | I forgot to *charge* my phone last night. | دیشب یادم رفت گوشی‌ام را شارژ کنم.
+screen | صفحه‌ی نمایش، پرده‌ی سینما | The *screen* of my laptop is broken. | صفحه‌ی لپ‌تاپم شکسته.
+download | دانلود کردن | You can *download* the book for free. | می‌توانی کتاب را رایگان دانلود کنی.
+upload | بارگذاری کردن، آپلود کردن | Shirin *uploads* a new cooking video every Friday. | شیرین هر جمعه یک ویدئوی آشپزی جدید آپلود می‌کند.
+click | کلیک کردن | *Click* on the blue button to begin. | برای شروع روی دکمه‌ی آبی کلیک کن.
+log in | وارد حساب شدن | You need your email address to *log in*. | برای وارد شدن به آدرس ایمیلت نیاز داری.
+app | برنامه، اپ | This *app* helps me learn English every day. | این برنامه هر روز در یادگیری انگلیسی کمکم می‌کند.
+connection | اتصال، ارتباط | The internet *connection* is very slow today. | امروز اتصال اینترنت خیلی کند است.
+scroll | اسکرول کردن، بالا و پایین رفتن در صفحه | *Scroll* down to see all the photos. | صفحه را پایین ببر تا همه‌ی عکس‌ها را ببینی.
+install | نصب کردن | It takes five minutes to *install* the program. | نصب برنامه پنج دقیقه طول می‌کشد.
+update | به‌روز کردن | You should *update* your phone tonight. | باید امشب گوشی‌ات را به‌روز کنی.
+file | فایل، پرونده | I sent you the *file* this morning. | امروز صبح فایل را برایت فرستادم.
+crash | از کار افتادن، هنگ کردن | My computer always *crashes* when I'm in a hurry. | کامپیوترم همیشه وقتی عجله دارم هنگ می‌کند.
+website | وب‌سایت، سایت | The menu is on the restaurant's *website*. | منو روی سایت رستوران هست.
+search | جست‌وجو کردن | *Search* for the address online. | آدرس را در اینترنت جست‌وجو کن.
+signal | سیگنال، آنتن | There is no *signal* in the mountains near Paraw. | در کوه‌های اطراف پراو آنتن نیست.
+subtitle | زیرنویس | I watch English films with Persian *subtitles*. | من فیلم‌های انگلیسی را با زیرنویس فارسی می‌بینم.
+keyboard | صفحه‌کلید، کیبورد | Dara spilled tea on his *keyboard*. | دارا روی کیبوردش چای ریخت.
+@grammar | اگر…: جمله‌های شرطی با if
+برای شرطِ واقعی و ممکن، بعد از `if` زمان حال ساده می‌آید.
+
+نتیجه‌ای که همیشه درست است: حال ساده در هر دو طرف.
+`If you heat ice, it melts.` = اگر یخ را گرم کنی، آب می‌شود.
+
+نتیجه‌ای در آینده: `will`.
+`If it rains, we will stay home.` = اگر باران ببارد، خانه می‌مانیم.
+`I will call you if I find it.` = اگر پیدایش کنم، زنگ می‌زنم.
+
+می‌شود دستور هم داد:
+`If it crashes, restart it.` = اگر هنگ کرد، دوباره روشنش کن.
+
+اشتباه رایج ۱: گذاشتن `will` بعد از `if`: `If you will click here` ❌. درست: `If you click here`.
+اشتباه رایج ۲: در فارسی می‌گوییم «اگر دیدی‌اش، بهش بگو» و فعل شکل گذشته دارد. در انگلیسی اینجا گذشته نمی‌آید: `If you see him, tell him.`
+
+وقتی `if` اول جمله است، وسط جمله ویرگول می‌گذاریم. اگر وسط باشد، ویرگول لازم نیست.
+@drill
+If it ___ tomorrow, we will stay home. | rains | will rain | rained | بعد از if زمان حال ساده می‌آید، نه will.
+If you click here, the file ___. | will open | opened | will opens | نتیجه در آینده: will + فعل ساده.
+I will call you if I ___ time. | have | will have | had | بعد از if حال ساده: have.
+If you ___ ice, it melts. | heat | will heat | heated | حقیقت همیشگی: حال ساده.
+If your phone gets wet, ___ it off. | turn | turned | will turn | بعد از شرط می‌شود دستور داد: turn.
+What will you do if she ___ no? | says | will say | say | با she و بعد از if: says.
+If Dara ___ his password, he can't log in. | forgets | will forget | forget | با he فعل s می‌گیرد: forgets.
+We ___ late if we don't leave now. | will be | were | have been | نتیجه در آینده: will be.
+@scene | Page Not Found | صفحه پیدا نشد
+Leo: If you give me your laptop, I'll find the film in two minutes. | اگر لپ‌تاپت را به من بدهی، دو دقیقه‌ای فیلم را پیدا می‌کنم.
+Mina: Here. My battery is almost empty, so be quick. | بگیر. باتری‌ام تقریباً خالی است، پس زود باش.
+Leo: I'm searching for "The Last Light". Nothing. No website, no video. | دارم «آخرین نور» را جست‌وجو می‌کنم. هیچی. نه سایتی، نه ویدئویی.
+Mina: Let me write "Shirin and Farhad" and the name of the cinema. | بگذار بنویسم «شیرین و فرهاد» و اسم سینما.
+Leo: Yes! There is one link. If I click on it, a photo will open. | آره! یک لینک هست. اگر رویش کلیک کنم، یک عکس باز می‌شود.
+Mina: The connection is so slow... Now I see it! It's the Aurora. | اتصال چقدر کند است... حالا می‌بینمش! آروراست.
+Leo: There's a woman in front of the door. Who is she? | یک زن جلوی در ایستاده. کیست؟
+Mina: I can't see her face. If we download the file, we can make it bigger. | صورتش را نمی‌بینم. اگر فایل را دانلود کنیم، می‌توانیم بزرگ‌ترش کنیم.
+Leo: Oh no, it crashed! | وای نه، هنگ کرد!
+Mina: Don't worry. Open the page again. | نگران نباش. دوباره صفحه را باز کن.
+Leo: The screen says "Page not found". | صفحه می‌گوید «صفحه پیدا نشد».
+Mina: That's impossible. It was there a minute ago! | غیرممکن است. همین یک دقیقه پیش بود!
+Leo: Mina... I think somebody has just deleted it. | مینا... فکر کنم یکی همین الان پاکش کرد.
+@questions
+What is wrong with Mina's laptop at the start? | The battery is almost empty. | The screen is broken. | The keyboard is wet.
+What is in the photo? | a woman in front of the Aurora | a man with a projector | Leo's mother in the café
+What does Leo think at the end? | Somebody deleted the page. | Mina closed the laptop. | The photo is fake.
+@culture | Old Technology in Shushtar | فناوری قدیمی در شوشتر
+We think technology means screens and batteries, but it is much older. | فکر می‌کنیم فناوری یعنی صفحه‌ی نمایش و باتری، ولی خیلی قدیمی‌تر است.
+In Shushtar, in the south of Iran, people cut tunnels into the rock for water. | در شوشتر، در جنوب ایران، مردم برای آب در دل سنگ تونل کنده‌اند.
+The water ran through the tunnels and turned the mills. | آب از تونل‌ها می‌گذشت و آسیاب‌ها را می‌چرخاند.
+If you go there, you will hear the water before you see it. | اگر آنجا بروی، صدای آب را قبل از دیدنش می‌شنوی.

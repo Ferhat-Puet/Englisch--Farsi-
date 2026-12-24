@@ -1,0 +1,62 @@
+# Making appointments | قرار گذاشتن | 🗓️ | work
+@words
+appointment | وقت ملاقات، قرار (رسمی) | I have an *appointment* with my dentist at three. | ساعت سه از دندان‌پزشکم وقت دارم.
+available | در دسترس، آزاد | Are you *available* on Thursday morning? | پنجشنبه صبح وقتتان آزاد است؟
+cancel | لغو کردن | I'm sorry, I have to *cancel* our meeting. | متأسفم، باید جلسه‌مان را لغو کنم.
+confirm | تأیید کردن | Please *confirm* the time by email. | لطفاً ساعت را با ایمیل تأیید کنید.
+postpone | عقب انداختن | Sara *postponed* her trip because of the snow. | سارا به خاطر برف سفرش را عقب انداخت.
+calendar | تقویم | Nowruz is already in my *calendar*. | نوروز از الان توی تقویمم هست.
+convenient | مناسب، راحت | Is Monday *convenient* for you? | دوشنبه برایتان مناسب است؟
+arrange | هماهنگ کردن، ترتیب دادن | Can you *arrange* a meeting with the client? | می‌توانی با مشتری یک جلسه هماهنگ کنی؟
+remind | یادآوری کردن | Please *remind* me to call my mother in Kermanshah. | لطفاً یادم بینداز به مادرم در کرمانشاه زنگ بزنم.
+schedule | برنامه‌ی زمانی | My *schedule* is very full this month. | این ماه برنامه‌ام خیلی پر است.
+in advance | از قبل، پیشاپیش | You should book the table two weeks *in advance*. | باید میز را دو هفته از قبل رزرو کنی.
+running late | در حال دیر کردن | Sorry, I'm *running late*. I need ten more minutes. | ببخشید، دارم دیر می‌کنم. ده دقیقه‌ی دیگر لازم دارم.
+fully booked | کاملاً پر (بدون جای خالی) | The hotel is *fully booked* this weekend. | هتل این آخر هفته کاملاً پر است.
+next week | هفته‌ی بعد | We are meeting the new client *next week*. | هفته‌ی بعد مشتری جدید را می‌بینیم.
+as soon as possible | در اولین فرصت، هرچه زودتر | Please call me back *as soon as possible*. | لطفاً هرچه زودتر به من زنگ بزنید.
+until | تا (زمانی) | The office is open *until* six o'clock. | دفتر تا ساعت شش باز است.
+show up | سر و کله‌اش پیدا شدن، حاضر شدن | We waited an hour, but Dara didn't *show up*. | یک ساعت منتظر ماندیم، ولی دارا پیدایش نشد.
+visitor | بازدیدکننده، مراجعه‌کننده | All *visitors* need to write their name here. | همه‌ی مراجعه‌کننده‌ها باید اسمشان را اینجا بنویسند.
+conference room | اتاق جلسه | The *conference room* is free after lunch. | اتاق جلسه بعد از ناهار خالی است.
+either | هرکدام (از دو تا) | *Either* day is fine for me, Monday or Tuesday. | هرکدام از دو روز برایم خوب است، دوشنبه یا سه‌شنبه.
+@grammar | قرارهای آینده با ing-
+در فارسی برای آینده‌ی نزدیک راحت از زمان حال استفاده می‌کنیم: «فردا آقای بنت را می‌بینم.» انگلیسی هم برای قراری که گذاشته شده و توی تقویم است، حال استمراری می‌آورد: `am / is / are` + فعل با `-ing`.
+
+`I'm meeting Mr. Bennett tomorrow.` = فردا آقای بنت را می‌بینم.
+`She isn't working on Friday.` = او جمعه کار نمی‌کند.
+`What are you doing tonight?` = امشب چه‌کاره‌ای؟
+
+کلمه‌هایی مثل `tomorrow`، `next week` و `on Monday` نشان می‌دهند منظور آینده است، نه همین الان.
+
+اشتباه رایج: ما از روی فارسی می‌گوییم `Tomorrow I meet Mr. Bennett`. منظورت را می‌فهمند، ولی طبیعی نیست. برای قرار شخصی بگو `I'm meeting…`.
+اشتباه دوم، جا انداختن فعل بودن است: نه `I meeting`، بلکه `I'm meeting`.
+@drill
+I ___ the client tomorrow at nine. | am meeting | meeting | meets | قرار آینده: am به‌اضافه‌ی فعل با ing.
+What ___ you doing on Friday? | are | do | is | با you و فعل doing باید are بیاید.
+She isn't ___ next Monday. | working | work | works | بعد از isn't در این ساختار فعل ing می‌گیرد.
+We ___ dinner with Sara and Farhad tonight. | are having | having | has | با we می‌گوییم are having.
+Is Grace ___ to the meeting this afternoon? | coming | comes | come | سؤال با Is شروع شده، پس فعل ing می‌خواهد.
+They ___ flying to Tehran next week. | are | do | is | they با are می‌آید.
+I'm not ___ anyone this evening. | seeing | see | saw | بعد از I'm not فعل با ing می‌آید.
+He is ___ at two o'clock tomorrow. | arriving | arrive | arrives | بعد از is در قرار آینده فعل ing می‌گیرد.
+@scene | A busy calendar | تقویم شلوغ
+Mina: Harbor Studio, good morning. This is Mina. | هاربر استودیو، صبح بخیر. مینا هستم.
+Mr. Bennett: Good morning, Mina. I'd like an appointment as soon as possible. | صبح بخیر مینا. هرچه زودتر یک وقت می‌خواستم.
+Mina: Of course. Are you available tomorrow at ten? | البته. فردا ساعت ده وقتتان آزاد است؟
+Mr. Bennett: No, I'm meeting the bank tomorrow. Is Thursday convenient? | نه، فردا با بانک جلسه دارم. پنجشنبه مناسب است؟
+Mina: Let me check the schedule. Grace is seeing two visitors in the morning. | بگذارید برنامه را نگاه کنم. گریس صبح دو تا مراجعه‌کننده دارد.
+Mr. Bennett: And in the afternoon? | بعدازظهر چطور؟
+Mina: She is free until five. The conference room is available at three. | تا پنج آزاد است. اتاق جلسه ساعت سه خالی است.
+Mr. Bennett: Three o'clock is good. But I don't want the conference room. | ساعت سه خوب است. ولی اتاق جلسه را نمی‌خواهم.
+Mina: Oh. Where are we meeting, then? | پس کجا همدیگر را می‌بینیم؟
+Mr. Bennett: On Rosewood Street. I'm arranging something big there. Please don't be late! | توی خیابان رزوود. دارم آنجا یک کار بزرگ را ترتیب می‌دهم. لطفاً دیر نکنید!
+@questions
+Why can't Mr. Bennett come tomorrow? | چون با بانک جلسه دارد | چون مریض است | چون به سفر می‌رود
+What time are they meeting on Thursday? | ساعت سه | ساعت ده | ساعت پنج
+Where does Mr. Bennett want to meet? | در خیابان رزوود | در اتاق جلسه | در بانک
+@culture | Visiting everyone at Nowruz | عید دیدنی
+At Nowruz, our calendar is full of family visits. | نوروز که می‌شود، تقویم ما پر از دیدوبازدید است.
+First, we visit the oldest people in the family. | اول به دیدن بزرگ‌ترهای فامیل می‌رویم.
+Later, they come to our home, too. | بعد آن‌ها هم به خانه‌ی ما می‌آیند.
+The visits are often short: some tea, sweets and nuts, and then the next house! | دیدارها خیلی وقت‌ها کوتاه‌اند: کمی چای و شیرینی و آجیل، و بعد خانه‌ی بعدی!

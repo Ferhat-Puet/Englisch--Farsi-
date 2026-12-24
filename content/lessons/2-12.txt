@@ -1,0 +1,69 @@
+# The best and the worst | بهترین و بدترین | 🏆 | daily
+@words
+best | بهترین | Shirin is my *best* friend. | شیرین بهترین دوست من است.
+worst | بدترین | That was the *worst* pizza in the city! | آن بدترین پیتزای شهر بود!
+most | بیشترین، بیشترِ | *Most* people in my family drink tea. | بیشتر آدم‌های خانواده‌ی من چای می‌خورند.
+least | کمترین | This is the *least* expensive hotel here. | این ارزان‌ترین هتل اینجاست.
+famous | مشهور، معروف | Hafez is one of the most *famous* poets of Iran. | حافظ یکی از مشهورترین شاعران ایران است.
+popular | محبوب، پرطرفدار | Football is a very *popular* sport in Iran. | فوتبال در ایران ورزش خیلی پرطرفداری است.
+successful | موفق | She is a very *successful* businesswoman. | او تاجر خیلی موفقی است.
+exciting | هیجان‌انگیز | The last ten minutes were the most *exciting*. | ده دقیقه‌ی آخر از همه هیجان‌انگیزتر بود.
+strange | عجیب | I heard a *strange* noise last night. | دیشب صدای عجیبی شنیدم.
+important | مهم | Health is more *important* than money. | سلامتی از پول مهم‌تر است.
+winner | برنده | The *winner* gets a thousand dollars. | برنده هزار دلار می‌گیرد.
+prize | جایزه | Our school won first *prize*. | مدرسه‌ی ما جایزه‌ی اول را برد.
+contest | مسابقه | Six people sang in the *contest*. | شش نفر در مسابقه آواز خواندند.
+vote | رأی دادن | Let's *vote*: beach or mountains? | بیایید رأی بدهیم: ساحل یا کوه؟
+choice | انتخاب | You made the right *choice*. | انتخاب درستی کردی.
+opinion | نظر | In my *opinion*, this color is better. | به نظر من این رنگ بهتر است.
+special | ویژه، خاص | Yalda is a *special* night for us. | یلدا برای ما شب خاصی است.
+ever | تا حالا، در تمام عمر | This is the best day *ever*! | این بهترین روز عمرم است!
+amazing | شگفت‌انگیز، محشر | The view from the roof is *amazing*. | منظره از روی پشت‌بام محشر است.
+world | دنیا، جهان | It is the highest mountain in the *world*. | آن بلندترین کوه دنیاست.
+@grammar | از همه بهتر: صفت عالی
+«تر» را یاد گرفتی؛ حالا نوبت «ترین» است. باز هم دو راه داریم و هر دو `the` می‌خواهند.
+
+صفت کوتاه: `the …-est`
+`old` ← `the oldest` (قدیمی‌ترین)، `big` ← `the biggest`، `funny` ← `the funniest`
+
+صفت بلند: `the most …`
+`the most famous` (مشهورترین)، `the most important` (مهم‌ترین)
+
+بی‌قاعده‌ها: `good` ← `the best`، `bad` ← `the worst`.
+
+`This is the oldest house in the street.` = این قدیمی‌ترین خانه‌ی خیابان است.
+`It was the best day of my life.` = بهترین روز زندگی‌ام بود.
+
+دقت کن: برای مکان `in` می‌آید: `in the world` = در دنیا، `in the city` = در شهر.
+
+اشتباه رایج: فارسی برای «ترین» حرف تعریف ندارد، برای همین `the` یادمان می‌رود. نگو `He is best player`، بگو `He is the best player`. اگر `my` یا `her` باشد، دیگر `the` لازم نیست: `my best friend`.
+@drill
+This is ___ house in the street. | the oldest | oldest | the older than | صفت عالی the می‌خواهد: the oldest.
+She is the ___ actress in the country. | most famous | famousest | famous more | famous بلند است، پس the most famous.
+It was the ___ day of my life! | best | goodest | most good | بهترین می‌شود the best.
+That was the ___ food ever. I couldn't eat it! | worst | worse | baddest | غذا را نتوانستم بخورم، پس بدترین: the worst.
+Dara is the ___ boy in his class. | funniest | funnyest | most funniest | y به i تبدیل می‌شود: funniest، و most اضافه است.
+It is the highest mountain ___ the world. | in | from | than | برای مکان بعد از صفت عالی in می‌آید.
+What is the ___ important thing in your life? | most | much | best | important با most به «مهم‌ترین» تبدیل می‌شود.
+You are ___ best friend. | my | the my | a my | با my دیگر the نمی‌آید.
+@scene | The best film ever | بهترین فیلم دنیا
+Leo: Let's have a contest! What is the best thing on our street? | بیایید مسابقه بدهیم! بهترین چیز خیابان ما چیست؟
+Olivia: My café, of course! It has the best coffee in the world. | معلوم است، کافه‌ی من! بهترین قهوه‌ی دنیا را دارد.
+Mina: I vote for the people. They are the most special thing here. | من به آدم‌هایش رأی می‌دهم. خاص‌ترین چیزِ اینجا آن‌ها هستند.
+Leo: And the worst thing? | بدترین چیز چی؟
+Jack: The dark lamps. That is the easiest question ever. | چراغ‌های خاموش. این دیگر آسان‌ترین سؤال دنیاست.
+Olivia: Mrs. Finch, what is your opinion? | خانم فینچ، نظر شما چیست؟
+Mrs. Finch: The most exciting place on this street has no lights now. | هیجان‌انگیزترین جای این خیابان دیگر چراغی ندارد.
+Mina: Which place? | کدام جا؟
+Mrs. Finch: I saw the most amazing film of my life there. On a very big screen. | شگفت‌انگیزترین فیلم زندگی‌ام را آنجا دیدم. روی یک پرده‌ی خیلی بزرگ.
+Leo: A film? On Rosewood Street? | فیلم؟ توی خیابان رزوود؟
+Mrs. Finch: Oh, my tea is getting cold. Good night, everyone. | وای، چایم دارد سرد می‌شود. شب همگی بخیر.
+@questions
+What does Mina vote for? | آدم‌های خیابان | قهوه‌ی کافه | چراغ‌ها
+What is the worst thing for Jack? | چراغ‌های خاموش | کافه | خانه‌های قدیمی
+What did Mrs. Finch see on the street? | یک فیلم شگفت‌انگیز | یک مسابقه‌ی آواز | یک عروسی بزرگ
+@culture | The most beautiful table of the year | قشنگ‌ترین سفره‌ی سال
+For Nowruz, we prepare the most beautiful table of the year: the haft-sin. | برای نوروز قشنگ‌ترین سفره‌ی سال را آماده می‌کنیم: هفت‌سین.
+It has seven things, and their names start with the Persian letter "sin". | هفت چیز روی آن هست که اسمشان با حرف «سین» شروع می‌شود.
+For example, an apple is "sib" and garlic is "sir". | مثلاً سیب و سیر.
+The apple is for beauty, and the green "sabzeh" is for new life. | سیب نشانه‌ی زیبایی است و سبزه نشانه‌ی زندگی تازه.

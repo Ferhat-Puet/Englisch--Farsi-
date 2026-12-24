@@ -1,0 +1,68 @@
+# Work-life balance | تعادل کار و زندگی | ⚖️ | work
+@words
+overtime | اضافه‌کاری | He worked *overtime* every night to finish the project. | هر شب اضافه‌کاری کرد تا پروژه را تمام کند.
+career | مسیر شغلی، حرفه | She started her *career* as a shop assistant. | او مسیر شغلی‌اش را به عنوان فروشنده شروع کرد.
+promotion | ترفیع، ارتقای شغلی | Grace got a *promotion* and a bigger office. | گریس ترفیع گرفت و دفترش بزرگ‌تر شد.
+responsibility | مسئولیت | Taking care of a dog is a big *responsibility*. | نگهداری از سگ مسئولیت بزرگی است.
+pressure | فشار | I make mistakes when I work under *pressure*. | وقتی تحت فشار کار می‌کنم اشتباه می‌کنم.
+burned out | فرسوده از کار، بی‌رمق | After five years without a vacation, he was completely *burned out*. | بعد از پنج سال بدون مرخصی، کاملاً فرسوده شده بود.
+flexible | انعطاف‌پذیر | My hours are *flexible*, so I can start at ten. | ساعت کارم انعطاف‌پذیر است، پس می‌توانم ساعت ده شروع کنم.
+balance | تعادل | It's hard to find a *balance* between work and family. | پیدا کردن تعادل بین کار و خانواده سخت است.
+priority | اولویت | My children are my first *priority*. | بچه‌هایم اولین اولویت من هستند.
+workload | حجم کار | Her *workload* doubled when two people left. | وقتی دو نفر رفتند حجم کارش دو برابر شد.
+quit | ول کردن، استعفا دادن | He *quit* his job and moved to the coast. | از کارش استعفا داد و به ساحل نقل مکان کرد.
+shift | شیفت کاری | The nurse has just finished a twelve-hour *shift*. | پرستار تازه یک شیفت دوازده‌ساعته را تمام کرده.
+part-time | نیمه‌وقت | I have a *part-time* job at a bookstore. | در یک کتاب‌فروشی کار نیمه‌وقت دارم.
+freelance | آزادکار، پروژه‌ای | Many *freelance* designers work from home. | خیلی از طراح‌های آزادکار در خانه کار می‌کنند.
+commute | رفت‌وآمد تا محل کار | My *commute* takes forty minutes by train. | رفت‌وآمدم تا سر کار با قطار چهل دقیقه طول می‌کشد.
+ambition | آرزوی بزرگ، بلندپروازی | Her *ambition* is to open her own restaurant. | آرزوی بزرگش این است که رستوران خودش را باز کند.
+boundary | حد و مرز | You need clear *boundaries* between work and home. | باید بین کار و خانه مرز روشنی داشته باشی.
+paycheck | حقوق، چک حقوق | I'll buy new shoes when I get my *paycheck*. | وقتی حقوقم را بگیرم کفش نو می‌خرم.
+parental leave | مرخصی زایمان و نگهداری نوزاد | Tom took three months of *parental leave* when his son was born. | تام وقتی پسرش به دنیا آمد سه ماه مرخصی فرزند گرفت.
+achieve | به دست آوردن، رسیدن به هدف | You can *achieve* a lot in one quiet hour. | در یک ساعتِ آرام می‌توانی به خیلی چیزها برسی.
+@grammar | شرطی نوع دوم: اگر جای تو بودم
+برای موقعیت خیالی یا کم‌احتمال در حال و آینده می‌گوییم:
+`If` + گذشته‌ی ساده ، `would` + شکل ساده‌ی فعل
+
+`If I had more time, I would sleep more.` اگر وقت بیشتری داشتم، بیشتر می‌خوابیدم.
+`If she quit, we would miss her.` اگر استعفا می‌داد، دلمان برایش تنگ می‌شد.
+
+فارسی هم اینجا فعل گذشته به کار می‌برد («داشتم، می‌خوابیدم»)، پس منطقش برایت آشناست. فعل گذشته است ولی معنی‌اش گذشته نیست.
+
+اشتباه رایج: گذاشتن `would` بعد از `if`. نگو `If I would have time`؛ بگو `If I had time`.
+
+برای نصیحت این جمله طلایی است:
+`If I were you, I would take the job.` اگر جای تو بودم، آن کار را قبول می‌کردم.
+در این ساختار برای همه‌ی فاعل‌ها `were` بهترین انتخاب است.
+@drill
+If I ___ more time, I would learn to cook. | had | have | would have | بعد از if در شرطی نوع دوم گذشته‌ی ساده می‌آید، نه would.
+If she worked less, she ___ happier. | would be | will be | was | شرط با worked خیالی است، پس نتیجه با would + فعل ساده می‌آید.
+If I ___ you, I would talk to the boss. | were | am | would be | جمله‌ی ثابت نصیحت: If I were you.
+What would you do if you ___ your job? | lost | lose | would lose | بعد از if فعل گذشته می‌آید: lost.
+We would move if the rent ___ so low here. | weren't | isn't | wouldn't be | موقعیت خیالی است، پس بعد از if شکل گذشته می‌خواهیم: weren't.
+If he didn't live so far away, he ___ come every day. | could | can | will | در نتیجه‌ی خیالی به جای can شکل گذشته‌اش could می‌آید.
+I would call her if I ___ her number. | knew | know | would know | شماره را نمی‌دانم؛ حالت خیالی با گذشته‌ی ساده: knew.
+If they offered you the job, would you ___ it? | take | took | to take | بعد از would فعل ساده و بدون to می‌آید.
+@scene | A Big Offer | یک پیشنهاد بزرگ
+Grace: Mina, close the door, please. I have good news. | مینا، لطفاً در رو ببند. خبر خوب دارم.
+Mina: Good news? You look so serious. | خبر خوب؟ خیلی جدی به نظر می‌آین.
+Grace: I'd like to offer you a promotion. You would be our project manager. | می‌خوام بهت ترفیع بدم. مدیر پروژه‌ی ما می‌شی.
+Mina: Me? Grace, thank you! Which project? | من؟ گریس، ممنونم! کدوم پروژه؟
+Grace: Mr. Bennett's. The new Rosewood Street. | پروژه‌ی آقای بنت. خیابون رزوودِ جدید.
+Mina: Oh. My street. | آها. خیابون من.
+Grace: It's a big responsibility, but the paycheck is bigger, too. | مسئولیت بزرگیه، ولی حقوقش هم بیشتره.
+Mina: What about the workload? | حجم کارش چطور؟
+Grace: Some overtime, but your hours would be flexible. | یه کم اضافه‌کاری داره، ولی ساعت کارت انعطاف‌پذیر می‌شه.
+Mina: Could I have a few days to think? | می‌شه چند روز فکر کنم؟
+Grace: Until Monday. If I were you, I'd say yes. | تا دوشنبه. اگه جای تو بودم، قبول می‌کردم.
+Narrator: That evening, at the café. | همان شب، در کافه.
+Olivia: It's great for your career. But what about the Aurora? | برای مسیر شغلیت عالیه. ولی آرورا چی؟
+Mina: If I took the job, I would have to plan its end. | اگه این کار رو قبول می‌کردم، باید نابودیش رو برنامه‌ریزی می‌کردم.
+Olivia: And if you quit? | و اگه استعفا می‌دادی؟
+Mina: Someone else would do it, without any heart. | یکی دیگه انجامش می‌داد، بدون ذره‌ای دلسوزی.
+Olivia: So you have the pressure from both sides. | پس از هر دو طرف تحت فشاری.
+Mina: Unless... Olivia, what if I changed the plan from the inside? | مگه این‌که... اولیویا، چی می‌شه اگه نقشه رو از داخل عوض کنم؟
+@questions
+What does Grace offer Mina? | A promotion | A long vacation | A new apartment
+When does Mina have to answer? | By Monday | By tonight | By next month
+What is Mina's idea at the end? | To change the plan from the inside | To quit and leave the city | To buy the cinema herself

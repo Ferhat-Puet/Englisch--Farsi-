@@ -1,0 +1,68 @@
+# First day at work | اولین روز کاری | 💼 | work
+@words
+colleague | همکار | My *colleague* Sara sits next to me. | همکارم سارا کنار من می‌نشیند.
+team | تیم، گروه | We are a small *team* of five people. | ما یک تیم کوچک پنج‌نفره هستیم.
+laptop | لپ‌تاپ | My new *laptop* is thin and fast. | لپ‌تاپ جدیدم نازک و سریع است.
+screen | صفحه‌ی نمایش | Look at the design on my *screen*. | طرح را روی صفحه‌ی من ببین.
+printer | چاپگر، پرینتر | The *printer* has no paper. | چاپگر کاغذ ندارد.
+password | رمز عبور | Please don't tell anyone your *password*. | لطفاً رمز عبورت را به کسی نگو.
+project | پروژه | Our new *project* is a hotel in Kermanshah. | پروژه‌ی جدید ما یک هتل در کرمانشاه است.
+folder | پوشه | The photos are in the blue *folder*. | عکس‌ها توی پوشه‌ی آبی هستند.
+task | کار، وظیفه | My first *task* is easy. | اولین کارم آسان است.
+notebook | دفتر یادداشت | I write new words in my *notebook*. | کلمه‌های جدید را توی دفترم می‌نویسم.
+break | استراحت کوتاه، زنگ تفریح | We drink Persian tea in our *break* at eleven. | ساعت یازده توی استراحتمان چای ایرانی می‌خوریم.
+employee | کارمند | This company has thirty *employees*. | این شرکت سی کارمند دارد.
+experience | تجربه، سابقه‌ی کار | Farhad has ten years of *experience*. | فرهاد ده سال سابقه‌ی کار دارد.
+introduce | معرفی کردن | Let me *introduce* you to my boss. | بگذار تو را به رئیسم معرفی کنم.
+nervous | مضطرب، دلهره‌دار | I am always *nervous* on the first day. | من همیشه روز اول دلهره دارم.
+ID card | کارت شناسایی | You need your *ID card* at the door. | دم در کارت شناسایی‌ات را لازم داری.
+hire | استخدام کردن | They want to *hire* a new driver. | می‌خواهند یک راننده‌ی جدید استخدام کنند.
+department | بخش، قسمت | She works in the sales *department*. | او در بخش فروش کار می‌کند.
+training | آموزش، دوره‌ی آموزشی | The *training* takes three days. | دوره‌ی آموزشی سه روز طول می‌کشد.
+responsible | مسئول | Grace is *responsible* for the money. | گریس مسئول امور مالی است.
+@grammar | یک چیز یا همان چیز؟ a / an و the
+در فارسی می‌گوییم «یک میز» یا «میزی»، ولی برای چیزی که هر دو می‌شناسیم فقط می‌گوییم «میز». انگلیسی برای هر دو حالت یک کلمه‌ی کوچک دارد.
+
+`a` / `an` یعنی یکی از چندتا؛ طرف مقابل هنوز نمی‌داند کدام:
+`I have a desk.` = یک میز دارم.
+`the` یعنی همان که هر دو می‌شناسیم، یا فقط یکی از آن هست:
+`The desk is big.` = میز (همان میز) بزرگ است.
+`Open the door, please.` = لطفاً در را باز کن.
+
+بار اول `a` می‌آید و بار دوم `the`:
+`There is a printer. The printer is old.` = یک چاپگر هست. چاپگر قدیمی است.
+
+اشتباه رایج ما فارسی‌زبان‌ها این است که `the` را جا می‌اندازیم، چون در فارسی معادلی ندارد. نگو `Where is printer?`، بگو `Where is the printer?`
+
+یادت باشد: قبل از `my`، `your`، `her` نه `a` می‌آید و نه `the`: `my desk`.
+@drill
+I have ___ new job. | a | an | the my | بار اول است که از این شغل حرف می‌زنیم و new با صدای بی‌صدا شروع می‌شود، پس a.
+She is ___ employee here. | an | a | two | employee با صدای مصوت شروع می‌شود، پس an.
+There is a folder on my desk. ___ folder is red. | The | A | An | بار دوم است و هر دو می‌دانیم کدام پوشه، پس the.
+Where is ___ sun today? | the | a | an | فقط یک خورشید داریم، پس the.
+This is ___ computer. | my | the my | a my | با my دیگر نه a می‌آید و نه the.
+Can you close ___ window behind you, please? | the | an | many | معلوم است کدام پنجره؛ همان که پشت سرت است، پس the.
+We are ___ small team. | a | an | some | تیم مفرد است و small با حرف بی‌صدا شروع می‌شود، پس a.
+He has ___ ID card and a key. | an | a | two | ID با صدای «آی» شروع می‌شود، پس an.
+@scene | A desk by the window | میزی کنار پنجره
+Grace: Good morning, Mina! Let me introduce you to the team. This is Tom. | صبح بخیر مینا! بگذار با تیم آشنایت کنم. این تام است.
+Tom: Hi, Mina! We talked on the phone. | سلام مینا! ما تلفنی حرف زدیم.
+Mina: Hi, Tom! I am a little nervous today. | سلام تام! امروز یک کم دلهره دارم.
+Grace: Don't worry. This is your desk, and this is your laptop. | نگران نباش. این میز توست و این هم لپ‌تاپت.
+Mina: A desk by the window! It is beautiful. | یک میز کنار پنجره! چه قشنگ است.
+Tom: Here is your ID card. The password is in the blue folder. | این هم کارت شناسایی‌ات. رمز عبور توی پوشه‌ی آبی است.
+Mina: Thank you. What is my first task? | ممنون. اولین کارم چیست؟
+Grace: We have a new project for an important client, Mr. Bennett. The meeting is on Friday. | یک پروژه‌ی جدید برای یک مشتری مهم داریم، آقای بنت. جلسه جمعه است.
+Mina: Great. I have a notebook and a pen. Oh, sorry, my bag! | عالی. دفترچه و خودکار دارم. آخ ببخشید، کیفم!
+Tom: Wow, that is a big old key! Is it for a castle? | وای، چه کلید بزرگ و قدیمی‌ای! مال قلعه است؟
+Mina: I don't know. It has an "A" on it, but there is no "A" door on my street. | نمی‌دانم. یک «A» رویش هست، ولی توی خیابان ما هیچ دری «A» ندارد.
+Grace: Rosewood Street? That's funny. Mr. Bennett always talks about that street. | خیابان رزوود؟ چه جالب. آقای بنت همیشه از آن خیابان حرف می‌زند.
+@questions
+Where is Mina's desk? | کنار پنجره | کنار چاپگر | توی آشپزخانه
+When is the meeting about the new project? | جمعه | امروز | دوشنبه
+Who always talks about Rosewood Street? | آقای بنت | تام | گریس
+@culture | Sweets for good news | شیرینی برای خبر خوش
+In Iran, a new job is good news for everyone. | در ایران، کار جدید برای همه خبر خوشی است.
+You buy a box of sweets and take it to your colleagues. | یک جعبه شیرینی می‌خری و برای همکارهایت می‌بری.
+We call this "shirini". The word means "something sweet". | به این می‌گوییم «شیرینی»؛ یعنی یک چیز شیرین.
+Everyone takes a piece and says "Mobarak!" | هر کس یکی برمی‌دارد و می‌گوید «مبارک باشد!»

@@ -1,0 +1,74 @@
+# Difficult clients | مشتری‌های سخت‌گیر | 😤 | work
+@words
+setback | مانع، عقب‌گرد | The rain was a *setback*, but we'll finish on time. | باران کارمان را عقب انداخت، اما به‌موقع تمام می‌کنیم.
+hassle | دردسر، گرفتاری | Moving to a new office is a big *hassle*. | رفتن به دفتر جدید دردسر بزرگی است.
+demanding | پرتوقع، سخت‌گیر | She is *demanding*, but she always pays on time. | او سخت‌گیر است، اما همیشه سر وقت پول می‌دهد.
+impatient | بی‌صبر، کم‌حوصله | The guests are hungry and getting *impatient*. | مهمان‌ها گرسنه‌اند و دارند بی‌حوصله می‌شوند.
+misunderstanding | سوءتفاهم | It was just a *misunderstanding* about the date. | فقط سوءتفاهمی سر تاریخ بود.
+compensation | غرامت، جبران خسارت | The airline paid us *compensation* for the lost bags. | شرکت هواپیمایی بابت چمدان‌های گم‌شده به ما غرامت داد.
+reassure | خاطرجمع کردن، دلگرمی دادن | I called my mother in Kermanshah to *reassure* her. | به مادرم در کرمانشاه زنگ زدم تا خیالش را راحت کنم.
+bear with me | کمی تحمل کنید، چند لحظه صبر کنید | *Bear with me* while I open the file. | چند لحظه صبر کنید تا فایل را باز کنم.
+take responsibility | مسئولیت پذیرفتن | A good boss *takes responsibility* for her team's mistakes. | رئیس خوب مسئولیت اشتباه‌های تیمش را می‌پذیرد.
+unacceptable | غیرقابل قبول | Shouting at a waiter is *unacceptable*. | داد زدن سر پیشخدمت غیرقابل قبول است.
+escalate | بالا گرفتن، شدت گرفتن | Speak calmly, or the situation will *escalate*. | آرام حرف بزن، وگرنه اوضاع بالا می‌گیرد.
+get straight to the point | یک‌راست رفتن سر اصل مطلب | We're all busy, so I'll *get straight to the point*. | همه سرمان شلوغ است، پس یک‌راست می‌روم سر اصل مطلب.
+stand your ground | سر موضع خود ماندن، کوتاه نیامدن | He shouted at Sara, but she *stood her ground*. | سر سارا داد زد، اما سارا کوتاه نیامد.
+unrealistic | غیرواقع‌بینانه | Finishing the kitchen in two days is *unrealistic*. | تمام کردن آشپزخانه در دو روز واقع‌بینانه نیست.
+fall short of | به حدِ چیزی نرسیدن | The hotel *fell short of* our expectations. | هتل در حد انتظارمان نبود.
+at short notice | با فرصت کم، ناگهانی | Thank you for coming *at short notice*. | ممنون که با این فرصت کم آمدید.
+dissatisfied | ناراضی | A *dissatisfied* customer will tell ten friends. | مشتری ناراضی به ده دوستش خبر می‌دهد.
+diplomatic | سنجیده، باسیاست | Dara gave a very *diplomatic* answer about his aunt's cooking. | دارا درباره‌ی دست‌پخت خاله‌اش جواب خیلی سنجیده‌ای داد.
+smooth things over | دلخوری را رفع کردن، اوضاع را آرام کردن | I brought flowers to *smooth things over*. | گل آوردم تا دلخوری را رفع کنم.
+resolve | حل کردن، برطرف کردن | We *resolved* the problem over a cup of tea. | مشکل را سرِ یک فنجان چای حل کردیم.
+@grammar | خبر بد را نرم بگو
+در فارسی خبر بد را با «متأسفانه»، «راستش» و لحن محترمانه نرم می‌کنیم. انگلیسی کاری هم با خود فعل می‌کند.
+
+۱) شروع نرم:
+`I'm afraid the paint isn't ready.` = متأسفانه رنگ آماده نیست.
+`Unfortunately, we've had a small delay.` = متأسفانه کمی تأخیر داشته‌ایم.
+
+دقت کن: `I'm afraid` اینجا یعنی «متأسفانه»، نه «می‌ترسم».
+
+۲) فعل نرم‌تر: `There seems to be a problem.` = انگار مشکلی هست. (به‌جای `There is a problem.`)
+
+۳) منفیِ نرم: به‌جای `That's expensive` بگو `That's not exactly cheap.` = دقیقاً ارزان هم نیست.
+
+۴) گذشته برای ادب، نه برای زمان: `I was hoping we could talk.` = می‌خواستم اگر بشود صحبت کنیم.
+
+۵) خودت را مقصر نشان بده، نه مشتری را: به‌جای `You didn't send the file` بگو `We don't seem to have the file.`
+
+اشتباه رایج فارسی‌زبان‌ها ترجمه‌ی مستقیمِ «شما اشتباه می‌کنید» به `You are wrong` است که خیلی تند است. بگو `I think there's been a misunderstanding.`
+@drill
+I'm ___ the tiles won't arrive this week. | afraid | sorry for | regret | I'm afraid یعنی «متأسفانه» و پیش از خبر بد می‌آید.
+There ___ to be a problem with your payment. | seems | looks | shows | ساختار نرمِ «انگار مشکلی هست» there seems to be است.
+I was ___ we could move the meeting to Friday. | hoping | hope | hoped | I was hoping درخواست را مؤدبانه و نرم می‌کند.
+We don't seem ___ your signature yet. | to have | having | have | بعد از seem مصدر با to می‌آید.
+I think there's ___ a misunderstanding. | been | be | being | there's اینجا کوتاه‌شده‌ی there has است و been می‌خواهد.
+___, we can't finish the kitchen before Nowruz. | Unfortunately | Unfortunate | Misfortune | اول جمله قید لازم داریم: Unfortunately.
+Shirin's plan isn't ___ cheap, but it's beautiful. | exactly | exact | exactness | not exactly cheap راه نرمِ گفتنِ «گران» است و قید می‌خواهد.
+Would you mind ___ a few more days? | waiting | to wait | wait | بعد از Would you mind فعل با ‎-ing‎ می‌آید.
+@scene | Bad news for Mr. Bennett | خبر بد برای آقای بنت
+Mr. Bennett: It's Friday, Mina. Get straight to the point. Yes or no? | امروز جمعه‌ست مینا. یک‌راست برو سر اصل مطلب. آره یا نه؟
+Mina: I'm afraid it's not that simple. I know it's at short notice, but I was hoping for two more weeks. | متأسفانه به این سادگی نیست. می‌دونم خیلی دیر خبر می‌دم، ولی امیدوار بودم دو هفته‌ی دیگه وقت بدین.
+Mr. Bennett: Two weeks? That's unacceptable! | دو هفته؟ غیرقابل قبوله!
+Mina: I understand you're impatient. Please bear with me. | می‌فهمم که بی‌صبرین. لطفاً یه لحظه تحمل کنین.
+Mr. Bennett: My investors are demanding. They don't bear with anyone. | سرمایه‌گذارهای من سخت‌گیرن. هیچ‌کس رو تحمل نمی‌کنن.
+Mina: There seems to be a problem with the plans. Nobody has examined the Aurora properly. | انگار نقشه‌ها یه مشکلی دارن. هیچ‌کس آئورورا رو درست بررسی نکرده.
+Mr. Bennett: It's a ruin. What is there to examine? | یه خرابه‌ست. چی داره که بررسی بشه؟
+Mina: If we start without knowing, you could have a much bigger setback later. | اگه ندونسته شروع کنیم، بعداً ممکنه خیلی بیشتر عقب بیفتین.
+Mr. Bennett: Are you trying to stop my project? | داری سعی می‌کنی جلوی پروژه‌ام رو بگیری؟
+Mina: I'm trying to be honest with you. I live there. I take responsibility for what I say. | سعی می‌کنم باهاتون روراست باشم. من اونجا زندگی می‌کنم. مسئولیت حرفم رو هم می‌پذیرم.
+Mr. Bennett: Hmm. Most people just say what I want to hear. | هوم. بیشتر آدم‌ها فقط چیزی رو می‌گن که من دوست دارم بشنوم.
+Mina: Have you ever been inside the Aurora? | شما تا حالا داخل آئورورا بودین؟
+Mr. Bennett: Once. Long ago. My mother took me there every Saturday... | یه بار. خیلی وقت پیش. مادرم هر شنبه من رو می‌برد اونجا...
+Mina: Every Saturday? You said once. | هر شنبه؟ گفتین یه بار.
+Mr. Bennett: Two weeks, Mina. Not a day more. | دو هفته، مینا. نه یک روز بیشتر.
+@questions
+What does Mina ask for? | two more weeks | more money | a new office
+Why does Mina say she wants more time? | The Aurora has to be examined first. | She is going on vacation. | Grace is ill.
+What does Mr. Bennett reveal by accident? | He often went to the Aurora as a child. | He has never seen the Aurora. | He knows who Eleanor is.
+@culture | A kind tongue | زبان خوش
+We have a proverb in Persian: "A kind tongue brings the snake out of its hole." | ما در فارسی ضرب‌المثلی داریم: «زبان خوش مار را از سوراخ بیرون می‌کشد.»
+In English, people say, "You catch more flies with honey than with vinegar." | در انگلیسی می‌گویند: «با عسل بیشتر مگس می‌گیری تا با سرکه.»
+One has a snake and the other has flies, but the idea is the same. | یکی مار دارد و آن یکی مگس، اما فکر پشتشان یکی است.
+I remember this proverb whenever a client is angry. | هر وقت مشتری‌ای عصبانی است، یاد این ضرب‌المثل می‌افتم.

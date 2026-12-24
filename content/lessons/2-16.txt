@@ -1,0 +1,67 @@
+# Personality | شخصیت آدم‌ها | 🎭 | daily
+@words
+personality | شخصیت | My two sons have very different *personalities*. | دو پسرم شخصیت‌های خیلی متفاوتی دارند.
+shy | خجالتی | Little Sara is *shy* and hides behind her mom. | سارا کوچولو خجالتی است و پشت مادرش قایم می‌شود.
+honest | صادق، روراست | Be *honest* with me. Do you like my hair? | با من روراست باش. از موهایم خوشت می‌آید؟
+generous | دست‌ودل‌باز، بخشنده | People in Kermanshah are very *generous* with guests. | مردم کرمانشاه با مهمان خیلی دست‌ودل‌بازند.
+lazy | تنبل | On Sundays I am *lazy* and stay in bed. | یکشنبه‌ها تنبل می‌شوم و توی تخت می‌مانم.
+hardworking | سخت‌کوش، پرکار | Our new employee is very *hardworking*. | کارمند جدیدمان خیلی پرکار است.
+polite | مؤدب | A *polite* person says "please" and "thank you". | آدم مؤدب «لطفاً» و «ممنون» می‌گوید.
+rude | بی‌ادب، گستاخ | It is *rude* to look at your phone during dinner. | نگاه کردن به گوشی سر شام بی‌ادبی است.
+brave | شجاع | The *brave* boy jumped into the cold water. | پسر شجاع پرید توی آب سرد.
+selfish | خودخواه | Don't be *selfish*. Share the cake with your brother. | خودخواه نباش. کیک را با برادرت قسمت کن.
+smart | باهوش | Shirin is *smart*. She learns very quickly. | شیرین باهوش است. خیلی سریع یاد می‌گیرد.
+calm | آرام، خونسرد | Stay *calm* and breathe slowly. | آرام باش و آهسته نفس بکش.
+serious | جدی | My boss is *serious* and never laughs. | رئیسم جدی است و هیچ‌وقت نمی‌خندد.
+funny | بامزه، خنده‌دار | Uncle Farhad is so *funny* that we always laugh. | عمو فرهاد آن‌قدر بامزه است که همیشه می‌خندیم.
+curious | کنجکاو | Cats are very *curious* animals. | گربه‌ها حیوان‌های خیلی کنجکاوی هستند.
+stubborn | لجباز، یک‌دنده | He is too *stubborn* to say sorry. | او لجبازتر از آن است که عذرخواهی کند.
+careful | مراقب، بااحتیاط | My mother is a *careful* driver. | مادرم راننده‌ی بااحتیاطی است.
+confident | با اعتمادبه‌نفس | You should be more *confident* in meetings. | باید توی جلسه‌ها اعتمادبه‌نفس بیشتری داشته باشی.
+cheerful | سرحال، خوش‌رو | Olivia is always *cheerful* in the morning. | اولیویا صبح‌ها همیشه سرحال است.
+helpful | کمک‌رسان، مفید | Thank you, that was very *helpful*. | ممنون، خیلی کمک کرد.
+@grammar | چطور؟ قید با ly-
+صفت می‌گوید کسی «چطور آدمی» است و قید می‌گوید کاری را «چطور انجام می‌دهد». در فارسی گاهی هر دو یک شکل دارند: «آرام است» و «آرام حرف می‌زند». در انگلیسی فرق می‌کنند: قید معمولاً `-ly` می‌گیرد.
+
+`She is quiet.` = او آرام است.
+`She speaks quietly.` = او آرام حرف می‌زند.
+`He drives carefully.` = او بااحتیاط رانندگی می‌کند.
+`They answered politely.` = آن‌ها مؤدبانه جواب دادند.
+
+املا: `happy` ← `happily`، `angry` ← `angrily`.
+
+بی‌قاعده‌ها: `good` ← `well`، ولی `fast` و `hard` عوض نمی‌شوند:
+`You speak English well.` = خوب انگلیسی حرف می‌زنی.
+`He works hard.` = او سخت کار می‌کند.
+
+اشتباه رایج: `You speak English good` و `She sings beautiful`. اگر از «چطور انجام دادن» حرف می‌زنی، قید لازم است: `well`، `beautifully`.
+@drill
+She speaks very ___. | quietly | quiet | quietness | می‌گوییم چطور حرف می‌زند، پس قید: quietly.
+He is a ___ man. | polite | politely | politeness | قبل از اسم صفت می‌آید: polite.
+You cook ghormeh sabzi very ___! | well | good | goodly | قید good می‌شود well.
+Please drive ___. It's snowing. | carefully | careful | care | فعل drive قید می‌خواهد: carefully.
+Leo is ___ today. | happy | happily | happiness | بعد از is صفت می‌آید: happy.
+My mother works very ___. | hard | hardness | harden | hard خودش قید هم هست و عوض نمی‌شود: works hard.
+"Go away!" he said ___. | angrily | angry | angryly | چطور گفت؟ قید می‌خواهیم و y به i تبدیل می‌شود: angrily.
+Sara sang the song ___. | beautifully | beautiful | beauty | چطور خواند؟ قید: beautifully.
+@scene | What kind of person? | چه‌جور آدمی؟
+Olivia: Mina, what is Mr. Bennett like? | مینا، آقای بنت چه‌جور آدمی است؟
+Mina: He is polite and very confident. He speaks slowly and calmly. | مؤدب است و خیلی اعتمادبه‌نفس دارد. آهسته و آرام حرف می‌زند.
+Leo: But is he honest? | ولی روراست هم هست؟
+Mina: That is a smart question. I don't know. | سؤال هوشمندانه‌ای است. نمی‌دانم.
+Olivia: And Mrs. Finch? I think she is shy. | خانم فینچ چی؟ فکر کنم خجالتی است.
+Leo: No, she is funny! She laughs quietly behind her cup. | نه، بامزه است! یواشکی پشت فنجانش می‌خندد.
+Mina: Look, there she is! Mrs. Finch, do you know the Aurora Cinema? | نگاه کنید، خودش است! خانم فینچ، سینما آرورا را می‌شناسید؟
+Mrs. Finch: You are a curious young woman. Where did you hear that name? | تو زن جوان کنجکاوی هستی. این اسم را کجا شنیدی؟
+Mina: I found an old ticket. Row A, seat 7. | یک بلیت قدیمی پیدا کردم. ردیف A، صندلی ۷.
+Olivia: Mrs. Finch? Why are you so serious suddenly? | خانم فینچ؟ چرا یک‌دفعه این‌قدر جدی شدید؟
+Mrs. Finch: Be careful, Mina. Some doors are closed for a good reason. | مراقب باش مینا. بعضی درها بی‌دلیل بسته نیستند.
+@questions
+How does Mr. Bennett speak? | آهسته و آرام | تند و بلند | با خنده
+What does Leo think about Mrs. Finch? | بامزه است | بی‌ادب است | تنبل است
+What does Mrs. Finch tell Mina? | مراقب باش | زود برگرد | بلیت را به من بده
+@culture | A guest is loved by God | مهمان حبیب خداست
+There is a Persian saying: "A guest is loved by God." | یک مَثَل فارسی هست: «مهمان حبیب خداست.»
+So we welcome guests warmly, even when they come suddenly. | برای همین از مهمان گرم پذیرایی می‌کنیم، حتی اگر سرزده بیاید.
+We quickly make tea and bring fruit and sweets. | زود چای دم می‌کنیم و میوه و شیرینی می‌آوریم.
+The guest politely says "no, thank you", and the host happily asks again! | مهمان مؤدبانه می‌گوید «نه، ممنون»، و میزبان با خوشحالی باز هم تعارف می‌کند!

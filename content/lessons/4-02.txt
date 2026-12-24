@@ -1,0 +1,63 @@
+# Learning and education | یادگیری و تحصیل | 🎓 | daily
+@words
+education | تحصیلات، آموزش | A good *education* opens many doors. | تحصیلات خوب درهای زیادی را باز می‌کند.
+degree | مدرک دانشگاهی | She has a *degree* in art from Shiraz University. | او از دانشگاه شیراز مدرک هنر دارد.
+knowledge | دانش، آگاهی | His *knowledge* of old films is amazing. | آگاهی‌اش درباره‌ی فیلم‌های قدیمی شگفت‌انگیز است.
+lecture | سخنرانی درسی، کلاس دانشگاه | The *lecture* was so boring that I fell asleep. | درس آن استاد آن‌قدر خسته‌کننده بود که خوابم برد.
+research | تحقیق، پژوهش | We did some *research* before we bought the car. | قبل از خریدن ماشین کمی تحقیق کردیم.
+exam | امتحان | I couldn't sleep the night before the *exam*. | شب قبل از امتحان خوابم نبرد.
+grade | نمره | Leo got a better *grade* in math this time. | لئو این بار نمره‌ی بهتری در ریاضی گرفت.
+graduate | فارغ‌التحصیل شدن | My cousin will *graduate* from college next summer. | دخترخاله‌ام تابستان آینده از دانشگاه فارغ‌التحصیل می‌شود.
+scholarship | بورسیه‌ی تحصیلی | He won a *scholarship* to study in Canada. | او برای تحصیل در کانادا بورسیه گرفت.
+skill | مهارت | Listening is an important *skill* in every job. | گوش دادن در هر شغلی مهارت مهمی است.
+concentrate | تمرکز کردن | I can't *concentrate* when the TV is on. | وقتی تلویزیون روشن است نمی‌توانم تمرکز کنم.
+memorize | حفظ کردن، از بر کردن | The actor has to *memorize* forty pages by Friday. | بازیگر باید تا جمعه چهل صفحه را حفظ کند.
+pronunciation | تلفظ | Films can help you with your *pronunciation*. | فیلم‌ها می‌توانند به تلفظت کمک کنند.
+fluent | روان، مسلط به زبان | After two years in Spain, she was *fluent* in Spanish. | بعد از دو سال زندگی در اسپانیا، اسپانیایی را روان حرف می‌زد.
+assignment | تکلیف درسی | The teacher gave us a long *assignment* for the weekend. | معلم برای آخر هفته تکلیف زیادی به ما داد.
+progress | پیشرفت | You've made a lot of *progress* since January. | از ژانویه تا حالا خیلی پیشرفت کرده‌ای.
+pay attention | توجه کردن، حواس را جمع کردن | *Pay attention* to the road when you drive! | موقع رانندگی حواست به جاده باشد!
+drop out | ترک تحصیل کردن | He *dropped out* of college and started a band. | او دانشگاه را ول کرد و یک گروه موسیقی راه انداخت.
+workshop | کارگاه آموزشی | I joined a weekend *workshop* on photography. | در یک کارگاه عکاسی آخر هفته شرکت کردم.
+beginner | مبتدی، تازه‌کار | This class is for *beginners*, so don't be nervous. | این کلاس برای مبتدی‌هاست، پس نگران نباش.
+@grammar | حال کامل استمراری: مدتی است دارم ...
+برای کاری که در گذشته شروع شده و هنوز ادامه دارد، یا تازه تمام شده و اثرش پیداست، می‌گوییم:
+`have / has been` + فعل با `-ing`
+
+`I've been learning English for two years.` دو سال است که انگلیسی یاد می‌گیرم.
+`She's been waiting since noon.` از ظهر منتظر است.
+`Why are you tired? - I've been working.` چرا خسته‌ای؟ - داشتم کار می‌کردم.
+
+فارسی در این جمله‌ها فعل حال به کار می‌برد: «دو سال است یاد می‌گیرم». برای همین فارسی‌زبان‌ها اشتباهی می‌گویند `I am learning English for two years`. وقتی `for` یا `since` نشان می‌دهد کاری تا حالا طول کشیده، حال ساده و حال استمراری درست نیست.
+
+یادت باشد: فعل‌هایی مثل `know` و `be` معمولاً شکل `-ing` نمی‌گیرند: `I've known her for years.` سال‌هاست می‌شناسمش.
+@drill
+I ___ English for two years. | have been learning | am learning | learn | کاری که دو سال پیش شروع شده و ادامه دارد: have been + -ing.
+She has ___ waiting since noon. | been | being | be | ساختار ثابت است: has been + فعل با ing.
+How long have you ___ here? | been working | working | been work | در سؤال هم have + you + been + -ing می‌آید.
+It ___ raining all day, so the streets are wet. | has been | have been | is | it با has می‌آید و all day نشان می‌دهد از صبح ادامه داشته است.
+We have been studying ___ three hours. | for | since | from | برای طول زمان (سه ساعت) for می‌آید؛ since برای نقطه‌ی شروع است.
+He has been teaching here ___ 2015. | since | for | during | سال ۲۰۱۵ نقطه‌ی شروع است، پس since درست است.
+I have ___ Olivia for ten years. | known | been knowing | know | know معمولاً ing نمی‌گیرد؛ پس حال کامل ساده: have known.
+Your eyes are red. ___ been crying? | Have you | Are you | Do you | قبل از been فعل کمکی have لازم است: Have you been crying?
+@scene | Homework About a Star | تکلیفی درباره‌ی یک ستاره
+Mina: I've been reading old magazines for three hours. | سه ساعته دارم مجله‌های قدیمی می‌خونم.
+Olivia: You need coffee. How is the research going? | تو قهوه لازم داری. تحقیق چطور پیش می‌ره؟
+Mina: Slowly. Some words are still hard for me. | آروم. بعضی کلمه‌ها هنوز برام سخته.
+Olivia: But you've made so much progress! You're almost fluent. | ولی خیلی پیشرفت کردی! دیگه تقریباً روون حرف می‌زنی.
+Mina: My pronunciation of "thorough" is not fluent. | تلفظم توی کلمه‌ی thorough که روون نیست.
+Leo: Nobody can say that word. I got a bad grade for it! | هیچ‌کس نمی‌تونه اون کلمه رو بگه. من به خاطرش نمره‌ی بد گرفتم!
+Olivia: Leo, pay attention to your assignment, please. | لئو، حواست به تکلیفت باشه، لطفاً.
+Leo: I have been concentrating! My assignment is about a famous person. | حواسم هست! تکلیفم درباره‌ی یه آدم معروفه.
+Mina: Who did you choose? | کی رو انتخاب کردی؟
+Leo: Eleanor Voss! She dropped out of school at sixteen and became an actress. | النور واس! توی شونزده‌سالگی مدرسه رو ول کرد و بازیگر شد.
+Mina: Here it says she gave free acting workshops for beginners. | اینجا نوشته برای مبتدی‌ها کارگاه رایگان بازیگری می‌ذاشته.
+Olivia: Where? In the big city? | کجا؟ توی شهر بزرگ؟
+Mina: No, here! At the Aurora, every Sunday. | نه، همین‌جا! توی آرورا، هر یکشنبه.
+Olivia: So she must have known this street very well. | پس حتماً این خیابون رو خیلی خوب می‌شناخته.
+Leo: Look at the last page. Someone has written on it! | صفحه‌ی آخر رو ببینید. یکی روش چیزی نوشته!
+Mina: "She never left." What does that mean? | «او هرگز نرفت.» یعنی چی؟
+@questions
+How long has Mina been reading? | For three hours | Since last week | For ten minutes
+What did Eleanor do at the Aurora on Sundays? | She taught acting. | She sold tickets. | She studied math.
+What is written on the last page? | "She never left." | "Keep the light alive." | "Come back soon."

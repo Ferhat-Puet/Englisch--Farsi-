@@ -1,0 +1,70 @@
+# British and American | بریتانیایی و آمریکایی | ☕ | film
+@words
+queue | صف (بریتانیایی) | There was a long *queue* outside the bakery. | جلوی نانوایی صف درازی بود.
+trousers | شلوار (بریتانیایی) | He wore grey *trousers* and a white shirt. | شلوار خاکستری و پیراهن سفید پوشیده بود.
+biscuit | بیسکویت، کلوچه (بریتانیایی) | Would you like a *biscuit* with your tea? | با چایت بیسکویت میل داری؟
+petrol | بنزین (بریتانیایی) | We ran out of *petrol* on the way to Scotland. | در راه اسکاتلند بنزین تمام کردیم.
+rubbish | آشغال، چرند (بریتانیایی) | Could you take the *rubbish* out, please? | می‌شود لطفاً آشغال‌ها را ببری بیرون؟
+loo | دستشویی (خودمانی بریتانیایی) | Excuse me, where's the *loo*? | ببخشید، دستشویی کجاست؟
+pavement | پیاده‌رو (بریتانیایی) | Children, stay on the *pavement*; cars are coming! | بچه‌ها، توی پیاده‌رو بمانید؛ ماشین می‌آید!
+lorry | کامیون (بریتانیایی) | A huge *lorry* blocked the narrow road. | کامیون بزرگی جاده‌ی باریک را بسته بود.
+cheers | ممنون (خودمانی بریتانیایی)، به سلامتی | *Cheers* for helping me move the sofa. | دمت گرم که در جابه‌جا کردن مبل کمکم کردی.
+mate | رفیق (بریتانیایی) | You all right, *mate*? You look tired. | خوبی رفیق؟ خسته به نظر می‌رسی.
+fancy | هوس کردن، دلِ کسی خواستن (بریتانیایی) | Do you *fancy* a walk by the sea? | دلت می‌خواهد کنار دریا قدم بزنیم؟
+fortnight | دو هفته (بریتانیایی) | We're spending a *fortnight* in Shiraz this spring. | این بهار دو هفته در شیراز می‌مانیم.
+bloke | یارو، مرد (خودمانی بریتانیایی) | Some *bloke* on the train gave me his seat. | یک آقایی در قطار جایش را به من داد.
+gutted | خیلی دمغ و ناامید (بریتانیایی) | I was *gutted* when our team lost the final. | وقتی تیممان فینال را باخت، حسابی دمغ شدم.
+knackered | له و لورده، خیلی خسته (بریتانیایی) | I'm *knackered* after that long flight. | بعد از آن پرواز طولانی له شده‌ام.
+quid | پوند (خودمانی بریتانیایی) | The taxi cost me thirty *quid*. | تاکسی سی پوند برایم آب خورد.
+cuppa | یک فنجان چای (خودمانی بریتانیایی) | Sit down and I'll make you a nice *cuppa*. | بنشین تا یک فنجان چای خوب برایت درست کنم.
+reckon | فکر کردن، حدس زدن | Do you *reckon* it will snow tonight? | فکر می‌کنی امشب برف بیاید؟
+posh | باکلاس، اعیانی (بریتانیایی) | They stayed in a *posh* hotel near the palace. | در هتلی اعیانی نزدیک کاخ اقامت کردند.
+gobsmacked | هاج‌وواج، مات‌ومبهوت (بریتانیایی) | I was *gobsmacked* when I saw the bill. | وقتی صورت‌حساب را دیدم هاج‌وواج ماندم.
+@grammar | انگلیسی بریتانیایی و آمریکایی
+مثل فارسی تهران و فارسی کابل: یک زبان، دو حال‌وهوا.
+۱. کلمه‌ها: آمریکایی `apartment, elevator, gas, line` ← بریتانیایی `flat, lift, petrol, queue`.
+۲. گرامر: برای اتفاقی که تازه افتاده، بریتانیایی‌ها حال کامل می‌گویند و آمریکایی‌ها اغلب گذشته‌ی ساده:
+بریتانیایی: `I've just eaten.` | آمریکایی: `I just ate.` (همین الان غذا خوردم.)
+۳. داشتن: `Have you got a pen?` (بریتانیایی) | `Do you have a pen?` (آمریکایی) (خودکار داری؟)
+۴. حرف اضافه: `at the weekend` | `on the weekend` (آخر هفته)
+۵. شکل سوم `get`: بریتانیایی `got`، آمریکایی `gotten`.
+۶. املا: `colour / color`، `theatre / theater`، `realise / realize`.
+اشتباه رایج: قاطی کردن دو گرامر در یک جمله، مثل `Do you have got a pen?` ✗
+نگران نباش: هر دو درست‌اند. یکی را برای خودت انتخاب کن (این دوره آمریکایی است) و دیگری را بفهم.
+@drill
+(British) ___ you got a minute? | Have | Do | Are | الگوی بریتانیایی این است: `Have you got…?`
+(American) ___ you have a minute? | Do | Got | Are | الگوی آمریکایی این است: `Do you have…?`
+(American) An apartment in Los Angeles is a ___ in London. | flat | lift | lorry | بریتانیایی‌ها به آپارتمان `flat` می‌گویند.
+(British spelling) My favourite ___ is blue. | colour | color | collor | در املای بریتانیایی `-our` می‌نویسند.
+(British) See you ___ the weekend! | at | in | into | بریتانیایی‌ها `at the weekend` می‌گویند.
+(American) His English has ___ much better. | gotten | getting | get | شکل سوم آمریکایی `get` کلمه‌ی `gotten` است.
+(British) I'm afraid the ___ is broken, so take the stairs. | lift | elevator | lorry | آسانسور در بریتانیا `lift` است و در آمریکا `elevator`.
+(American) Sara put ___ in the car before the trip. | gas | petrol | lorry | بنزین در آمریکا `gas` است.
+@scene | A Call from London | تماسی از لندن
+Harriet: Hello? Can you hear me? Harriet here, from the film archive in London. | الو؟ صدام رو دارید؟ من هریت هستم، از آرشیو فیلم لندن.
+Mina: Yes! Thank you for calling so late. | بله! ممنون که این‌قدر دیروقت زنگ زدید.
+Harriet: Not at all. I've just seen your photos of the reel. I'm knackered, but I'm absolutely gobsmacked. | خواهش می‌کنم. همین الان عکس‌های حلقه‌تون رو دیدم. از خستگی له‌ام، ولی پاک هاج‌وواج موندم.
+Jack: Is that good? | این خوبه؟
+Harriet: Very good, mate. We were gutted when we lost "The Last Light." We never thought we'd see it again. | خیلی خوبه، رفیق. وقتی «آخرین نور» گم شد، حسابی دمغ شدیم. فکر نمی‌کردیم دوباره ببینیمش.
+Jack: The film's torn in two places. Can you save it? | فیلم از دو جا پاره شده. می‌تونید نجاتش بدید؟
+Harriet: I reckon so. We'll need a fortnight, and you mustn't touch it. | فکر کنم بله. دو هفته وقت لازم داریم، و شما نباید بهش دست بزنید.
+Leo: What's a fortnight? Is that a video game? | «فورت‌نایت» چیه؟ بازی کامپیوتریه؟
+Mina: Two weeks, Leo. Harriet, there's a bigger problem. We need a buyer for half of the building by Friday. | یعنی دو هفته، لئو. هریت، یه مشکل بزرگ‌تر داریم. تا جمعه برای نصف ساختمون خریدار لازم داریم.
+Harriet: How much are we talking about? A few thousand quid? | صحبت از چقدره؟ چند هزار پوند؟
+Jack: Add some zeros. | چند تا صفر بهش اضافه کنید.
+Harriet: Blimey. Hold on, let me put the kettle on. I think better with a cuppa. | ای وای. یه لحظه، بذارید کتری رو بذارم. با یه فنجون چای بهتر فکر می‌کنم.
+Mina: I like her already. | از همین حالا ازش خوشم اومد.
+Harriet: Right. Our archive has a fund for historic cinemas. It could buy Mr. Crane's share, but there are two conditions. | خب. آرشیو ما یه صندوق برای سینماهای تاریخی داره. می‌تونه سهم آقای کرین رو بخره، ولی دو تا شرط داره.
+Mina: Tell me. | بفرمایید.
+Harriet: First, the council must vote yes. The Aurora has to be a protected landmark. | اول، شورا باید رأی مثبت بده. آرورا باید بنای حفاظت‌شده بشه.
+Jack: And the second? | و دومی؟
+Harriet: On opening night, Eleanor Voss must walk onto that stage herself. In front of everyone. | شب افتتاحیه، النور واس باید خودش بره روی اون صحنه. جلوی همه.
+@questions
+How long does the archive need to repair the film? | Two weeks | One night | Two years
+What could the London fund do? | Buy Mr. Crane's share | Build a new cinema | Hire Jack
+What is Harriet's second condition? | Eleanor must appear on stage | Jack must come to London | The film must be shortened
+@culture | Pajamas or pyjamas? | پیژامه به دو املا
+Americans write "pajamas," and the British write "pyjamas." | آمریکایی‌ها می‌نویسند `pajamas` و بریتانیایی‌ها `pyjamas`.
+Both spellings go back to the Persian "pay-jameh," a garment for the legs. | هر دو املا به «پای‌جامه»ی فارسی برمی‌گردند، یعنی جامه‌ای برای پا.
+The word reached English through India. | این کلمه از راه هند به انگلیسی رسید.
+So the two countries argue about the spelling of a word that came from us. | پس این دو کشور سر املای کلمه‌ای بحث می‌کنند که از پیش ما آمده است.

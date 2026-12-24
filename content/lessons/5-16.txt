@@ -1,0 +1,78 @@
+# Arguing and making up | دعوا و آشتی | 🌧️ | film
+@words
+overreact | واکنش بیش از حد نشان دادن | It's only a small stain, don't *overreact*. | فقط یک لکه‌ی کوچک است، شلوغش نکن.
+insult | توهین کردن به | He *insulted* my cooking in front of everyone. | جلوی همه به دست‌پختم توهین کرد.
+raise your voice | صدای خود را بالا بردن | Please don't *raise your voice* at me. | لطفاً صدایت را برای من بالا نبر.
+hurtful | آزاردهنده، دل‌آزار | That was a *hurtful* thing to say to your sister. | این حرف دل‌آزاری بود که به خواهرت زدی.
+take it back | حرف خود را پس گرفتن | I didn't mean it, I *take it back*. | منظوری نداشتم، حرفم را پس می‌گیرم.
+cool off | آرام شدن، آتش کسی خوابیدن | Go for a walk and *cool off* first. | اول برو قدمی بزن و آرام شو.
+snap at | به کسی پریدن، تند جواب دادن | I'm sorry I *snapped at* you this morning. | ببخشید که امروز صبح بهت پریدم.
+hold it against | به دل گرفتن از | I forgot her birthday, but she didn't *hold it against* me. | تولدش یادم رفت، اما از من به دل نگرفت.
+patch things up | آشتی کردن، رابطه را درست کردن | Sara and Dara *patched things up* before Nowruz. | سارا و دارا پیش از نوروز آشتی کردند.
+clear the air | رفع کدورت کردن | We need to talk and *clear the air*. | باید حرف بزنیم و کدورت‌ها را برطرف کنیم.
+pick a fight | دنبال دعوا گشتن | Are you trying to *pick a fight* with me? | دنبال دعوا با من می‌گردی؟
+defensive | حالت دفاعی گرفته | He gets *defensive* when I ask about his work. | وقتی از کارش می‌پرسم، حالت دفاعی می‌گیرد.
+have a point | حرف حساب زدن، حق داشتن | You *have a point*, the room is too dark. | حرفت حساب است، اتاق زیادی تاریک است.
+swallow your pride | غرور خود را زیر پا گذاشتن | It's time to *swallow your pride* and call him. | وقتش است غرورت را زیر پا بگذاری و به او زنگ بزنی.
+no hard feelings | دلخوری نباشد، به دل نگیر | You won the game, *no hard feelings*. | تو بازی را بردی، هیچ دلخوری‌ای نیست.
+apology | عذرخواهی | I think you owe your mother an *apology*. | فکر می‌کنم یک عذرخواهی به مادرت بدهکاری.
+blame | سرزنش کردن، مقصر دانستن | Don't *blame* the waiter for the cold soup. | پیشخدمت را به خاطر سوپ سرد مقصر ندان.
+harsh | تند، خشن | The coach was too *harsh* with the young players. | مربی با بازیکن‌های جوان زیادی تند بود.
+call it even | بی‌حساب شدن | You bought the tea and I bought the bread, so let's *call it even*. | تو چای خریدی و من نان، پس بی‌حسابیم.
+reconcile | آشتی کردن | The two brothers *reconciled* after many years. | آن دو برادر بعد از سال‌ها آشتی کردند.
+@grammar | باید می‌کردم و نکردم: should have
+برای پشیمانی و گله از گذشته در فارسی می‌گوییم «باید می‌گفتی» یا «نباید می‌رفتم». در انگلیسی:
+
+`should have + p.p.` = باید می‌کردم، ولی نکردم:
+`I should have called you.` = باید بهت زنگ می‌زدم. (نزدم)
+`You should have told me.` = باید به من می‌گفتی. (نگفتی)
+
+`shouldn't have + p.p.` = نباید می‌کردم، ولی کردم:
+`I shouldn't have shouted.` = نباید داد می‌زدم. (زدم)
+
+پس شکل مثبت یعنی کار انجام نشده و شکل منفی یعنی انجام شده است!
+
+`could have` = می‌توانستی و نکردی: `You could have asked!` = می‌توانستی بپرسی!
+
+سه اشتباه رایج:
+۱) `I should called`؛ بگو `I should have called`.
+۲) `I must have called you` یعنی «حتماً زنگ زده‌ام»، نه «باید زنگ می‌زدم».
+۳) در تلفظ، `should have` می‌شود `should've` و مثل `should of` شنیده می‌شود، ولی هیچ‌وقت `of` ننویس.
+
+وقتی کسی می‌گوید `You shouldn't have!` و هدیه‌ای در دستش است، گله نمی‌کند؛ یعنی «چرا زحمت کشیدی!»
+@drill
+I'm sorry. I ___ have raised my voice. | shouldn't | should | mustn't | صدایم را بالا بردم و پشیمانم: shouldn't have.
+You should have ___ me the truth. | told | tell | telling | بعد از should have شکل سوم فعل می‌آید.
+We should ___ left earlier. Now we've missed the bus. | have | had | of | should have درست است؛ of فقط اشتباه نوشتاری است.
+Dara didn't call his mother for Nowruz. He ___ have called her. | should | shouldn't | needn't | کار انجام نشده و باید می‌شد: should have.
+I shouldn't have ___ so much cake. I feel sick. | eaten | ate | eat | شکل سوم eat می‌شود eaten.
+You ___ have asked me! I was right here all day. | could | can | couldn't | «می‌توانستی بپرسی (و نپرسیدی)» می‌شود could have.
+She ___ have bought that dress. It cost too much, and she never wears it. | shouldn't | should | shall | لباس را خریده و کار خوبی نبوده: shouldn't have.
+Should I have ___ him before I came? | called | call | calling | در سؤال هم بعد از have شکل سوم می‌آید.
+@scene | Under the lamp | زیر چراغ
+Mina: Jack! Come down from that ladder, please. I owe you an apology. | جک! از اون نردبون بیا پایین لطفاً. یه عذرخواهی بهت بدهکارم.
+Jack: Is this another fight? I haven't cooled off from the last one. | باز دعواست؟ هنوز از دعوای قبلی آروم نشدم.
+Mina: No fight. I swallowed my pride, and it tasted terrible. | دعوایی نیست. غرورم رو قورت دادم، خیلی هم بدمزه بود.
+Jack: OK. I'm listening. | باشه. گوش می‌دم.
+Mina: I shouldn't have called you a liar. It was harsh, and I take it back. | نباید بهت می‌گفتم دروغگو. حرف تندی بود، پسش می‌گیرم.
+Jack: You had a point, though. I should have trusted you. | ولی حرفت حساب بود. من باید بهت اعتماد می‌کردم.
+Mina: Eleanor told me everything. I know why you kept quiet. | النور همه‌چیز رو برام گفت. می‌دونم چرا ساکت موندی.
+Jack: She told you? You don't know how long I've waited to hear that. | بهت گفت؟ نمی‌دونی چقدر منتظر شنیدن این بودم.
+Mina: You could have given me a small sign, you know. | می‌تونستی یه نشونه‌ی کوچیک بهم بدی ها.
+Jack: I did. Every night, right here. | دادم. هر شب، همین‌جا.
+Mina: The lamp... It was you the whole time. | چراغ... تمام این مدت کار تو بود.
+Jack: You looked so lost the first week. I thought you shouldn't come home to a dark street. | هفته‌ی اول خیلی گم‌گشته به نظر می‌رسیدی. فکر کردم نباید به یه خیابون تاریک برگردی خونه.
+Mina: And I never even said thank you. | و من حتی یه بار هم تشکر نکردم.
+Jack: You fed me your grandmother's stew. Let's call it even. | تو خورش مادربزرگت رو به خوردم دادی. بی‌حسابیم.
+Mina: No hard feelings? | دلخوری که نیست؟
+Jack: None. Mina, there's something else I should have told you... | نه. مینا، یه چیز دیگه هم هست که باید بهت می‌گفتم...
+Leo: Mina! Jack! Mrs. Finch is standing in front of the cinema, and she's crying! | مینا! جک! خانم فینچ جلوی سینما وایساده و داره گریه می‌کنه!
+@questions
+Why does Mina apologize? | She called Jack a liar. | She broke his ladder. | She forgot his birthday.
+Who kept the lamp working? | Jack | Leo | the city
+What interrupts Jack and Mina? | Leo brings news about Mrs. Finch. | Mr. Bennett calls. | It starts to rain.
+@culture | From heart to heart | دل به دل راه دارد
+When two people think of each other at the same time, we say, "Heart has a road to heart." | وقتی دو نفر هم‌زمان به یاد هم می‌افتند، می‌گوییم: «دل به دل راه دارد.»
+It is a warm answer when someone says, "I missed you." | وقتی کسی می‌گوید «دلم برایت تنگ شده بود»، جواب گرم و قشنگی است.
+In English, you can simply say, "The feeling is mutual." | در انگلیسی خیلی ساده می‌توانی بگویی: «این حس دوطرفه است.»
+After an argument, one small step on that road is enough to patch things up. | بعد از دعوا، یک قدم کوچک در آن راه برای آشتی کافی است.

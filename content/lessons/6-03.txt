@@ -1,0 +1,68 @@
+# Giving a speech | سخنرانی کردن | 🎤 | work
+@words
+podium | تریبون، سکوی سخنرانی | He walked to the *podium* and opened his notes. | به سمت تریبون رفت و یادداشت‌هایش را باز کرد.
+standing ovation | تشویق ایستاده | The singer got a *standing ovation* last night. | دیشب همه ایستادند و خواننده را تشویق کردند.
+rhetorical question | پرسش بلاغی، سؤالی که جواب نمی‌خواهد | Don't answer that; it was a *rhetorical question*. | جواب نده؛ سؤالم جواب لازم نداشت.
+stage fright | ترس از صحنه | Even famous actors suffer from *stage fright*. | حتی بازیگران معروف هم ترس از صحنه دارند.
+captivate | مجذوب کردن، شیفته کردن | The old storyteller *captivated* everyone in the teahouse. | نقال پیر همه‌ی حاضران در چای‌خانه را مجذوب کرد.
+heartfelt | صمیمانه، از ته دل | He sent us a *heartfelt* letter of thanks. | نامه‌ی تشکر صمیمانه‌ای برایمان فرستاد.
+eloquent | خوش‌بیان، سخنور | He's shy in private but *eloquent* on stage. | در جمع خصوصی خجالتی است، ولی روی صحنه خوش‌بیان.
+deliver a speech | سخنرانی کردن | The president will *deliver a speech* at noon. | رئیس‌جمهور ظهر سخنرانی خواهد کرد.
+first and foremost | پیش از هر چیز، اول از همه | *First and foremost*, I want to thank my team. | پیش از هر چیز می‌خواهم از تیمم تشکر کنم.
+last but not least | و در آخر، ولی نه کم‌اهمیت‌تر | And *last but not least*, thanks to my wife. | و در آخر، ولی نه کم‌اهمیت‌تر، ممنون از همسرم.
+in conclusion | در پایان، در نتیجه | *In conclusion*, this plan will save us time and money. | در پایان، این برنامه وقت و پول ما را صرفه‌جویی می‌کند.
+anecdote | حکایت کوتاه، خاطره‌ی شنیدنی | She began with a funny *anecdote* about her grandmother. | با خاطره‌ای بامزه از مادربزرگش شروع کرد.
+articulate | روشن بیان کردن | I couldn't *articulate* what I was feeling. | نمی‌توانستم احساسم را روشن بیان کنم.
+improvise | بداهه کار کردن، فی‌البداهه ساختن | I lost my notes, so I had to *improvise*. | یادداشت‌هایم را گم کردم، پس مجبور شدم بداهه بگویم.
+rehearse | تمرین کردن (برای اجرا) | The actors *rehearsed* the scene ten times. | بازیگرها صحنه را ده بار تمرین کردند.
+clear your throat | گلو را صاف کردن | He *cleared his throat* and began to speak. | گلویش را صاف کرد و شروع به صحبت کرد.
+train of thought | رشته‌ی افکار | The phone rang and I lost my *train of thought*. | تلفن زنگ زد و رشته‌ی افکارم پاره شد.
+from the heart | از ته دل | At the wedding, Dara spoke *from the heart*. | دارا در عروسی از ته دل حرف زد.
+resonate | به دل نشستن، طنین انداختن | His words *resonated* with a lot of young people. | حرف‌هایش به دل خیلی از جوان‌ها نشست.
+drive the point home | حرف خود را جا انداختن | She used one clear example to *drive the point home*. | با یک مثال روشن حرفش را کاملاً جا انداخت.
+@grammar | ساختن یک سخنرانی: سه ابزار
+سخنران‌های خوب در انگلیسی با چند الگوی ساده کار می‌کنند.
+۱. سه‌تایی: سه بخش هم‌شکل پشت سر هم.
+`We came, we worked, we stayed.` (آمدیم، کار کردیم، ماندیم.)
+۲. تضاد: `not … but …`
+`This is not about money, but about memory.` (بحث پول نیست، بحث خاطره است.)
+۳. تکرار و سؤال بلاغی: `Who built this street? We did.` (این خیابان را که ساخت؟ ما.)
+نکته‌ی گرامری: بخش‌ها باید هم‌شکل باشند (`parallel structure`). اگر اولی `-ing` دارد، همه `-ing` می‌گیرند:
+`She loves singing, dancing, and acting.` (عاشق خواندن و رقصیدن و بازیگری است.)
+اشتباه رایج: `She loves singing, to dance and act` ✗.
+در فارسی رسمی جمله‌ها را با «و» طولانی می‌کنیم. در انگلیسی جمله‌ی کوتاه قوی‌تر است. بعد از هر جمله‌ی مهم، مکث کن.
+@drill
+We are here to listen, to learn, and ___. | to act | acting | action | هر سه بخش باید هم‌شکل باشند: `to` + فعل.
+This is not a question of money, ___ a question of respect. | but | because | so | الگوی تضاد این است: `not … but …`.
+He is known for his honesty, his patience, and ___. | his humor | he is funny | being humorous person | بخش سوم هم باید مثل بقیه «`his` + اسم» باشد.
+Shirin enjoys reading, painting, and ___. | cooking | to cook | cook | همه‌ی بخش‌ها بعد از `enjoy` شکل `-ing` دارند.
+Not only did we save the park, ___ we also made it better. | but | or | because | `not only … but also` یک جفت ثابت است.
+Ask not what is easy; ask what ___. | is right | right | does right | دو بخش باید قرینه باشند: `what is easy / what is right`.
+___, let me thank you all for coming tonight. | In conclusion | In the conclude | Concluding of | عبارت ثابت برای پایان سخنرانی `In conclusion` است.
+We worked hard, we stayed late, and we never ___. | gave up | giving up | give up it | همه‌ی فعل‌ها در گذشته‌اند، پس `gave up`.
+@scene | Three Minutes | سه دقیقه
+Mrs. Finch: Stand up straight, dear. You're hiding behind that paper. | صاف بایست، عزیزم. پشت اون کاغذ قایم شدی.
+Mina: I've rehearsed it twenty times, and I still have stage fright. | بیست بار تمرین کردم و هنوزم از صحنه می‌ترسم.
+Mrs. Finch: So did I, every single night. Fear means you care. Clear your throat and breathe. | من هم داشتم، هر شب. ترس یعنی برات مهمه. گلوت رو صاف کن و نفس بکش.
+Councilwoman: Next speaker: Mina, from Rosewood Street. You have three minutes. | سخنران بعدی: مینا، از خیابان رزوود. سه دقیقه وقت دارید.
+Mina: Good evening. First and foremost, thank you for… for… Sorry. I've lost my train of thought. | شب بخیر. پیش از هر چیز، ممنونم که… که… ببخشید. رشته‌ی کلام از دستم در رفت.
+Leo: Forget the paper, Mina! | کاغذ رو ول کن، مینا!
+Mina: You're right, Leo. I come from Kermanshah. Near my city, kings carved their words into a mountain. | راست می‌گی، لئو. من اهل کرمانشاهم. نزدیک شهر من، پادشاه‌ها حرفشون رو روی کوه تراشیدن.
+Mina: They knew that a place can remember. When we lose the place, we lose the story. | می‌دونستن که مکان‌ها حافظه دارن. وقتی مکان رو از دست بدیم، داستان رو از دست می‌دیم.
+Mina: When I came here, the street was dark. One neighbor brought me bread. Another repaired my window. A boy taught me the word "awesome." | وقتی اومدم این‌جا، خیابون تاریک بود. یه همسایه برام نون آورد. یکی دیگه پنجره‌ام رو تعمیر کرد. یه پسربچه کلمه‌ی «محشر» رو یادم داد.
+Mina: The Aurora is not a ruin, but a promise. People laughed there, cried there, and fell in love there. | آرورا یه خرابه نیست، یه قوله. مردم اون‌جا خندیدن، گریه کردن و عاشق شدن.
+Mina: In conclusion, we don't ask you for charity. We ask you for time. Thank you. | در پایان، ما از شما صدقه نمی‌خوایم. ازتون وقت می‌خوایم. ممنونم.
+Olivia: Look around, Mina. That's a standing ovation! | دوروبرت رو نگاه کن، مینا. همه ایستادن و دارن تشویقت می‌کنن!
+Councilwoman: Quiet, please! That was from the heart. But feelings don't pay for a new roof. | ساکت، لطفاً! حرفتون از ته دل بود. ولی احساسات خرج سقف نو رو نمی‌ده.
+Councilwoman: You have two weeks to bring us a serious business plan. | دو هفته وقت دارید یه طرح اقتصادی جدی برامون بیارید.
+Jack: Two weeks! You did it! | دو هفته! موفق شدی!
+Nora: Excuse me, Mina? Nora, from the City Herald. Can I ask you a few questions? | ببخشید، مینا؟ من نورا هستم، از روزنامه‌ی سیتی هرالد. می‌شه چند تا سؤال ازتون بپرسم؟
+@questions
+What happens at the beginning of Mina's speech? | She forgets what she wanted to say | She drops her glasses | She speaks Persian by mistake
+What does Mina ask the council for? | Time | Money | A new roof
+What must they bring in two weeks? | A business plan | The last reel | A thousand signatures
+@culture | A speech in stone | سخنرانی روی سنگ
+On the rock of Bisotun, a king speaks to us directly. | روی صخره‌ی بیستون، پادشاهی مستقیم با ما حرف می‌زند.
+"I am Darius, the great king," the text begins. | متن این‌طور شروع می‌شود: «من داریوش هستم، شاه بزرگ.»
+He tells his own version of his story, again and again in the first person. | او روایت خودش از داستانش را می‌گوید، بارها و بارها از زبان اول‌شخص.
+It's a reminder that a good speech needs a clear voice, not difficult words. | یادمان می‌آورد که سخنرانی خوب صدای روشن می‌خواهد، نه کلمه‌های سخت.

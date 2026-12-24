@@ -1,0 +1,70 @@
+# My family | خانواده‌ی من | 👨‍👩‍👧 | daily
+@words
+family | خانواده | My *family* lives in Kermanshah. | خانواده‌ام در کرمانشاه زندگی می‌کنند.
+mother | مادر | My *mother* makes good tea. | مادرم چای خوبی درست می‌کند.
+father | پدر | His *father* is an old man. | پدرش مرد مسنی است.
+parents | پدر و مادر، والدین | My *parents* are in Iran. | پدر و مادرم در ایران هستند.
+sister | خواهر | Sahar is my *sister*. | سحر خواهر من است.
+brother | برادر | Her *brother* is a tall man. | برادرش مرد قدبلندی است.
+son | پسر (فرزند) | Leo is Olivia's *son*. | لئو پسر اولیویاست.
+daughter | دختر (فرزند) | Their *daughter* is three years old. | دخترشان سه سالش است.
+husband | شوهر، همسر | Her *husband* is from Kermanshah. | شوهرش اهل کرمانشاه است.
+wife | زن، همسر | His *wife* speaks Persian. | همسرش فارسی حرف می‌زند.
+child | بچه، کودک | We have one *child*, a boy. | ما یک بچه داریم، یک پسر.
+baby | نوزاد، بچه‌ی کوچک | Sara's *baby* is only one month old. | نوزاد سارا فقط یک ماهش است.
+boy | پسر، پسربچه | Leo is a good *boy*. | لئو پسر خوبی است.
+girl | دختر، دختربچه | The little *girl* is six years old. | آن دختر کوچولو شش سالش است.
+grandmother | مادربزرگ | My father's mother is my *grandmother*. | مادرِ پدرم مادربزرگ من است.
+grandfather | پدربزرگ | My *grandfather* is ninety years old. | پدربزرگم نود سالش است.
+aunt | خاله، عمه، زن‌عمو، زن‌دایی | My mother's sister is my *aunt*. | خواهرِ مادرم خاله‌ی من است.
+uncle | عمو، دایی، شوهرخاله، شوهرعمه | My father's brother is my *uncle*. | برادرِ پدرم عموی من است.
+cousin | دخترخاله، پسرعمو و مانند آن | My uncle's son is my *cousin*. | پسرِ عمویم پسرعموی من است.
+married | متأهل، ازدواج‌کرده | My sister is *married* and has two children. | خواهرم متأهل است و دو بچه دارد.
+@grammar | مالِ کیست؟ my, your, his, her
+در فارسی «ـَم» و «ـَت» به آخر کلمه می‌چسبد: «مادرم»، «اسمت».
+در انگلیسی یک کلمه‌ی جدا قبل از اسم می‌آید:
+`my mother` یعنی «مادرم»
+`your name` یعنی «اسمت»
+
+برای «مادرش» دو انتخاب داری:
+`his mother` وقتی صاحبش مرد است
+`her mother` وقتی صاحبش زن است
+
+دقت کن: جنسیتِ صاحب مهم است، نه جنسیتِ مادر.
+`Jack and his sister` یعنی «جک و خواهرش»
+`Olivia and her son` یعنی «اولیویا و پسرش»
+
+اشتباه رایج: `she name` یا `mother my`. درستش `her name` و `my mother` است.
+
+با این کلمه‌ها `the` و `a` نمی‌آید: `the my sister` غلط است.
+
+با اسمِ آدم‌ها از `'s` استفاده کن:
+`Leo's mother` یعنی «مادر لئو»
+@drill
+I am Mina. This is ___ sister. | my | I | me | «خواهرم» می‌شود my sister.
+This is Farhad. ___ sister is Shirin. | His | Her | He | فرهاد مرد است، پس His sister.
+Olivia is a mother. ___ son is Leo. | Her | His | She | اولیویا زن است، پس Her son.
+What is ___ name? – I'm Leo. | your | you | my | از طرف مقابل اسمش را می‌پرسیم: your name.
+___ mother is from Iran. | My | I | The my | قبل از اسم my می‌آید و the نمی‌گیرد.
+That woman is new. What is ___ name? | her | his | she | «اسمش» برای زن می‌شود her name.
+My uncle is married. ___ wife is a teacher. | His | Her | He | عمو یا دایی مرد است، پس His wife.
+You and ___ family are welcome. | your | you | yours | قبل از اسم family باید your بیاید.
+@scene | A photo from Kermanshah | عکسی از کرمانشاه
+Olivia: Is this your family, Mina? | این خانواده‌ته، مینا؟
+Mina: Yes! This is my mother, and this is my father. | آره! این مادرمه و این پدرم.
+Olivia: Your parents are beautiful. And the girl? | پدر و مادرت چه قشنگن. و اون دختر؟
+Mina: That is my sister. Her name is Sahar. | اون خواهرمه. اسمش سحره.
+Olivia: Is she married? | ازدواج کرده؟
+Mina: No, she isn't. And your family? | نه. خانواده‌ی تو چی؟
+Olivia: I have one child, my son Leo. My family is small. | من یه بچه دارم، پسرم لئو. خانواده‌ام کوچیکه.
+Mina: And Jack? Where is his family? | و جک؟ خانواده‌ی اون کجاست؟
+Olivia: Hmm. Jack never talks about his father. | هوم. جک هیچ‌وقت درباره‌ی پدرش حرف نمی‌زنه.
+@questions
+سحر کیست؟ | خواهر مینا | مادر مینا | دختر اولیویا
+اولیویا چند بچه دارد؟ | یکی | دو تا | سه تا
+جک درباره‌ی چه کسی حرف نمی‌زند؟ | پدرش | همسرش | برادرش
+@culture | Two words for "aunt" | دو کلمه برای aunt
+In Persian, we have two words for "aunt". | در فارسی برای aunt دو کلمه داریم.
+My mother's sister is my "khaleh". | خواهرِ مادرم «خاله»ی من است.
+My father's sister is my "ammeh". | خواهرِ پدرم «عمه»ی من است.
+Our families are big, and we visit them often. | خانواده‌های ما بزرگ‌اند و زیاد به دیدنشان می‌رویم.

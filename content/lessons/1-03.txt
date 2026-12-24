@@ -1,0 +1,70 @@
+# Numbers 1–20 | عددهای ۱ تا ۲۰ | 🔢 | daily
+@words
+one | یک | Mina has only *one* sister, Sahar. | مینا فقط یک خواهر دارد، سحر.
+two | دو | *Two* teas, please: one for me, one for you. | دو تا چای، لطفاً: یکی برای من، یکی برای تو.
+three | سه | One and two is *three*. | یک به‌علاوه‌ی دو می‌شود سه.
+four | چهار | A car has *four* wheels. | ماشین چهار چرخ دارد.
+five | پنج | I have *five* fingers on my hand. | دستم پنج انگشت دارد.
+six | شش | We have *six* eggs in the kitchen. | شش تا تخم‌مرغ در آشپزخانه داریم.
+seven | هفت | The café opens at *seven*. | کافه ساعت هفت باز می‌شود.
+eight | هشت | Leo sleeps *eight* hours. | لئو هشت ساعت می‌خوابد.
+nine | نه (۹) | Good night! It is *nine* o'clock. | شب بخیر! ساعت نه است.
+ten | ده | Leo is *ten* years old. | لئو ده سالش است.
+eleven | یازده | *Eleven* lamps are dark. | یازده تا چراغ خاموش‌اند.
+twelve | دوازده | A year has *twelve* months. | سال دوازده ماه دارد.
+thirteen | سیزده | My cousin Dara is *thirteen* years old. | پسرخاله‌ام دارا سیزده سالش است.
+fourteen | چهارده | Two weeks are *fourteen* days. | دو هفته چهارده روز است.
+fifteen | پانزده | I have *fifteen* minutes for lunch. | برای ناهار پانزده دقیقه وقت دارم.
+sixteen | شانزده | Eight and eight is *sixteen*. | هشت به‌علاوه‌ی هشت می‌شود شانزده.
+seventeen | هفده | The bus comes in *seventeen* minutes. | اتوبوس هفده دقیقه‌ی دیگر می‌آید.
+eighteen | هجده | Shirin's brother is *eighteen* years old. | برادر شیرین هجده سالش است.
+nineteen | نوزده | The Persian book is *nineteen* dollars. | آن کتاب فارسی نوزده دلار است.
+twenty | بیست | Ten and ten is *twenty*. | ده به‌علاوه‌ی ده می‌شود بیست.
+@grammar | جمع بستن با s
+در فارسی بعد از عدد، اسم مفرد می‌ماند: «سه کتاب»، «ده چراغ».
+در انگلیسی از عدد دو به بالا، اسم باید جمع باشد و معمولاً `s` می‌گیرد:
+`one book` یعنی «یک کتاب»
+`three books` یعنی «سه کتاب»
+`ten lamps` یعنی «ده چراغ»
+
+اشتباه رایج ما این است: `three book`. این غلط است! حرف `s` را فراموش نکن.
+
+بعد از `s`، `x`، `ch` و `sh` باید `es` بیاوری:
+`two boxes` یعنی «دو جعبه»
+
+چند کلمه جمع بی‌قاعده دارند:
+`man` می‌شود `men`
+`woman` می‌شود `women`
+`child` می‌شود `children`
+
+برای گفتن سن، از `am` و `is` استفاده کن:
+`Leo is ten years old.` یعنی «لئو ده سالش است.»
+به `years` نگاه کن: آن هم `s` دارد.
+@drill
+I have three ___. | books | book | bookes | بعد از سه، اسم جمع می‌شود: books.
+She has one ___. | son | sons | sones | بعد از one اسم مفرد می‌ماند.
+Leo is ten ___ old. | years | year | yeares | ده بیشتر از یک است، پس years.
+Two ___, please. | teas | tea | teaes | دو تا چای سفارش می‌دهیم، پس teas.
+We have five ___. | boxes | box | boxs | کلمه‌ای که با x تمام می‌شود es می‌گیرد.
+Two ___ are in the café. | women | woman | womans | جمع woman بی‌قاعده است: women.
+I see ___ lamps. | eleven | one | a | کلمه‌ی lamps جمع است، پس one و a نمی‌شود.
+Olivia is here with two ___. | men | man | mans | جمع man بی‌قاعده است: men.
+@scene | Leo counts the lamps | لئو چراغ‌ها را می‌شمارد
+Leo: Eight, nine, ten, eleven! | هشت، نه، ده، یازده!
+Mina: Hi, Leo! Eleven? Eleven what? | سلام لئو! یازده؟ یازده تا چی؟
+Leo: Eleven lamps! And no light. | یازده تا چراغ! و هیچ‌کدوم روشن نیست.
+Mina: You are good with numbers. How old are you? | عددها رو خوب بلدی. چند سالته؟
+Leo: I am ten years old. My mom has two cafés! | ده سالمه. مامانم دو تا کافه داره!
+Mina: Two cafés? | دو تا کافه؟
+Leo: No, sorry. One café, twelve tables. | نه، ببخشید. یه کافه، دوازده تا میز.
+Mina: One, two, three... Leo, look! Twelve lamps, not eleven! | یک، دو، سه... لئو، نگاه کن! دوازده تا چراغ، نه یازده تا!
+Leo: Twelve? But where is the new one from? | دوازده تا؟ ولی اون جدیده از کجا اومده؟
+@questions
+لئو چه چیزی را می‌شمارد؟ | چراغ‌های خیابان | میزهای کافه | پنجره‌های خانه
+لئو چند سالش است؟ | ده سال | یازده سال | دوازده سال
+مینا در آخر چند چراغ می‌شمارد؟ | دوازده تا | ده تا | یازده تا
+@culture | Two and "do" | عدد two و «دو»
+"Two" in Persian is "do". | عدد two به فارسی می‌شود «دو».
+"Six" in Persian is "shesh". | عدد six به فارسی می‌شود «شش».
+The words are similar because English and Persian are old cousins. | این کلمه‌ها شبیه‌اند، چون انگلیسی و فارسی از قدیم فامیل‌اند.
+Even "mother" and "madar" are from one old family of languages! | حتی mother و «مادر» از یک خانواده‌ی زبانی قدیمی‌اند!
