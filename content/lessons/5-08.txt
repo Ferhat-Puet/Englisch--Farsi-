@@ -1,8 +1,8 @@
 # Politics and society | سیاست و جامعه | 🗳️ | daily
 @words
 democracy | دموکراسی | In a *democracy*, people choose their leaders. | در دموکراسی، مردم رهبرانشان را انتخاب می‌کنند.
-vote | رأی دادن | Dara *votes* in every election. | دارا در هر انتخاباتی رأی می‌دهد.
-citizen | شهروند | Shirin became a *citizen* after five years. | شیرین بعد از پنج سال شهروند شد.
+speak out | علنی حرف زدن، صدای خود را بلند کردن | Dara *spoke out* against the new parking fees. | دارا علیه هزینه‌های جدید پارکینگ علنی حرف زد.
+take to the streets | به خیابان‌ها آمدن (برای اعتراض) | Thousands of workers *took to the streets* on Monday. | هزاران کارگر روز دوشنبه به خیابان‌ها آمدند.
 protest | اعتراض، تظاهرات | Hundreds of students joined the *protest*. | صدها دانشجو به اعتراض پیوستند.
 policy | سیاست، خط‌مشی | The store has a strict *policy* on returns. | فروشگاه برای پس گرفتن جنس سیاست سخت‌گیرانه‌ای دارد.
 corruption | فساد (اداری و مالی) | The film is about *corruption* in a big city. | فیلم درباره‌ی فساد در شهری بزرگ است.
@@ -13,7 +13,7 @@ majority | اکثریت | The *majority* of the guests chose the kebab. | اکث
 activist | فعال اجتماعی، کنشگر | A young *activist* spoke about clean water. | یک فعال جوان درباره‌ی آب پاک صحبت کرد.
 human rights | حقوق بشر | The lawyer has worked for *human rights* all her life. | آن وکیل تمام عمرش برای حقوق بشر کار کرده است.
 unemployment | بیکاری | *Unemployment* is high in small towns. | بیکاری در شهرهای کوچک زیاد است.
-immigrant | مهاجر | Many *immigrants* open their own restaurants. | خیلی از مهاجران رستوران خودشان را باز می‌کنند.
+refugee | پناهنده | The *refugee* family found a new home in our town. | خانواده‌ی پناهنده در شهر ما خانه‌ی تازه‌ای پیدا کرد.
 politician | سیاستمدار | The *politician* smiled but didn't answer the question. | سیاستمدار لبخند زد، اما به سؤال جواب نداد.
 parliament | مجلس، پارلمان | The new law has to go through *parliament*. | قانون جدید باید از مجلس بگذرد.
 society | جامعه | Teachers play an important role in *society*. | معلم‌ها نقش مهمی در جامعه دارند.
@@ -46,11 +46,11 @@ Farhad is said ___ a tunnel through the mountain. | to have cut | that he cut | 
 These gardens ___ thought to be very old. | are | is | do | فاعل جمع است و فعل مجهول are می‌خواهد.
 People ___ that the street is dangerous. | say | are said | says | جمله معلوم است و people جمع حساب می‌شود.
 @scene | The old newspaper | روزنامه‌ی قدیمی
-Olivia: Thanks for coming, everyone. Tonight every citizen of Rosewood Street has a voice. | ممنون که اومدین. امشب هر شهروندِ خیابون رزوود حق حرف زدن داره.
+Olivia: Thanks for coming, everyone. Tonight every resident of Rosewood Street has a voice. | ممنون که اومدین. امشب هر ساکنِ خیابون رزوود حق حرف زدن داره.
 Leo: Even me? | حتی من؟
-Olivia: You can speak, honey, but you can't vote. | تو می‌تونی حرف بزنی عزیزم، ولی نمی‌تونی رأی بدی.
+Olivia: You can speak out, honey, but you can't vote. | تو می‌تونی حرف بزنی عزیزم، ولی نمی‌تونی رأی بدی.
 Leo: Then this isn't a democracy! I want equality! | پس این دموکراسی نیست! من برابری می‌خوام!
-Olivia: Who wants to join a protest for the Aurora? Hands up. That's the majority! | کی می‌خواد توی اعتراض برای نجات آئورورا شرکت کنه؟ دست‌ها بالا. این شد اکثریت!
+Olivia: Who wants to join a protest for the Aurora? Hands up. That's the majority! | کی می‌خواد توی اعتراض برای نجات آرورا شرکت کنه؟ دست‌ها بالا. این شد اکثریت!
 Mrs. Finch: I... I'd rather not vote, dear. | من... ترجیح می‌دم رأی ندم عزیزم.
 Mina: Mrs. Finch? Are you all right? You're very pale. | خانم فینچ؟ حالتون خوبه؟ رنگتون خیلی پریده.
 Mrs. Finch: It's only the heat. Go on, please. | فقط از گرماست. ادامه بدین لطفاً.
@@ -60,7 +60,7 @@ Mina: Keep reading. It gets worse. | بقیه‌اش رو بخون. بدتر ه�
 Olivia: "She allegedly took all the money from the film with her." She was a thief? | «گویا تمام پول فیلم را هم با خود برده است.» دزد بوده؟
 Mrs. Finch: That is a lie! | این دروغه!
 Leo: Whoa. How do you know, Mrs. Finch? | وای. شما از کجا می‌دونین خانم فینچ؟
-Mrs. Finch: I only mean, people say many things. That isn't justice. Good night. | منظورم اینه که مردم خیلی چیزها می‌گن. این که عدالت نیست. شب به خیر.
+Mrs. Finch: I only mean, people say many things. A fair society needs proof. That isn't justice. Good night. | منظورم اینه که مردم خیلی چیزها می‌گن. جامعه‌ی عادل مدرک می‌خواد. این که عدالت نیست. شب به خیر.
 Mina: Did you see her hands, Olivia? She was shaking. | دست‌هاش رو دیدی اولیویا؟ داشت می‌لرزید.
 @questions
 What does the newspaper say about Eleanor? | She allegedly took the film's money. | She died in a car accident. | She became a politician.

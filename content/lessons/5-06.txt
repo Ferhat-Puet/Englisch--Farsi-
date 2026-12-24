@@ -5,17 +5,17 @@ track down | ردِ کسی یا چیزی را پیدا کردن | It took me wee
 archive | آرشیو، بایگانی | The newspaper keeps its old photos in an *archive*. | روزنامه عکس‌های قدیمی‌اش را در آرشیو نگه می‌دارد.
 analyze | تحلیل کردن، بررسی کردن | The police are still *analyzing* the phone calls. | پلیس هنوز دارد تماس‌های تلفنی را بررسی می‌کند.
 expose | برملا کردن، رسوا کردن | The reporter wants to *expose* the mayor's lies. | خبرنگار می‌خواهد دروغ‌های شهردار را برملا کند.
-identity | هویت | The singer kept her real *identity* secret. | آن خواننده هویت واقعی‌اش را مخفی نگه داشت.
+alias | نام مستعار | The spy traveled under an *alias*. | جاسوس با نام مستعار سفر می‌کرد.
 disguise | تغییر قیافه، لباس مبدل | The beard and glasses were just a *disguise*. | ریش و عینک فقط برای تغییر قیافه بود.
 examine | معاینه کردن، با دقت بررسی کردن | Shirin *examined* the old carpet under a bright light. | شیرین فرش قدیمی را زیر نور زیاد با دقت بررسی کرد.
-add up | با هم جور درآمدن، منطقی بودن | Something is wrong; his story doesn't *add up*. | یک جای کار می‌لنگد؛ داستانش با هم جور درنمی‌آید.
+leave no stone unturned | همه‌جا را زیر و رو کردن | The police *left no stone unturned* to find the boy. | پلیس برای پیدا کردن پسرک همه‌جا را زیر و رو کرد.
 hunch | حس ششم، حدس قوی | I have a *hunch* that he is lying. | حسم می‌گوید که دارد دروغ می‌گوید.
 dig into | عمیقاً کندوکاو کردن در | The reporter started to *dig into* the politician's past. | خبرنگار شروع کرد به کندوکاو در گذشته‌ی آن سیاستمدار.
 put two and two together | از روی نشانه‌ها فهمیدن | Sara saw the ring and *put two and two together*. | سارا انگشتر را دید و از روی نشانه‌ها قضیه را فهمید.
 missing piece | تکه‌ی گم‌شده، حلقه‌ی گم‌شده | This letter could be the *missing piece* of the puzzle. | این نامه می‌تواند تکه‌ی گم‌شده‌ی معما باشد.
 in plain sight | جلوی چشم همه | The key was hidden *in plain sight* on the kitchen table. | کلید جلوی چشم همه، روی میز آشپزخانه پنهان بود.
 trail | رد پا، مسیر | The dogs followed the *trail* to the river. | سگ‌ها رد پا را تا رودخانه دنبال کردند.
-confirm | تأیید کردن | Can you *confirm* that you were at home that night? | می‌توانی تأیید کنی که آن شب خانه بودی؟
+tip off | محرمانه خبر دادن به | Someone *tipped off* the police about the party. | یکی محرمانه خبر مهمانی را به پلیس داد.
 handwriting | دست‌خط | I recognized my grandfather's *handwriting* in the old book of Hafez. | دست‌خط پدربزرگم را در کتاب قدیمی حافظ شناختم.
 anonymous | ناشناس، بی‌نام | The police received an *anonymous* phone call. | پلیس یک تماس تلفنی ناشناس دریافت کرد.
 jump to conclusions | زود قضاوت کردن | Don't *jump to conclusions* before you hear his side. | پیش از اینکه حرف او را بشنوی، زود قضاوت نکن.
@@ -48,7 +48,7 @@ Leo: OK, Detective Mina. Let's examine the photo again. | خب، کارآگاه 
 Mina: I've put my sister on speaker. Sahar, can you hear us? | خواهرم رو گذاشتم روی بلندگو. سحر، صدامون رو می‌شنوی؟
 Sahar: Loud and clear. I've dug into the online archives, like you asked. | واضح و بلند. همون‌طور که خواستی، آرشیوهای اینترنتی رو زیرورو کردم.
 Mina: And? Did you find a trace of her? | خب؟ ردی ازش پیدا کردی؟
-Sahar: Nothing after the night of the premiere. The trail ends there. She must have changed her name. | بعد از شب اولین نمایش هیچی. ردش همون‌جا گم می‌شه. حتماً اسمش رو عوض کرده.
+Sahar: Nothing after the night of the premiere. The trail ends there. She must have changed her name and used an alias. | بعد از شب اولین نمایش هیچی. ردش همون‌جا گم می‌شه. حتماً اسمش رو عوض کرده و با نام مستعار زندگی کرده.
 Leo: Or she might have moved to another country! | یا شاید رفته یه کشور دیگه!
 Mina: Let's not jump to conclusions. Look at the window behind them. | زود نتیجه نگیریم. پنجره‌ی پشت سرشون رو ببین.
 Leo: Wait, that's your kitchen window! The photo was taken in this house! | صبر کن، این پنجره‌ی آشپزخونه‌ی توئه! عکس رو توی همین خونه گرفتن!

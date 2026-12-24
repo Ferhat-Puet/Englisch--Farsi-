@@ -1,0 +1,74 @@
+# Reported conversations | نقل حرف دیگران | 🗣️ | film
+@words
+mention | اشاره کردن، نام بردن | She never *mentioned* that she had a brother. | هیچ‌وقت اشاره نکرد که برادر دارد.
+claim | ادعا کردن | He *claims* he saw a lion in the park. | ادعا می‌کند که در پارک شیر دیده.
+admit | اعتراف کردن، پذیرفتن | I hate to *admit* it, but you were right. | دلم نمی‌خواهد اعتراف کنم، ولی حق با تو بود.
+deny | انکار کردن | The actor *denied* the story about his divorce. | بازیگر ماجرای طلاقش را انکار کرد.
+warn | هشدار دادن | I *warned* you about that dog! | درباره‌ی آن سگ به تو هشدار داده بودم!
+hint | با کنایه و غیرمستقیم گفتن | Shirin *hinted* that she wanted a gold ring. | شیرین غیرمستقیم رساند که انگشتر طلا می‌خواهد.
+blurt out | بی‌اختیار از دهن پراندن | Leo *blurted out* the secret in front of everyone. | لئو راز را جلوی همه از دهنش پراند.
+let slip | از دهن کسی پریدن، لو دادن | Dad *let slip* that they had planned a surprise party. | از دهن بابا پرید که مهمانی غافلگیرکننده ترتیب داده‌اند.
+refuse | امتناع کردن، قبول نکردن | He *refused* to tell us his name. | حاضر نشد اسمش را به ما بگوید.
+change the subject | موضوع را عوض کردن | When I asked about money, he *changed the subject*. | وقتی از پول پرسیدم، موضوع را عوض کرد.
+overhear | اتفاقی شنیدن | I *overheard* two women speaking Kurdish on the bus. | در اتوبوس اتفاقی شنیدم دو زن کردی حرف می‌زدند.
+remark | اظهارنظر، حرف | His *remark* about my cooking made everyone laugh. | حرفش درباره‌ی آشپزی‌ام همه را خنداند.
+swear | قسم خوردن | I *swear* I didn't eat the last cookie. | قسم می‌خورم بیسکویت آخر را من نخوردم.
+exaggerate | اغراق کردن | Don't *exaggerate*! The fish wasn't that big. | اغراق نکن! ماهی آن‌قدرها هم بزرگ نبود.
+badmouth | بدگویی کردن از | Don't *badmouth* your old boss in an interview. | در مصاحبه از رئیس قبلی‌ات بدگویی نکن.
+word for word | کلمه به کلمه | Tell me what she said, *word for word*. | کلمه به کلمه بگو او چه گفت.
+in private | خصوصی، در خلوت | Can I talk to you *in private*, please? | می‌شود لطفاً خصوصی با تو حرف بزنم؟
+between you and me | بین خودمان بماند | *Between you and me*, I don't like his new song. | بین خودمان بماند، آهنگ جدیدش را دوست ندارم.
+beg | التماس کردن | The children *begged* us to buy a dog. | بچه‌ها التماس کردند که سگ بخریم.
+inform | اطلاع دادن، مطلع کردن | Please *inform* us if you change your address. | اگر نشانی‌تان عوض شد لطفاً به ما اطلاع بدهید.
+@grammar | نقل قول غیرمستقیم: گفت که ...
+وقتی حرف کسی را بعداً تعریف می‌کنی، فعل معمولاً یک قدم به گذشته می‌رود:
+
+`"I am tired."` ← `She said she was tired.` گفت خسته است.
+`"I will call."` ← `He said he would call.` گفت زنگ می‌زند.
+`"I saw it."` ← `He said he had seen it.` گفت آن را دیده.
+
+فرق مهم با فارسی: ما می‌گوییم «گفت خسته است» و فعل حال می‌ماند. برای همین فارسی‌زبان‌ها می‌گویند `She said she is tired`. این شکل گاهی در حرف زدن شنیده می‌شود، ولی شکل اصلی در گزارشِ گذشته `was` است.
+
+`tell` شنونده می‌خواهد، `say` نه:
+`She told me the truth.` حقیقت را به من گفت.
+`She said it was late.` گفت دیر است. نگو `She said me`.
+
+سؤال هم ترتیب عادی می‌گیرد:
+`He asked where I lived.` پرسید کجا زندگی می‌کنم.
+@drill
+"I'm hungry." - Leo said he ___ hungry. | was | be | were | یک قدم به گذشته: am به was تبدیل می‌شود و he با was می‌آید.
+Olivia ___ me that the café was closed. | told | said | spoke | بعد از فعل شنونده (me) آمده، پس told درست است.
+He said he ___ call me the next day, but he never did. | would | will | is | will در نقل قولِ گذشته به would تبدیل می‌شود.
+"I lost my key." - Sara said she ___ her key. | had lost | has lose | was losing | گم شدن قبل از گفتن بوده: had lost.
+He asked me where I ___. | lived | did live | do live | سؤالِ نقل‌شده ترتیب جمله‌ی عادی دارد و did یا do نمی‌خواهد.
+She ___ that she came from Kermanshah. | said | told | asked me | بدون شنونده say می‌آید؛ tell حتماً شنونده می‌خواهد.
+Grace told me ___ late again. | not to be | don't be | to not being | دستور منفی در نقل قول: tell + کسی + not to + فعل ساده.
+They asked ___ I could swim. | if | that | what | سؤال بله/خیر در نقل قول با if می‌آید.
+@scene | What Sahar Heard | چیزی که سحر شنید
+Olivia: Mr. Bennett was here this morning. He was very friendly. | آقای بنت امروز صبح اینجا بود. خیلی خوش‌برخورد بود.
+Mina: What did he say? Tell me word for word. | چی گفت؟ کلمه به کلمه بگو.
+Olivia: He said my café was charming. Then he warned me about his offer. | گفت کافه‌ی من دلنشینه. بعد درباره‌ی پیشنهادش بهم هشدار داد.
+Mina: Warned you? | هشدار داد؟
+Olivia: He told me the next one would be much lower. | بهم گفت پیشنهاد بعدیش خیلی پایین‌تره.
+Mina: He never mentioned that to me! Did you say yes? | به من اصلاً اشاره‌ای نکرد! قبول کردی؟
+Olivia: I refused. I said I needed more time. | قبول نکردم. گفتم وقت بیشتری لازم دارم.
+Mina: People say he has bought the bakery. Did he admit it? | مردم می‌گن نونوایی رو خریده. خودش اعتراف کرد؟
+Olivia: No. I asked if it was true, and he changed the subject. | نه. پرسیدم راسته یا نه، موضوع رو عوض کرد.
+Sahar: Mina, can we talk in private? | مینا، می‌شه خصوصی حرف بزنیم؟
+Mina: You can speak in front of Olivia. | جلوی اولیویا می‌تونی حرف بزنی.
+Sahar: I overheard Jack on the phone. I swear I wasn't trying to listen. | اتفاقی حرف‌های جک رو پای تلفن شنیدم. قسم می‌خورم قصد گوش دادن نداشتم.
+Mina: Grandma always said that walls have mice, and mice have ears. | مادربزرگ همیشه می‌گفت دیوار موش داره، موش هم گوش داره.
+Sahar: He said, "Mina must never find out." | گفت «مینا هیچ‌وقت نباید بفهمه».
+Olivia: Our Jack? You must be exaggerating. | جکِ خودمون؟ حتماً داری اغراق می‌کنی.
+Sahar: No. He begged someone not to talk about the photo. | نه. به یکی التماس کرد که درباره‌ی اون عکس حرفی نزنه.
+Mina: What photo? | کدوم عکس؟
+@questions
+What did Mr. Bennett tell Olivia about his next offer? | It would be lower. | It would be higher. | It would come from Grace.
+How did he react to the question about the bakery? | He changed the subject. | He admitted everything. | He started to shout.
+What did Sahar overhear? | Jack was asking someone not to talk about a photo. | Jack was selling his projectors. | Jack was talking to Grace about work.
+@culture | The Lie That Killed Farhad | دروغی که فرهاد را کشت
+Farhad worked on the mountain day and night, and he was winning. | فرهاد شب و روز روی کوه کار می‌کرد و داشت موفق می‌شد.
+King Khosrow was afraid of losing Shirin, so he sent a messenger with a lie. | خسرو می‌ترسید شیرین را از دست بدهد، پس قاصدی را با یک دروغ فرستاد.
+The man told Farhad that Shirin had died. | مرد به فرهاد گفت شیرین مرده است.
+Farhad believed him, and his heart broke. He fell from the mountain. | فرهاد باور کرد و دلش شکست. از کوه فروافتاد.
+When I hear bad news now, I always ask who said it. | حالا هر وقت خبر بدی می‌شنوم، همیشه می‌پرسم چه کسی گفته.

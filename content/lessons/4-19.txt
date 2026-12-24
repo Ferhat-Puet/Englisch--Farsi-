@@ -1,0 +1,74 @@
+# Phrasal verbs for work and life | فعل‌های چندبخشی کار و زندگی | 🔧 | film
+@words
+fed up with | کلافه از، به ستوه آمده از | I'm *fed up with* this cold weather. | از این هوای سرد کلافه شده‌ام.
+come up with | ایده یا راه‌حلی پیدا کردن | Who *came up with* this crazy idea? | این فکر عجیب به سر چه کسی زد؟
+put up with | تحمل کردن، ساختن با | I can't *put up with* this noise any longer. | دیگر نمی‌توانم این سروصدا را تحمل کنم.
+keep up with | پابه‌پای کسی رفتن، عقب نماندن | Slow down! I can't *keep up with* you. | یواش‌تر! نمی‌توانم پابه‌پایت بیایم.
+catch up with | رسیدن به کسی، گپ زدن بعد از مدت‌ها | You go first, and I'll *catch up with* you later. | تو اول برو، بعداً خودم را به تو می‌رسانم.
+end up with | آخرش نصیب کسی شدن | I wanted one carpet and *ended up with* three! | یک فرش می‌خواستم و آخرش سه تا نصیبم شد!
+come down with | مریض شدن، مریضی گرفتن | Leo *came down with* the flu before his exam. | لئو قبل از امتحانش آنفلوآنزا گرفت.
+get rid of | از شر چیزی خلاص شدن، دور انداختن | It's time to *get rid of* these old shoes. | وقتش است از شر این کفش‌های کهنه خلاص شویم.
+look up to | احترام گذاشتن به، الگو دانستن | She has always *looked up to* her older sister. | همیشه خواهر بزرگ‌ترش را الگوی خودش دانسته.
+look down on | از بالا نگاه کردن به، تحقیر کردن | He *looks down on* people without a degree. | به آدم‌های بدون مدرک از بالا نگاه می‌کند.
+get around to | بالاخره وقت کاری را پیدا کردن | I never *got around to* painting the kitchen. | هیچ‌وقت فرصت نشد آشپزخانه را رنگ کنم.
+get away with | قسر در رفتن | He lied to everyone and *got away with* it. | به همه دروغ گفت و قسر در رفت.
+go through with | کار سختی را تا آخر انجام دادن، عملی کردن | She was nervous, but she *went through with* the operation. | اضطراب داشت، ولی عمل جراحی را انجام داد.
+live up to | در حد انتظار بودن | The hotel didn't *live up to* our expectations. | هتل در حد انتظارمان نبود.
+walk out on | ناگهان ترک کردن و رفتن | He *walked out on* his band in the middle of the tour. | وسط تور گروهش را ول کرد و رفت.
+get back to | بعداً جواب دادن به | Let me check, and I'll *get back to* you tomorrow. | بگذارید بررسی کنم، فردا خبرش را به شما می‌دهم.
+get out of | از زیر کاری در رفتن | Dara always tries to *get out of* washing the dishes. | دارا همیشه سعی می‌کند از زیر ظرف شستن در برود.
+watch out for | مراقب چیزی بودن | *Watch out for* ice on the mountain road tonight. | امشب در جاده‌ی کوهستان مراقب یخ‌زدگی باش.
+get down to | جدی سراغ کاری رفتن | We drank our tea and *got down to* business. | چایمان را خوردیم و رفتیم سر اصل کار.
+go along with | موافقت کردن با، همراهی کردن | I didn't like the plan, but I *went along with* it. | از نقشه خوشم نیامد، ولی همراهی کردم.
+@grammar | فعل‌های سه‌بخشی
+این فعل‌ها سه تکه دارند: فعل + دو کلمه‌ی کوچک. معنی‌شان را باید یکجا یاد بگیری، نه تکه‌تکه:
+
+`put up with` تحمل کردن: `I put up with it.` تحملش می‌کنم.
+`run out of` تمام کردن: `We ran out of time.` وقتمان تمام شد.
+`come up with` پیدا کردن ایده: `She came up with a plan.` نقشه‌ای به فکرش رسید.
+
+سه قانون ساده:
+۱. جدا نمی‌شوند. مفعول همیشه آخر می‌آید: `get rid of it`، نه `get rid it of`.
+۲. فقط تکه‌ی اول صرف می‌شود: `ran out of`، `running out of`.
+۳. اگر بعدشان فعل بیاید، `-ing` می‌گیرد.
+
+مهم‌ترین نمونه در ایمیل کاری: `I look forward to hearing from you.` منتظر خبرتان هستم.
+اشتباه رایج: `look forward to hear`. این `to` نشانه‌ی مصدر نیست، حرف اضافه است؛ برای همین `-ing` می‌خواهد.
+@drill
+I look forward to ___ you next week. | seeing | see | saw | to در look forward to حرف اضافه است، پس فعل ing می‌گیرد.
+We have run out ___ saffron. | of | from | with | فعل کامل run out of است.
+How do you put up ___ your noisy neighbors? | with | for | of | تحمل کردن: put up with.
+She came up ___ a brilliant idea. | with | to | for | ایده پیدا کردن: come up with.
+These boxes are in the way. Let's get rid ___. | of them | them of | them off | مفعول همیشه بعد از of می‌آید: get rid of them.
+Leo really ___ up to his teacher. | looks | look | looking | فقط تکه‌ی اول صرف می‌شود و Leo سوم‌شخص مفرد است: looks.
+Slow down, I can't keep ___ you! | up with | with up | up of | ترتیب تکه‌ها ثابت است: keep up with.
+He tried to get out of ___ the dishes. | washing | wash | washed | بعد از get out of فعل ing‌دار می‌آید: washing.
+@scene | Two More Days | دو روز دیگر
+Sahar: Only two more days. I'm not looking forward to the airport. | فقط دو روز دیگه مونده. اصلاً مشتاق فرودگاه نیستم.
+Mina: Don't go. I can't keep up with everything alone. | نرو. تنهایی از پس این همه کار برنمیام.
+Sahar: You can. I've always looked up to you, you know. | برمیای. می‌دونی، من همیشه تو رو الگوی خودم می‌دونستم.
+Mina: Is that why you really came? | واقعاً برای همین اومدی؟
+Sahar: Dad sent me. He wanted to know if you were happy here. | بابا منو فرستاد. می‌خواست بدونه اینجا خوشحالی یا نه.
+Mina: Dad did? Now you'll make me cry. | بابا؟ الان گریه‌م می‌ندازی.
+Sahar: No crying. Let's get down to business. What did Grace say about Leo's page? | گریه نداریم. بریم سر اصل کار. گریس درباره‌ی صفحه‌ی لئو چی گفت؟
+Mina: She's fed up with surprises, but she defended me. | از غافلگیری کلافه شده، ولی ازم دفاع کرد.
+Sahar: And Mr. Bennett? | آقای بنت چی؟
+Mina: I told him the truth. He wasn't even angry. He'll get back to us soon. | راستش رو بهش گفتم. حتی عصبانی هم نشد. به‌زودی بهمون خبر می‌ده.
+Sahar: That's strange. Watch out for him. And what about Jack? | عجیبه. مراقبش باش. جک چی؟
+Mina: He tries to get out of every conversation with me. | سعی می‌کنه از زیر هر گفت‌وگویی با من در بره.
+Sahar: Don't let him get away with it. Friends owe you the truth. | نذار قسر در بره. دوست‌ها حقیقت رو بهت بدهکارن.
+Mina: Maybe he has a good reason. | شاید دلیل خوبی داره.
+Sahar: Farhad cut a mountain for love. Jack can say one sentence! | فرهاد از عشق کوه رو کند. جک یه جمله رو که می‌تونه بگه!
+Mina: You're right. Tomorrow, at your party, I'll ask him. | حق با توئه. فردا توی مهمونیت ازش می‌پرسم.
+Sahar: Will you go through with it? | واقعاً این کار رو می‌کنی؟
+Mina: I will. Look, there's a note under the door: "I'll be there. Jack." | می‌کنم. ببین، یه یادداشت زیر دره: «می‌آم. جک.»
+@questions
+How does Grace feel about the page? | She is fed up with surprises. | She thinks it is funny. | She doesn't know about it.
+What is strange about Mr. Bennett? | He wasn't angry. | He never called again. | He gave Mina a key.
+What does Mina plan to do at the party? | Ask Jack for the truth | Say goodbye to Grace | Sell the Aurora
+@culture | Digging a Mountain | کوه کندن
+In Persian, after very hard work, you can say, "It was like digging a mountain!" | در فارسی بعد از یک کار خیلی سخت می‌گوییم: «انگار کوه کندم!»
+Every time I hear it, I think of Farhad on Bisotun. | هر بار که این را می‌شنوم، یاد فرهاد در بیستون می‌افتم.
+There is a huge flat wall in that mountain, and people call it Farhad Tarash. | در آن کوه دیواره‌ی صاف و عظیمی هست که مردم به آن فرهادتراش می‌گویند.
+It means "carved by Farhad." | یعنی «تراشیده‌ی فرهاد».
+Nobody has to believe the legend, but when you stand there, you want to. | لازم نیست کسی افسانه را باور کند، ولی آنجا که می‌ایستی دلت می‌خواهد باور کنی.

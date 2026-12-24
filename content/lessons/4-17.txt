@@ -1,0 +1,72 @@
+# Phone and video calls | تماس تلفنی و تصویری | 🎧 | work
+@words
+mute | بی‌صدا کردن | Please *mute* your phone during the film. | لطفاً موقع فیلم گوشی‌تان را بی‌صدا کنید.
+bad line | خط خراب، کیفیت بد تماس | It's a *bad line*, so I'll call you again. | خط خراب است، دوباره زنگ می‌زنم.
+microphone | میکروفون | Your *microphone* is off, so we can't hear you. | میکروفونت خاموش است و صدایت را نمی‌شنویم.
+share your screen | صفحه‌ی خود را به اشتراک گذاشتن | Could you *share your screen* and show us the plan? | می‌شود صفحه‌ات را به اشتراک بگذاری و نقشه را نشانمان بدهی؟
+freeze | از حرکت ایستادن، هنگ کردن، یخ زدن | My computer always *freezes* when I'm in a hurry. | کامپیوترم همیشه وقتی عجله دارم هنگ می‌کند.
+echo | پژواک، اکو | We could hear the *echo* of our voices in the cave. | پژواک صدایمان را در غار می‌شنیدیم.
+background noise | سروصدای پس‌زمینه | There's too much *background noise* in this café. | این کافه سروصدای پس‌زمینه‌ی زیادی دارد.
+cut out | قطع و وصل شدن صدا | Your voice keeps *cutting out* on this phone. | صدایت با این گوشی مدام قطع و وصل می‌شود.
+headset | هدست | I wear a *headset* when I talk to clients. | وقتی با مشتری‌ها حرف می‌زنم هدست می‌گذارم.
+voicemail | پیام‌گیر، پیام صوتی | My mother leaves me a long *voicemail* every Friday. | مادرم هر جمعه یک پیام صوتی طولانی برایم می‌گذارد.
+clarify | روشن کردن، شفاف توضیح دادن | Could you *clarify* the second point, please? | می‌شود لطفاً نکته‌ی دوم را روشن‌تر توضیح بدهید؟
+conference call | تماس گروهی | We have a *conference call* with Tehran at eight. | ساعت هشت با تهران تماس گروهی داریم.
+loud and clear | کاملاً واضح و رسا | I can hear you *loud and clear* now. | حالا صدایت را کاملاً واضح می‌شنوم.
+get cut off | قطع شدن وسط تماس | We *got cut off* in the middle of our call. | وسط تماسمان تلفن قطع شد.
+go ahead | بفرمایید، ادامه بدهید | *Go ahead*, I'm listening. | بفرمایید، گوش می‌دهم.
+reschedule | زمان قرار را عوض کردن | I'm sick, so we have to *reschedule* our meeting. | مریضم، پس باید زمان جلسه‌مان را عوض کنیم.
+participant | شرکت‌کننده | Each *participant* gets a name card. | هر شرکت‌کننده یک کارت اسم می‌گیرد.
+catch | متوجه شدن، شنیدن حرف | Sorry, I didn't *catch* your last name. | ببخشید، نام خانوادگی‌تان را متوجه نشدم.
+speak up | بلندتر حرف زدن | Could you *speak up*? My grandmother can't hear you. | می‌شود بلندتر حرف بزنی؟ مادربزرگم صدایت را نمی‌شنود.
+time zone | منطقه‌ی زمانی | Iran is in a different *time zone*, so I call at night. | ایران در منطقه‌ی زمانی دیگری است، برای همین شب‌ها زنگ می‌زنم.
+@grammar | مطمئن شدن: Did you say…؟
+در تماس کاری اگر چیزی را نشنیدی، وانمود نکن که فهمیدی. این جمله‌ها حرفه‌ای‌اند:
+
+`Did you say fifteen or fifty?` گفتید پانزده یا پنجاه؟
+`Do you mean this Friday?` منظورتان همین جمعه است؟
+`So you're saying we should wait?` یعنی می‌گویید صبر کنیم؟
+`Sorry, what was the name again?` ببخشید، اسم چه بود؟
+
+بعد از `Did you` فعل ساده می‌آید: `Did you say`، نه `Did you said`. چون `did` خودش گذشته است.
+
+یک فرق با فارسی: «منظورتان چیست؟» می‌شود `What do you mean?` و نه `What is your mean?` چون `mean` اینجا فعل است، نه اسم.
+
+عددهای `-teen` و `-ty` خیلی شبیه‌اند. در `fifTEEN` فشار روی آخر است و در `FIFty` روی اول. در تلفن رقم‌ها را جدا بگو:
+`One five or five zero?` یک پنج یا پنج صفر؟
+@drill
+Sorry, did you ___ Tuesday or Thursday? | say | said | saying | بعد از did فعل ساده می‌آید: say.
+What ___ you mean by "soon"? | do | are | have | mean فعل است و سؤالش با do ساخته می‌شود.
+So you're ___ that the price is too high? | saying | say | said | بعد از you're شکل ing می‌آید: So you're saying…؟
+Sorry, what ___ your name again? | was | did | does | عبارت طبیعی برای پرسیدن دوباره: What was your name again?
+I didn't ___ that. Could you repeat it? | catch | caught | catching | بعد از didn't فعل ساده می‌آید؛ یعنی متوجه نشدم.
+Could you ___ a little more slowly, please? | speak | to speak | spoke | بعد از could فعل ساده و بدون to می‌آید.
+___ you mean this week or next week? | Do | Are | Is | mean فعل اصلی است و سؤال با Do می‌آید.
+Did you ___ my message about the Nowruz party? | get | got | getting | بعد از did فعل ساده می‌آید: get.
+@scene | Fifteen or Fifty? | پانزده یا پنجاه؟
+Grace: Good morning, Mr. Bennett. Can you hear us? | صبح بخیر، آقای بنت. صدامون رو دارین؟
+Mr. Bennett: Loud and clear. But there is an echo. Mina, please mute your microphone. | کاملاً واضح. ولی صدا اکو داره. مینا، لطفاً میکروفونت رو ببند.
+Grace: Mina will share her screen now. One moment. | مینا الان صفحه‌ش رو به اشتراک می‌ذاره. یه لحظه.
+Mina: Can everybody see the new design? | همه طرح جدید رو می‌بینین؟
+Mr. Bennett: I see it. I like the garden. Did you say it's Persian? | می‌بینمش. از باغش خوشم میاد. گفتین ایرانیه؟
+Mina: Yes, with water in the middle. Like home. | بله، با آب در وسطش. مثل خونه.
+Mr. Bennett: Good. But I need fif... parking spaces. | خوبه. ولی من پونز... تا جای پارک لازم دارم.
+Mina: Sorry, your voice cut out. Did you say fifteen or fifty? | ببخشید، صداتون قطع شد. گفتین پونزده یا پنجاه؟
+Mr. Bennett: Fifty! Five zero! | پنجاه! پنج صفر!
+Grace: There isn't enough room for fifty cars, Mr. Bennett. | برای پنجاه تا ماشین جا نیست، آقای بنت.
+Mr. Bennett: There is, if the cinema goes. | هست، اگه سینما نباشه.
+Mina: So you're saying the Aurora has to go? | یعنی می‌گین آرورا باید از بین بره؟
+Mr. Bennett: Let me clarify. I'm saying it's a possibility. And there's something else. | بذارین روشن بگم. می‌گم این یه احتماله. یه چیز دیگه هم هست.
+Grace: Go ahead. | بفرمایید.
+Mr. Bennett: I found a page about an actress, Eleanor Voss. Thousands of people follow it... | یه صفحه درباره‌ی یه بازیگر پیدا کردم، النور واس. هزاران نفر دنبالش می‌کنن...
+Grace: Mr. Bennett? I think he froze. | آقای بنت؟ فکر کنم تصویرش هنگ کرد.
+Mr. Bennett: ...and they all want to save my cinema. Mina, did you know about this? | ...و همه‌شون می‌خوان سینمای منو نجات بدن. مینا، تو از این خبر داشتی؟
+@questions
+What does Mr. Bennett like about the new design? | The garden | The echo | The old cinema
+How many parking spaces does he want? | Fifty | Fifteen | Five
+What did Mr. Bennett find? | A page about Eleanor Voss | The last reel of the film | A garden in Kermanshah
+@culture | The Song of the Reed | آوای نی
+Sometimes a voice from far away says more than its words. | گاهی صدایی از راه دور بیشتر از کلمه‌هایش حرف می‌زند.
+Rumi begins his great book, the Masnavi, with the voice of a reed flute. | مولانا کتاب بزرگش، مثنوی، را با صدای نی شروع می‌کند.
+The flute was cut from its home among the reeds, and now it sings about that. | نی را از نیستان، خانه‌اش، بریده‌اند و حالا از همان می‌خواند.
+When I call my mother in Kermanshah, I understand that flute. | وقتی به مادرم در کرمانشاه زنگ می‌زنم، حال آن نی را می‌فهمم.

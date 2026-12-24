@@ -1,7 +1,7 @@
 # Time | زمان | ⏳ | daily
 @words
 era | دوران، عصر | These photos are from another *era*. | این عکس‌ها مال دوران دیگری است.
-meanwhile | در همین حین | I'll make the tea. *Meanwhile*, you can cut the cake. | من چای درست می‌کنم. در همین حین تو می‌توانی کیک را ببری.
+in the nick of time | درست سر بزنگاه | The ambulance arrived *in the nick of time*. | آمبولانس درست سر بزنگاه رسید.
 for the time being | فعلاً، عجالتاً | You can sleep in my room *for the time being*. | فعلاً می‌توانی در اتاق من بخوابی.
 timeless | ماندگار، همیشه تازه | The songs my mother sings are *timeless*. | ترانه‌هایی که مادرم می‌خواند همیشه تازه‌اند.
 countdown | شمارش معکوس | The *countdown* to Nowruz has started. | شمارش معکوس تا نوروز شروع شده است.

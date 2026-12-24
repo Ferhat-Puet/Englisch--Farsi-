@@ -1,0 +1,70 @@
+# Travel troubles | دردسرهای سفر | 🚉 | daily
+@words
+board | سوار شدن (هواپیما، قطار) | We *board* the plane in ten minutes. | ده دقیقه‌ی دیگر سوار هواپیما می‌شویم.
+departure | حرکت، عزیمت | Please be at the gate thirty minutes before *departure*. | لطفاً سی دقیقه قبل از حرکت دم گیت باشید.
+arrival | رسیدن، ورود | On *arrival*, you will get a key and a map. | هنگام ورود یک کلید و یک نقشه می‌گیرید.
+platform | سکوی قطار | The train to Boston leaves from *platform* nine. | قطار بوستون از سکوی نُه حرکت می‌کند.
+passenger | مسافر | All *passengers* must stay in their seats. | همه‌ی مسافران باید سر جایشان بمانند.
+itinerary | برنامه‌ی سفر | Bisotun is the first stop on our *itinerary*. | بیستون اولین مقصد در برنامه‌ی سفر ماست.
+stranded | گیرافتاده، در راه مانده | We were *stranded* at the airport all night. | تمام شب در فرودگاه گیر افتاده بودیم.
+detour | راه انحرافی، مسیر جایگزین | The road was closed, so we took a *detour*. | جاده بسته بود، پس از مسیر انحرافی رفتیم.
+layover | توقف بین دو پرواز | I have a four-hour *layover* in Istanbul. | در استانبول چهار ساعت توقف دارم.
+window seat | صندلی کنار پنجره | Can I have a *window seat*? I want to see the mountains. | می‌شود صندلی کنار پنجره بدهید؟ می‌خواهم کوه‌ها را ببینم.
+destination | مقصد | We reached our *destination* just before dark. | درست قبل از تاریکی به مقصدمان رسیدیم.
+carry-on | چمدان دستی، ساک کابین | My *carry-on* is full of nan-berenji for my friends. | ساک دستی‌ام پر از نان‌برنجی برای دوستانم است.
+aisle | راهروی بین صندلی‌ها | Your bag is in the *aisle*, and nobody can walk past. | کیفت توی راهروست و هیچ‌کس نمی‌تواند رد شود.
+jet lag | پرواززدگی، به هم خوردن خواب بعد از پرواز | I woke up at three because of *jet lag*. | به خاطر پرواززدگی ساعت سه بیدار شدم.
+flat tire | لاستیک پنچر | We got a *flat tire* on the road to Hamedan. | در راه همدان پنچر شدیم.
+lost and found | بخش اشیای گمشده | Ask at the *lost and found*; your umbrella may be there. | از بخش اشیای گمشده بپرس؛ شاید چترت آنجا باشد.
+border | مرز | They checked our passports at the *border*. | لب مرز گذرنامه‌هایمان را بررسی کردند.
+overbooked | بیش از ظرفیت فروخته‌شده | The flight was *overbooked*, so they offered us money to wait. | پرواز را بیش از ظرفیت فروخته بودند، پس پیشنهاد پول دادند که صبر کنیم.
+conductor | مأمور قطار، بلیت‌بازرس | The *conductor* asked to see our tickets. | مأمور قطار خواست بلیت‌هایمان را ببیند.
+get lost | گم شدن، راه را گم کردن | We *got lost* because the map was old. | راه را گم کردیم چون نقشه قدیمی بود.
+@grammar | سؤال غیرمستقیم و مؤدبانه
+وقتی از غریبه چیزی می‌پرسی، سؤال را با یک عبارت نرم شروع کن:
+`Do you know…?` / `Could you tell me…?` / `I wonder…`
+
+بعد از این عبارت، ترتیب جمله عادی می‌شود، یعنی اول فاعل، بعد فعل:
+`Where is the station?` ← `Do you know where the station is?` می‌دانید ایستگاه کجاست؟
+`When does it leave?` ← `Could you tell me when it leaves?` می‌شود بگویید کی حرکت می‌کند؟
+`Is it late?` ← `I wonder if it's late.` نمی‌دانم دیر کرده یا نه.
+
+پس `do / does / did` حذف می‌شود و برای سؤال بله/خیر `if` می‌آید.
+
+فارسی‌زبان‌ها اینجا در ترتیب کلمه‌ها اشتباه می‌کنند: `Do you know where is the station?` خیلی رایج است، ولی درست نیست. فعل باید آخر برود. اتفاقاً در فارسی هم می‌گوییم «می‌دانید ایستگاه کجا است؟» و فعل آخر می‌آید!
+@drill
+Could you tell me where ___? | the bathroom is | is the bathroom | does the bathroom | در سؤال غیرمستقیم اول فاعل می‌آید، بعد فعل.
+Do you know what time the train ___? | leaves | does leave it | leave | does حذف می‌شود و s به فعل برمی‌گردد: leaves.
+I wonder ___ the flight is late. | if | that | does | برای سؤال بله/خیر در شکل غیرمستقیم if می‌آید.
+Can you tell me how much ___? | this carpet costs | does this carpet cost | costs this carpet | ترتیب عادی جمله: this carpet costs، بدون does.
+Do you know who ___? | that man is | is that man | does that man | بعد از Do you know ترتیب جمله عادی است.
+I'd like to know when ___. | they arrived | did they arrive | arrived they | did حذف می‌شود و فعل به گذشته می‌رود: they arrived.
+Could you tell me ___ I can buy a ticket? | where | that | does | جای خریدن بلیت را می‌پرسیم، پس where.
+Excuse me, ___ how I get to the station? | do you know | you do know what | are you know | شروع مؤدبانه‌ی سؤال غیرمستقیم: Do you know…؟
+@scene | The Train to Millbrook | قطار میلبروک
+Narrator: Mina and Sahar want to meet Rose, who sold tickets at the Aurora thirty years ago. | مینا و سحر می‌خواهند رز را ببینند که سی سال پیش در آرورا بلیت می‌فروخت.
+Mina: Excuse me, could you tell me when the train to Millbrook leaves? | ببخشید، می‌شه بگین قطار میلبروک کی حرکت می‌کنه؟
+Conductor: Not soon, ma'am. A tree fell on the line, and all passengers have to wait. | به این زودی نه، خانم. یه درخت افتاده روی ریل و همه‌ی مسافرها باید صبر کنن.
+Sahar: Do you know how long it will take? | می‌دونین چقدر طول می‌کشه؟
+Conductor: Two hours, maybe three. You could take the bus from platform one. | دو ساعت، شاید هم سه ساعت. می‌تونین از سکوی یک اتوبوس سوار شین.
+Sahar: Rostam's seven labors were easier than this. We're stranded! | هفت‌خان رستم از این راحت‌تر بود. اینجا گیر افتادیم!
+Narrator: One detour and one flat tire later, they reach their destination. | یک مسیر انحرافی و یک پنچری بعد، به مقصدشان می‌رسند.
+Rose: You poor things! Did you get lost? | طفلکی‌ها! راه رو گم کردین؟
+Mina: Almost! Rose, we wonder if you remember Eleanor Voss. | تقریباً! رز، می‌خواستیم بدونیم النور واس رو یادتون هست یا نه.
+Rose: Remember her? I sold the tickets on her last night. | یادمه؟ من شب آخرش بلیت می‌فروختم.
+Sahar: Do you know where she went? | می‌دونین کجا رفت؟
+Rose: No. But the projectionist knew. He was her dearest friend. | نه. ولی آپاراتچی می‌دونست. عزیزترین دوستش بود.
+Mina: "My dear friend." The letter was for him! Could you tell us what his name was? | «دوست عزیزم.» نامه برای اون بوده! می‌شه بگین اسمش چی بود؟
+Rose: Oh, my memory! Eleanor always called him "Farhad," because he could build anything. | وای از این حافظه! النور همیشه بهش می‌گفت «فرهاد»، چون هر چیزی رو می‌تونست بسازه.
+Sahar: Farhad! And did he have a family? | فرهاد! خونواده هم داشت؟
+Rose: A little son. That boy came every Saturday, and he loved the projector. | یه پسر کوچولو. هر شنبه می‌اومد و عاشق پروژکتور بود.
+@questions
+Why is there no train? | A tree fell on the line. | The conductor is ill. | It is snowing.
+What was Rose's job at the Aurora? | She sold tickets. | She was an actress. | She repaired the lamps.
+Why did Eleanor call the projectionist "Farhad"? | He could build anything. | He came from Iran. | He loved mountains.
+@culture | Rostam's Seven Labors | هفت‌خان رستم
+When a trip goes wrong, an Iranian may say, "It was like Rostam's seven labors!" | وقتی سفری پردردسر می‌شود، ایرانی‌ها شاید بگویند: «انگار از هفت‌خان رستم گذشتیم!»
+In the Shahnameh, Rostam rides out alone to save his king. | در شاهنامه، رستم تنها راه می‌افتد تا پادشاهش را نجات بدهد.
+On the way he meets a dragon, a witch and demons. | سر راه با اژدها، زن جادوگر و دیوها روبه‌رو می‌شود.
+His best friend on the road is his horse, Rakhsh, who kills a lion while Rostam is asleep. | بهترین همراهش در راه اسبش رخش است که وقتی رستم خواب است شیری را می‌کشد.
+Now compare that with a late train! | حالا آن را با یک قطار دیرکرده مقایسه کن!

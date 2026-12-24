@@ -50,9 +50,11 @@ They didn't ___ us to take photos in the museum. | allow | let | make | چون t
 The loud noise made the baby ___ up. | wake | woke | to wake | زمان گذشته روی made است و فعل دوم ساده می‌ماند.
 Can you help me ___ the carpet? | carry | carrying | carried | help + شخص + فعل ساده.
 We were made ___ outside for an hour. | to wait | wait | waiting | وقتی make مجهول می‌شود، to برمی‌گردد.
-@scene | After thirty years | بعد از سی سال
+@scene | Through the front door | از درِ اصلی
 Mina: Eleanor? Look, you're trembling. Let me get you a chair. | النور؟ ببینین، دارین می‌لرزین. بذارین یه صندلی براتون بیارم.
 Mrs. Finch: I've had nightmares about this door for thirty years. | سی ساله که کابوس این در رو می‌بینم.
+Mina: But you've been inside. The warm tea that night was yours, wasn't it? | ولی شما که رفتین تو. اون چای گرمِ اون شب مال شما بود، نه؟
+Mrs. Finch: Alone, in the dark, through the back door. Never like this, with the lights on. | تنها، توی تاریکی، از درِ پشتی. هیچ‌وقت این‌جوری نه، با چراغ‌های روشن.
 Jack: Nobody's forcing you to go in. | هیچ‌کس مجبورتون نکرده برین تو.
 Mrs. Finch: You have your father's voice, Jack. It makes me feel young. | صدای پدرت رو داری جک. باعث می‌شه حس کنم جوونم.
 Leo: Are you scared, Mrs. Finch? | می‌ترسین خانم فینچ؟

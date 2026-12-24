@@ -3,10 +3,10 @@
 clause | بند، ماده (قرارداد) | Read the last *clause* very carefully. | بند آخر را خیلی با دقت بخوان.
 negotiable | قابل مذاکره | The price is *negotiable*, but the date isn't. | قیمت قابل مذاکره است، اما تاریخ نه.
 binding | الزام‌آور | Once you sign, the contract is *binding*. | همین که امضا کنی، قرارداد الزام‌آور است.
-valid | معتبر | My passport is *valid* for two more years. | پاسپورتم دو سال دیگر اعتبار دارد.
+void | باطل، بی‌اعتبار | Without a date, the contract is *void*. | قرارداد بدون تاریخ باطل است.
 expire | منقضی شدن، تمام شدن مهلت | Sara's visa *expires* at the end of June. | ویزای سارا آخر ژوئن منقضی می‌شود.
 extension | تمدید مهلت | We asked the client for a one-week *extension*. | از مشتری یک هفته تمدید مهلت خواستیم.
-penalty | جریمه | There's a *penalty* for late payment. | پرداخت دیرهنگام جریمه دارد.
+loophole | راه فرار قانونی | His lawyer found a *loophole* in the contract. | وکیلش یک راه فرار در قرارداد پیدا کرد.
 draft | پیش‌نویس | This is only a first *draft* of the letter. | این فقط اولین پیش‌نویس نامه است.
 amend | اصلاح کردن (متن قرارداد، قانون) | The lawyers *amended* the contract twice. | وکیل‌ها قرارداد را دو بار اصلاح کردند.
 obligation | تعهد، وظیفه | You are under no *obligation* to buy anything. | هیچ تعهدی به خریدن چیزی ندارید.
@@ -52,7 +52,7 @@ Mina: I won't sign anything unless I've read every page. | من چیزی رو ا
 Mr. Bennett: It's standard. Nobody reads the terms and conditions. | معمولیه. هیچ‌کس شرایط و ضوابط رو نمی‌خونه.
 Mina: My grandmother always said: better a fight at the beginning than peace at the end. | مادربزرگم همیشه می‌گفت: جنگ اول به از صلح آخر.
 Mr. Bennett: Wise woman. All right, what do you want? | زن عاقلی بوده. خب، چی می‌خوای؟
-Mina: You don't touch the Aurora as long as I'm working on my plan. | تا وقتی دارم روی طرحم کار می‌کنم، به آئورورا دست نمی‌زنین.
+Mina: You don't touch the Aurora as long as I'm working on my plan. | تا وقتی دارم روی طرحم کار می‌کنم، به آرورا دست نمی‌زنین.
 Mr. Bennett: And in return? | در عوضش؟
 Mina: I'll lead the design for you, provided that you look at my numbers with an open mind. | طراحی رو براتون هدایت می‌کنم، به شرطی که عددهام رو با ذهن باز ببینین.
 Mr. Bennett: You'll have three weeks. After that, your extension expires. | سه هفته وقت داری. بعدش مهلتت تموم می‌شه.

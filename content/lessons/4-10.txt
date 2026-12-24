@@ -1,0 +1,73 @@
+# Memory lane | کوچه‌ی خاطره‌ها | 📷 | review
+@words
+recall | به یاد آوردن | I can't *recall* the name of that hotel. | اسم آن هتل را به یاد نمی‌آورم.
+elderly | سالمند، مسن | An *elderly* man gave me his seat on the bus. | مرد مسنی در اتوبوس جایش را به من داد.
+heirloom | یادگار خانوادگی | This silver teapot is a family *heirloom*. | این قوری نقره یادگار خانوادگی ماست.
+nostalgic | نوستالژیک، دلتنگ گذشته | Old cartoons make me feel *nostalgic*. | کارتون‌های قدیمی مرا دلتنگ گذشته می‌کنند.
+album | آلبوم | There's a photo of Nowruz on every page of the *album*. | در هر صفحه‌ی آلبوم یک عکس از نوروز هست.
+in those days | آن روزها، در آن زمان | *In those days*, the whole family lived in one house. | آن روزها کل خانواده در یک خانه زندگی می‌کرد.
+youth | جوانی | In his *youth*, my father climbed Bisotun every spring. | پدرم در جوانی هر بهار از بیستون بالا می‌رفت.
+reunion | دورهمی بعد از مدت‌ها، تجدید دیدار | I saw my old teacher at the class *reunion*. | معلم قدیمی‌ام را در دورهمی هم‌کلاسی‌ها دیدم.
+treasure | گنج | The children were looking for *treasure* in the garden. | بچه‌ها در باغ دنبال گنج می‌گشتند.
+diary | دفتر خاطرات | She writes in her *diary* every night before bed. | هر شب قبل از خواب در دفتر خاطراتش می‌نویسد.
+back then | آن وقت‌ها، آن زمان | *Back then*, nobody had a phone in their pocket. | آن وقت‌ها هیچ‌کس تلفن توی جیبش نداشت.
+look back | به گذشته نگاه کردن | When I *look back*, I only remember the good days. | وقتی به گذشته نگاه می‌کنم، فقط روزهای خوب یادم می‌آید.
+precious | گران‌بها، عزیز | This old ring is very *precious* to me. | این انگشتر قدیمی برایم خیلی عزیز است.
+fade | کم‌رنگ شدن، محو شدن | The colors of the curtain *faded* in the sun. | رنگ‌های پرده زیر آفتاب پرید.
+meaningful | پرمعنا، ارزشمند | It was a small but *meaningful* gift. | هدیه‌ی کوچک ولی پرمعنایی بود.
+old-fashioned | قدیمی، از مد افتاده | I love his *old-fashioned* radio with big buttons. | رادیوی قدیمی‌اش را با آن دکمه‌های بزرگ دوست دارم.
+in the end | آخرش، در نهایت | We waited for an hour, and *in the end* we walked home. | یک ساعت منتظر ماندیم و آخرش پیاده به خانه رفتیم.
+attic | اتاق زیرشیروانی | We found Grandpa's letters in the *attic*. | نامه‌های پدربزرگ را در زیرشیروانی پیدا کردیم.
+the good old days | روزهای خوب قدیم، یادش بخیر | Grandpa loves to talk about *the good old days*. | پدربزرگ عاشق حرف زدن از روزهای خوب قدیم است.
+opening night | شب افتتاحیه، شب اول نمایش | All the actors were nervous on *opening night*. | همه‌ی بازیگرها در شب اول نمایش دلشوره داشتند.
+@grammar | زمان‌های گذشته کنار هم در قصه‌گویی
+برای تعریف کردن یک ماجرا سه زمان با هم کار می‌کنند:
+
+گذشته‌ی استمراری = صحنه و پس‌زمینه
+`It was snowing.` برف می‌بارید.
+گذشته‌ی ساده = اتفاق‌ها، یکی بعد از دیگری
+`The lights went out and someone screamed.` چراغ‌ها رفت و یکی جیغ زد.
+گذشته‌ی کامل = چیزی که قبل‌تر افتاده بود
+`Somebody had left the door open.` یکی در را باز گذاشته بود.
+
+همه با هم:
+`I was walking home when I saw that someone had left a letter.` داشتم به خانه می‌رفتم که دیدم یکی نامه‌ای گذاشته.
+
+`used to` هم برای عادت‌های قدیم است: `We used to dance here.` قبلاً اینجا می‌رقصیدیم.
+
+اشتباه رایج: چون در فارسی «می‌رفتم» هم عادت است و هم کار در حال انجام، بعضی‌ها همه‌جا `was going` می‌گویند. برای عادت بگو `I used to go` یا `I went every day`.
+@drill
+We ___ dinner when the lights went out. | were having | have had | are having | پس‌زمینه‌ای که در جریان بود: گذشته‌ی استمراری.
+She opened the box and ___ an old photo. | found | was finding | had been finding | اتفاق‌های پشت سر هم: گذشته‌ی ساده.
+The letter was wet because it ___ all night. | had rained | rains | has rained | باران قبل از خیس بودن نامه بوده: گذشته‌ی کامل.
+When I was a child, we ___ go to Taq-e Bostan every Friday. | used to | were used to | use to | عادت گذشته با used to + فعل ساده گفته می‌شود.
+What ___ you doing when I called? | were | did | had | سؤال گذشته‌ی استمراری با doing: What were you doing?
+Farhad was sad because his best friend ___ the city. | had left | has left | was leave | رفتن دوست قبل از ناراحتی او بوده: had left.
+While I ___ the attic, I found my old diary. | was cleaning | have cleaned | am cleaning | بعد از while کارِ در جریان می‌آید: was cleaning.
+In the end, the rain ___ and we went outside. | stopped | was stopping | has stopped | یک اتفاق کامل در ادامه‌ی داستان: گذشته‌ی ساده.
+@scene | More Than One Ending | بیشتر از یک پایان
+Mina: Mrs. Finch, I've brought your coat back. May I come in? | خانم فینچ، پالتوتون رو آوردم. می‌تونم بیام تو؟
+Mrs. Finch: Thank you, dear. Sit down. The tea is ready. | ممنون، عزیزم. بشین. چای حاضره.
+Mina: What a beautiful album! Is this Rosewood Street? | چه آلبوم قشنگی! این خیابون رزووده؟
+Mrs. Finch: Yes, in the good old days. The colors have faded, like me. | آره، یاد اون روزها بخیر. رنگ‌هاش پریده، مثل خود من.
+Mina: All the lamps were working back then. | اون وقت‌ها همه‌ی چراغ‌ها روشن بودن.
+Mrs. Finch: Every one. In those days, we used to walk to the cinema in our best clothes. | تک‌تکشون. اون روزها با بهترین لباس‌هامون پیاده می‌رفتیم سینما.
+Mina: Were you there on the opening night of "The Last Light"? | شب افتتاحیه‌ی «آخرین نور» اونجا بودین؟
+Mrs. Finch: I was. It was snowing, and the room was full. | بودم. برف می‌بارید و سالن پر بود.
+Mina: And then the lights went out. Jack told us. | بعدش چراغ‌ها رفت. جک برامون گفته.
+Mrs. Finch: In the end, people went home. But Eleanor had already left through the back door. | آخرش مردم رفتن خونه. ولی النور قبلش از در پشتی رفته بود.
+Mina: In our legend, the end is so sad. Farhad never sees Shirin again. | توی افسانه‌ی ما آخرش خیلی غم‌انگیزه. فرهاد دیگه هیچ‌وقت شیرین رو نمی‌بینه.
+Mrs. Finch: Perhaps a story can have more than one ending, dear. | شاید یه داستان بتونه بیشتر از یه پایان داشته باشه، عزیزم.
+Mina: How do you know she used the back door? | از کجا می‌دونین از در پشتی رفته؟
+Mrs. Finch: Did I say that? I can't recall. More tea? | من گفتم؟ یادم نمیاد. بازم چای؟
+Narrator: Mina looks back at the album. One photo is missing. | مینا دوباره به آلبوم نگاه می‌کند. جای یک عکس خالی است.
+@questions
+What was the weather like on the opening night? | It was snowing. | It was raining. | It was hot.
+What does Mrs. Finch say about stories? | They can have more than one ending. | They should always be sad. | They are only for children.
+What does Mina notice in the album? | A photo is missing. | A letter is hidden there. | Her own picture is in it.
+@culture | The Storyteller | نقّال
+Long before cinema, Iranians had the naqqal, a storyteller. | خیلی پیش از سینما، ایرانی‌ها نقّال داشتند؛ یعنی قصه‌گو.
+He stood in a teahouse and told stories from the Shahnameh. | او در قهوه‌خانه می‌ایستاد و داستان‌های شاهنامه را تعریف می‌کرد.
+He changed his voice, clapped his hands and moved like the heroes. | صدایش را عوض می‌کرد، دست می‌زد و مثل پهلوان‌ها حرکت می‌کرد.
+A good naqqal stopped at the most exciting moment, so people came back the next day. | نقّال خوب در هیجان‌انگیزترین لحظه قصه را نگه می‌داشت تا مردم فردا هم بیایند.
+It was just like a series today! | درست مثل سریال‌های امروزی!

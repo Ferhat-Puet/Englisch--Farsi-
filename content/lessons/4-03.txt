@@ -14,7 +14,7 @@ resign | استعفا دادن | He *resigned* and moved back to Kermanshah. | �
 shift | شیفت کاری | The nurse has just finished a twelve-hour *shift*. | پرستار تازه یک شیفت دوازده‌ساعته را تمام کرده.
 part-time | نیمه‌وقت | I have a *part-time* job at a bookstore. | در یک کتاب‌فروشی کار نیمه‌وقت دارم.
 freelance | آزادکار، پروژه‌ای | Many *freelance* designers work from home. | خیلی از طراح‌های آزادکار در خانه کار می‌کنند.
-commute | رفت‌وآمد تا محل کار | My *commute* takes forty minutes by train. | رفت‌وآمدم تا سر کار با قطار چهل دقیقه طول می‌کشد.
+workaholic | معتاد به کار | My uncle is a *workaholic*; he even answers emails at weddings. | عمویم معتاد به کار است؛ حتی در عروسی هم ایمیل جواب می‌دهد.
 ambition | آرزوی بزرگ، بلندپروازی | Her *ambition* is to open a Persian restaurant in New York. | آرزوی بزرگش این است که در نیویورک یک رستوران ایرانی باز کند.
 boundary | حد و مرز | You need clear *boundaries* between work and home. | باید بین کار و خانه مرز روشنی داشته باشی.
 paycheck | حقوق، چک حقوق | I'll buy new shoes when I get my *paycheck*. | وقتی حقوقم را بگیرم کفش نو می‌خرم.
@@ -48,16 +48,16 @@ Grace: Mina, close the door, please. I have good news. | مینا، لطفاً �
 Mina: Good news? You look so serious. | خبر خوب؟ خیلی جدی به نظر می‌آین.
 Grace: I'd like to offer you a promotion. You would be our senior designer. | می‌خوام بهت ترفیع بدم. طراح ارشد ما می‌شی.
 Mina: Me? Grace, thank you! What would my first project be? | من؟ گریس، ممنونم! اولین پروژه‌م چی می‌شه؟
-Grace: The first designs for Mr. Bennett's new Rosewood Street. | اولین طرح‌ها برای خیابون رزوودِ جدیدِ آقای بنت.
-Mina: Oh. My street. | آها. خیابون من.
-Grace: It's a big responsibility, but the paycheck is bigger, too. | مسئولیت بزرگیه، ولی حقوقش هم بیشتره.
+Grace: The new Rosewood Street. Mr. Bennett asked for you again. | خیابون رزوودِ جدید. آقای بنت دوباره تو رو خواسته.
+Mina: Which design does he want? The one with the Aurora? | کدوم طرح رو می‌خواد؟ اونی که آرورا توشه؟
+Grace: He hasn't decided. It's a big responsibility, but the paycheck is bigger, too. | هنوز تصمیم نگرفته. مسئولیت بزرگیه، ولی حقوقش هم بیشتره.
 Mina: What about the workload? | حجم کارش چطور؟
 Grace: Some overtime, but your hours would be flexible. | یه کم اضافه‌کاری داره، ولی ساعت کارت انعطاف‌پذیر می‌شه.
 Mina: Could I have a few days to think? | می‌شه چند روز فکر کنم؟
 Grace: Until Monday. If I were you, I'd say yes. | تا دوشنبه. اگه جای تو بودم، قبول می‌کردم.
 Narrator: That evening, at the café. | همان شب، در کافه.
 Olivia: It's great for your career. But what about the Aurora? | برای مسیر شغلیت عالیه. ولی آرورا چی؟
-Mina: If I took the job, I would have to plan its end. | اگه این کار رو قبول می‌کردم، باید نابودیش رو برنامه‌ریزی می‌کردم.
+Mina: If he chose the other design, I would have to plan its end. | اگه اون یکی طرح رو انتخاب می‌کرد، باید نابودی آرورا رو من برنامه‌ریزی می‌کردم.
 Olivia: And if you resigned? | و اگه استعفا می‌دادی؟
 Mina: Someone else would do it, without any heart. | یکی دیگه انجامش می‌داد، بدون ذره‌ای دلسوزی.
 Olivia: Your grandmother would have a saying for this, wouldn't she? | مادربزرگت حتماً برای این یه ضرب‌المثل داشت، نه؟

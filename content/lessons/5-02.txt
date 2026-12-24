@@ -51,7 +51,7 @@ Mina: Me? The whole project? | من؟ کل پروژه رو؟
 Mr. Bennett: Your work speaks for itself. What I need is someone with vision. | کارت خودش گویای همه‌چیزه. چیزی که لازم دارم، آدمیه که چشم‌انداز داشته باشه.
 Mina: It's very tempting. But people live on that street. I live on that street. | خیلی وسوسه‌انگیزه. ولی توی اون خیابون آدم زندگی می‌کنه. خودم اونجا زندگی می‌کنم.
 Mr. Bennett: I do understand that. We'll find everyone a nice new home. | این رو واقعاً درک می‌کنم. برای همه یه خونه‌ی نو و خوب پیدا می‌کنیم.
-Mina: And the Aurora? | آئورورا چی؟
+Mina: And the Aurora? | آرورا چی؟
 Mr. Bennett: An old building full of dust. Keep in mind, it loses money every day. | یه ساختمون قدیمیِ پر از خاک. یادت باشه، هر روز داره ضرر می‌ده.
 Mina: Have you taken its history into account? | تاریخچه‌اش رو هم در نظر گرفتین؟
 Mr. Bennett: History doesn't pay the bills. | تاریخچه قبض‌ها رو پرداخت نمی‌کنه.

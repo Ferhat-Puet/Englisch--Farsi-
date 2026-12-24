@@ -1,0 +1,72 @@
+# Body language | زبان بدن | 👀 | film
+@words
+gesture | حرکت دست، ایما و اشاره | He made a *gesture* with his hand, and the band stopped. | با دستش اشاره‌ای کرد و گروه موسیقی ایستاد.
+nod | سر تکان دادن به نشانه‌ی تأیید | She *nodded* and said, "Yes, I understand." | سرش را به تأیید تکان داد و گفت: «بله، می‌فهمم.»
+shrug | شانه بالا انداختن | I asked him why, but he only *shrugged*. | پرسیدم چرا، ولی فقط شانه بالا انداخت.
+stare | خیره شدن، زل زدن | It's rude to *stare* at strangers. | زل زدن به غریبه‌ها بی‌ادبی است.
+glance | نگاه کوتاه انداختن | He *glanced* at his watch and stood up. | نگاهی به ساعتش انداخت و بلند شد.
+frown | اخم کردن | The teacher *frowned* when she saw my test. | معلم وقتی برگه‌ی امتحانم را دید اخم کرد.
+wink | چشمک زدن | Grandpa *winked* at me and gave me my Nowruz money. | پدربزرگ به من چشمک زد و عیدی‌ام را داد.
+sigh | آه کشیدن | She *sighed* and closed the last box. | آهی کشید و جعبه‌ی آخر را بست.
+tiptoe | روی نوک پا راه رفتن | We *tiptoed* past the baby's room. | روی نوک پا از کنار اتاق نوزاد گذشتیم.
+yell | داد زدن، فریاد کشیدن | You don't have to *yell*; I can hear you. | لازم نیست داد بزنی؛ صدایت را می‌شنوم.
+giggle | ریز خندیدن، هرهر خندیدن | Sara and Shirin *giggled* at the back of the class. | سارا و شیرین ته کلاس ریز می‌خندیدند.
+blush | سرخ شدن از خجالت | Farhad *blushed* when she said his name. | وقتی اسمش را گفت فرهاد از خجالت سرخ شد.
+shiver | لرزیدن (از سرما یا ترس) | He was *shivering* because he had no coat. | چون پالتو نداشت می‌لرزید.
+lean | تکیه دادن، خم شدن | Don't *lean* against the wall; the paint is wet. | به دیوار تکیه نده؛ رنگش خیس است.
+sneak | یواشکی رفتن | We *sneaked* out of the party before midnight. | قبل از نیمه‌شب یواشکی از مهمانی بیرون رفتیم.
+grab | قاپیدن، محکم گرفتن | He *grabbed* my arm and pulled me back. | بازویم را محکم گرفت و عقب کشید.
+bang | محکم به هم خوردن، کوبیدن | The wind was so strong that the door *banged*. | باد آن‌قدر شدید بود که در محکم به هم خورد.
+mumble | زیر لب حرف زدن، جویده حرف زدن | Don't *mumble*! I can't understand a word. | جویده حرف نزن! یک کلمه‌اش را هم نمی‌فهمم.
+eye contact | تماس چشمی | Good speakers make *eye contact* with people. | سخنران‌های خوب با مردم تماس چشمی برقرار می‌کنند.
+raise an eyebrow | ابرو بالا انداختن | He *raised an eyebrow* but said nothing. | ابرویی بالا انداخت ولی چیزی نگفت.
+@grammar | فعل‌های صدا و حرکت، و see / hear + کسی + فعل
+انگلیسی به جای «با عجله رفت» یا «یواشکی وارد شد» یک فعل دقیق دارد و جهت را با کلمه‌ی کوچکی بعد از آن می‌گوید:
+`He sneaked into the room.` یواشکی وارد اتاق شد.
+`She rushed out.` با عجله بیرون رفت.
+
+برای چیزی که می‌بینی یا می‌شنوی دو شکل هست:
+`I saw him leave.` دیدم که رفت (کل کار را دیدم).
+`I saw him leaving.` دیدم دارد می‌رود (وسط کار).
+
+بعد از `see` و `hear` اول شخص می‌آید، بعد فعل ساده یا `-ing`.
+اشتباه رایج: چون در فارسی فعل دوم صرف می‌شود («دیدم که می‌رود»)، بعضی‌ها می‌گویند `I saw him to leave` یا `I saw him leaves`. هیچ‌کدام درست نیست.
+`I heard her singing.` شنیدم که دارد آواز می‌خواند.
+
+ضمیر هم شکل مفعولی دارد: `him`، `her`، `them`؛ نه `I saw he`.
+@drill
+I saw him ___ the house at six. | leave | to leave | leaves | بعد از see + شخص فعل ساده و بدون to می‌آید.
+We heard someone ___ upstairs. | crying | to cry | cries | بعد از hear + شخص شکل ing (در حال انجام) یا فعل ساده می‌آید.
+Did you see ___ dancing at the wedding? | them | they | theirs | بعد از see ضمیر مفعولی لازم است: them.
+The cat sneaked ___ the kitchen and ate the kebab. | into | at | onto of | حرکت به داخل جایی: sneak into.
+She glanced ___ me and smiled. | at | to | on | glance و look با حرف اضافه‌ی at می‌آیند.
+I could hear my heart ___. | beating | to beat | beats | hear + چیزی + ing برای صدای در جریان.
+He ___ his shoulders because he didn't know the answer. | shrugged | winked | mumbled | شانه بالا انداختن shrug است؛ wink برای چشم و mumble برای حرف زدن است.
+They watched the children ___ in the snow. | play | to play | played to | watch هم مثل see است: شخص + فعل ساده یا ing.
+@scene | Watching Jack | زیر نظر گرفتن جک
+Sahar: Look at him. He never makes eye contact with you now. | نگاهش کن. دیگه اصلاً توی چشم‌هات نگاه نمی‌کنه.
+Mina: Don't stare, Sahar! Just glance. | زل نزن، سحر! فقط یه نگاه بنداز.
+Leo: Good morning, Jack! Did you sleep well? | صبح بخیر، جک! خوب خوابیدی؟
+Narrator: Jack shrugs, mumbles something and grabs his bag. | جک شانه بالا می‌اندازد، زیر لب چیزی می‌گوید و کیفش را چنگ می‌زند.
+Mina: I saw him put an envelope in that bag. | دیدم یه پاکت گذاشت توی اون کیف.
+Leo: I'll follow him! I can tiptoe like a cat! | من دنبالش می‌رم! مثل گربه بلدم روی نوک پا راه برم!
+Mina: No, Leo. This is my job. | نه لئو. این کار منه.
+Narrator: At midnight, Mina sees a light moving in the Aurora and sneaks inside. | نیمه‌شب، مینا نوری را می‌بیند که در آرورا حرکت می‌کند و یواشکی داخل می‌رود.
+Jack: I can't do this anymore. She's my friend. | دیگه نمی‌تونم. اون دوستمه.
+Narrator: Mina leans against the cold wall, shivering. She hears him talking to a photo in his hand. | مینا به دیوار سرد تکیه می‌دهد و می‌لرزد. می‌شنود که دارد با عکسی در دستش حرف می‌زند.
+Jack: You asked me to keep the secret. But for how long? | تو ازم خواستی این راز رو نگه دارم. ولی تا کی؟
+Narrator: He sighs, and Mina sees him hide the photo behind the projector. | آه می‌کشد و مینا می‌بیند که عکس را پشت پروژکتور قایم می‌کند.
+Mina: Jack? | جک؟
+Narrator: He turns around and runs out. The back door bangs behind him. | برمی‌گردد و بیرون می‌دود. در پشتی پشت سرش محکم به هم می‌خورد.
+Mina: He was crying. I've never seen him cry. | داشت گریه می‌کرد. هیچ‌وقت ندیده بودم گریه کنه.
+Narrator: She doesn't touch the photo. She wants to hear the truth from him. | به عکس دست نمی‌زند. می‌خواهد حقیقت را از زبان خودش بشنود.
+@questions
+What did Mina see Jack put in his bag? | An envelope | A teacup | A key
+What is Jack talking to in the cinema? | A photo | A phone | A cat
+Why doesn't Mina touch the photo? | She wants Jack to tell her the truth himself. | She can't find it in the dark. | She is afraid of Mr. Bennett.
+@culture | Love Without a Word | عشقی بی‌کلام
+In Nizami's story, Shirin falls in love before anyone says a word. | در داستان نظامی، شیرین پیش از آن‌که کسی کلمه‌ای بگوید عاشق می‌شود.
+A painter hangs a picture of King Khosrow on a tree. | نقاشی تصویر خسرو را از درختی آویزان می‌کند.
+Shirin sees it, stares at it and can't look away. | شیرین آن را می‌بیند، خیره می‌شود و نمی‌تواند چشم بردارد.
+Many old Persian paintings show this moment. | نگارگری‌های قدیمی زیادی این لحظه را نشان می‌دهند.
+Her face says everything. | چهره‌اش همه‌چیز را می‌گوید.

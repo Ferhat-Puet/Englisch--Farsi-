@@ -1,0 +1,76 @@
+# Humor and sarcasm | شوخی و طعنه | 😏 | film
+@words
+sarcastic | طعنه‌آمیز، کنایه‌زن | "Great job," he said in a *sarcastic* voice. | با لحنی طعنه‌آمیز گفت: «دستت درد نکند!»
+hilarious | خیلی خنده‌دار | Your story about the wedding was *hilarious*. | داستانت درباره‌ی عروسی خیلی خنده‌دار بود.
+prank | شوخی عملی | The boys played a *prank* on their teacher. | پسرها با معلمشان یک شوخی عملی کردند.
+punchline | جمله‌ی آخر و خنده‌دار جوک | He laughed so hard that he forgot the *punchline*. | آن‌قدر خندید که آخر جوک یادش رفت.
+witty | شوخ‌طبع، حاضرجواب | My aunt in Kermanshah always has a *witty* answer. | عمه‌ام در کرمانشاه همیشه جواب بامزه‌ای در آستین دارد.
+ridiculous | مسخره، مضحک | You look *ridiculous* in that hat! | با آن کلاه قیافه‌ات مضحک شده!
+silly | احمقانه، بچگانه | Don't be *silly*! Of course you're invited. | این چه حرفی است! معلوم است که دعوتی.
+awkward | معذب‌کننده، ناجور | There was an *awkward* silence after his question. | بعد از سؤالش سکوت معذب‌کننده‌ای شد.
+just kidding | شوخی کردم | I ate your baklava. *Just kidding*! It's in the fridge. | باقلوایت را خوردم. شوخی کردم! توی یخچال است.
+sense of humor | شوخ‌طبعی، حس طنز | I like people with a good *sense of humor*. | از آدم‌های شوخ‌طبع خوشم می‌آید.
+make fun of | مسخره کردن | They *made fun of* my accent at school. | در مدرسه لهجه‌ام را مسخره می‌کردند.
+burst out laughing | زدن زیر خنده | We looked at each other and *burst out laughing*. | به هم نگاه کردیم و زدیم زیر خنده.
+comedian | کمدین | My uncle Dara thinks he's a *comedian*. | عمو دارا فکر می‌کند کمدین است.
+nonsense | حرف مفت، چرند | That's *nonsense*! Nobody can live without sleep. | چرند است! هیچ‌کس نمی‌تواند بدون خواب زندگی کند.
+corny | بی‌مزه و تکراری، لوس | Dad's jokes are *corny*, but we still laugh. | جوک‌های بابا بی‌مزه و تکراری است، ولی باز هم می‌خندیم.
+yeah, right | آره جون خودت | "I'll start my diet after Nowruz." "*Yeah, right*." | «بعد از نوروز رژیم می‌گیرم.» «آره جون خودت.»
+tell me about it | دقیقاً، دلم خون است | "This traffic is terrible!" "*Tell me about it*!" | «این ترافیک افتضاح است!» «آخ، نگو که دلم خون است!»
+nice try | تلاش خوبی بود ولی نشد | *Nice try*, but the bank won't believe that story. | تلاش خوبی بود، ولی بانک این داستان را باور نمی‌کند.
+very funny | خیلی بامزه‌ای (به طعنه) | *Very funny*! Now give me back my phone. | خیلی بامزه‌ای! حالا گوشی‌ام را پس بده.
+you wish | به همین خیال باش | "I'm the best cook in Iran." "*You wish*!" | «من بهترین آشپز ایرانم.» «به همین خیال باش!»
+@grammar | سؤال‌های کوتاه آخر جمله: …, isn't it?
+در فارسی آخر جمله می‌گوییم «مگه نه؟» یا «نه؟» و همیشه یکی است. در انگلیسی این تکه با فعل جمله عوض می‌شود:
+
+جمله‌ی مثبت ← تکه‌ی منفی
+`It's cold, isn't it?` سرد است، مگه نه؟
+`You like tea, don't you?` چای دوست داری، نه؟
+جمله‌ی منفی ← تکه‌ی مثبت
+`She can't swim, can she?` شنا بلد نیست، درسته؟
+
+همان فعل کمکی جمله تکرار می‌شود؛ اگر فعل کمکی نبود، `do / does / did` می‌آید:
+`You knew it, didn't you?` می‌دانستی، مگه نه؟
+
+اشتباه رایج: گفتن `isn't it?` بعد از هر جمله، چون «مگه نه» همه‌جا یکی است: `You live here, isn't it?` درست نیست؛ بگو `don't you?`
+
+لحن هم مهم است: صدای بالارونده یعنی واقعاً می‌پرسی، صدای پایین‌آمده یعنی مطمئنی و فقط تأیید می‌خواهی. در طعنه بیشتر دومی را می‌شنوی:
+`That went well, didn't it?` چه عالی پیش رفت، نه؟!
+@drill
+It's a beautiful day, ___? | isn't it | hasn't it | doesn't it | جمله مثبت است و فعلش is؛ پس تکه‌ی منفی: isn't it.
+You like Persian food, ___? | don't you | isn't it | aren't you | فعل like است، پس با do: don't you.
+She can't drive, ___? | can she | can't she | does she | جمله‌ی منفی تکه‌ی مثبت می‌گیرد: can she.
+You knew the answer, ___? | didn't you | don't you | weren't you | knew گذشته‌ی ساده است، پس didn't you.
+They haven't arrived yet, ___? | have they | haven't they | did they | فعل کمکی haven't منفی است؛ تکه می‌شود have they.
+Farhad works with Grace, ___? | doesn't he | isn't he | don't he | works حال ساده‌ی سوم‌شخص است: doesn't he.
+You were at the party, ___? | weren't you | didn't you | aren't you | were مثبت است؛ تکه‌اش weren't you.
+Leo won't tell anyone, ___? | will he | won't he | does he | won't منفی است، پس تکه‌ی مثبت will he.
+@scene | He Knew, Didn't He? | اون می‌دونست، مگه نه؟
+Olivia: Welcome to Sahar's farewell party! The roof leaks only a little. | به مهمونی خداحافظی سحر خوش اومدین! سقف فقط یه کوچولو چکه می‌کنه.
+Sahar: How romantic! Rain inside a cinema. | چه رمانتیک! بارون توی سینما.
+Leo: Why was the projector so sad? It lost its focus! | چرا پروژکتور غمگین بود؟ چون تمرکزش رو از دست داده بود!
+Mina: That's so corny, Leo. | خیلی بی‌مزه بود، لئو.
+Leo: You laughed, didn't you? I'm a comedian! | ولی خندیدی، مگه نه؟ من کمدینم!
+Sahar: Nice try! In Iran, we have Molla Nasreddin. Now he was hilarious. | تلاش خوبی بود! ما توی ایران ملانصرالدین داریم. اون واقعاً خنده‌دار بود.
+Mina: Jack isn't here yet, is he? | جک هنوز نیومده، نه؟
+Olivia: No. He's checking the lamps outside. In the rain. That's silly, isn't it? | نه. داره بیرون چراغ‌ها رو نگاه می‌کنه. زیر بارون. کار خنده‌داریه، نه؟
+Leo: Hey, look! This photo fell from behind the projector. | هی، ببینین! این عکس از پشت پروژکتور افتاد.
+Sahar: That's Eleanor! And who's the man next to her? | این النوره! اون مرد کنارش کیه؟
+Mina: On the back it says, "To my faithful Farhad. E.V." The projectionist! | پشتش نوشته: «به فرهادِ باوفایم. ای. وی.» همون آپاراتچی!
+Olivia: Oh no. I know that face. His picture is in Jack's shop. | ای وای. من این چهره رو می‌شناسم. عکسش توی مغازه‌ی جکه.
+Mina: It's Jack's father, isn't it? | پدر جکه، مگه نه؟
+Narrator: There is an awkward silence. Nobody is laughing now. | سکوت سنگینی می‌شود. دیگر هیچ‌کس نمی‌خندد.
+Olivia: Maybe Jack didn't know about it. | شاید جک خبر نداشته.
+Mina: Yeah, right. He hid this photo himself. I saw him. | آره جون خودش. این عکس رو خودش قایم کرد. دیدمش.
+Sahar: So he knew all the time and said nothing. | پس تمام مدت می‌دونست و هیچی نگفت.
+Jack: Sorry I'm late, everyone! Why is it so quiet in here? | ببخشید دیر کردم! چرا اینجا این‌قدر ساکته؟
+@questions
+Why is there a party? | Sahar is leaving. | It is Leo's birthday. | The cinema is opening.
+Who is the man in the photo next to Eleanor? | Jack's father | Mr. Bennett | Olivia's husband
+How does Mina know that Jack hid the photo? | She saw him do it. | Leo told her. | It is written on the back.
+@culture | The Lost Key | کلید گمشده
+Iranians grow up with funny stories about Molla Nasreddin. | ایرانی‌ها با قصه‌های بامزه‌ی ملانصرالدین بزرگ می‌شوند.
+One night, he is looking for his key under a street lamp. | یک شب زیر چراغ خیابان دنبال کلیدش می‌گردد.
+"Did you lose it here?" asks a neighbor. "No, I lost it at home." | همسایه می‌پرسد: «اینجا گمش کردی؟» می‌گوید: «نه، توی خانه گمش کردم.»
+"So why are you looking here?" "Because there is more light here!" | «پس چرا اینجا می‌گردی؟» «چون اینجا روشن‌تر است!»
+We laugh, and then we notice that we do the same thing, don't we? | می‌خندیم و بعد می‌بینیم که خودمان هم همین کار را می‌کنیم، مگه نه؟

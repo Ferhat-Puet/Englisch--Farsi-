@@ -15,7 +15,7 @@ offend | رنجاندن، بی‌احترامی کردن به | I'm sorry, I did
 homesick | دلتنگ خانه و وطن | The smell of fresh sangak bread makes me *homesick*. | بوی نان سنگک تازه مرا دلتنگ خانه می‌کند.
 adapt | سازگار شدن، وفق دادن | Children *adapt* to a new country very quickly. | بچه‌ها خیلی زود با کشور جدید سازگار می‌شوند.
 native speaker | کسی که زبان مادری‌اش است | You don't have to sound like a *native speaker*. | لازم نیست مثل کسی حرف بزنی که زبان مادری‌اش است.
-familiar | آشنا | Your face looks *familiar*. Have we met before? | چهره‌ات آشناست. قبلاً همدیگر را دیده‌ایم؟
+accent | لهجه | She speaks English with a soft Kurdish *accent*. | او انگلیسی را با لهجه‌ی ملایم کردی حرف می‌زند.
 festival | جشنواره، جشن | Thousands of people came to the music *festival*. | هزاران نفر به جشنواره‌ی موسیقی آمدند.
 stereotype | کلیشه، تصور قالبی | It's just a *stereotype* that all artists are poor. | این‌که همه‌ی هنرمندها فقیرند فقط یک کلیشه است.
 culture shock | شوک فرهنگی | My first month in Tokyo was a real *culture shock*. | ماه اولم در توکیو یک شوک فرهنگی واقعی بود.
@@ -47,7 +47,7 @@ They ___ used to eating so late, so they were very hungry. | weren't | didn't | 
 Sahar: Your neighbor just said "Hi, how are you?" and walked away! | همسایه‌ت الان گفت «سلام، چطوری؟» و رفت!
 Mina: That's how people greet each other here. You'll get used to it. | اینجا مردم این‌جوری سلام می‌کنن. عادت می‌کنی.
 Sahar: But I was starting to answer! It's a culture shock. | ولی تازه داشتم جواب می‌دادم! شوک فرهنگیه.
-Olivia: Hi! You must be Sahar. Would you like some cake? | سلام! تو باید سحر باشی. کیک می‌خوری؟
+Olivia: Hi! You must be Sahar. I'm your host today. Would you like some cake? | سلام! تو باید سحر باشی. امروز من میزبانتم. کیک می‌خوری؟
 Sahar: Oh no, thank you. | وای نه، ممنون.
 Olivia: Okay! Just coffee, then? | باشه! پس فقط قهوه؟
 Sahar: Mina, she only asked once! | مینا، فقط یه بار پرسید!

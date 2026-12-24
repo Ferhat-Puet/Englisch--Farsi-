@@ -1,0 +1,72 @@
+# Environment | محیط زیست | 🌍 | daily
+@words
+environment | محیط زیست، محیط | Riding a bike is better for the *environment*. | دوچرخه‌سواری برای محیط زیست بهتر است.
+pollution | آلودگی | The air *pollution* in Tehran was so bad that schools closed. | آلودگی هوای تهران آن‌قدر شدید بود که مدرسه‌ها تعطیل شد.
+climate | اقلیم، آب‌وهوای منطقه | Lemons grow well in a warm *climate*. | لیمو در اقلیم گرم خوب رشد می‌کند.
+recycle | بازیافت کردن | We *recycle* paper, glass and old batteries. | ما کاغذ، شیشه و باتری کهنه را بازیافت می‌کنیم.
+trash | آشغال، زباله | After the picnic, we took all our *trash* home. | بعد از پیک‌نیک همه‌ی آشغال‌هایمان را به خانه بردیم.
+drought | خشکسالی | The farmers lost everything in the *drought*. | کشاورزها در خشکسالی همه‌چیزشان را از دست دادند.
+protect | محافظت کردن | This cream *protects* your skin from the sun. | این کرم از پوستت در برابر آفتاب محافظت می‌کند.
+destroy | نابود کردن، ویران کردن | The fire *destroyed* half of the old town. | آتش نیمی از شهر قدیم را نابود کرد.
+planet | سیاره | We only have one *planet*, so let's be careful. | ما فقط یک سیاره داریم، پس مراقب باشیم.
+wildlife | حیات وحش | You can see a lot of *wildlife* in the Zagros mountains. | در کوه‌های زاگرس می‌توانی حیات وحش زیادی ببینی.
+species | گونه‌ی جانوری یا گیاهی | Scientists found a new *species* of frog. | دانشمندان گونه‌ی جدیدی قورباغه پیدا کردند.
+endangered | در معرض خطر انقراض | The Asiatic cheetah is an *endangered* animal. | یوز آسیایی حیوانی در معرض خطر انقراض است.
+solar panel | پنل خورشیدی | We put *solar panels* on the roof last year. | پارسال روی پشت‌بام پنل خورشیدی گذاشتیم.
+plastic | پلاستیک، پلاستیکی | I bring my own bag, so I don't need a *plastic* one. | کیسه‌ی خودم را می‌آورم، پس کیسه‌ی پلاستیکی لازم ندارم.
+reduce | کاهش دادن، کم کردن | We need to *reduce* our costs this year. | امسال باید هزینه‌هایمان را کم کنیم.
+disaster | فاجعه، بلا | The dinner was a *disaster*: even the rice burned. | شام یک فاجعه بود: حتی برنج هم سوخت.
+flood | سیل، آب‌گرفتگی | After the *flood*, the whole basement was full of mud. | بعد از سیل تمام زیرزمین پر از گل بود.
+fuel | سوخت | The plane had to land because it needed *fuel*. | هواپیما مجبور شد فرود بیاید چون سوخت لازم داشت.
+harmful | مضر، زیان‌آور | Too much sun can be *harmful* to your skin. | آفتاب زیاد می‌تواند برای پوستت مضر باشد.
+sustainable | پایدار، سازگار با محیط زیست | They build *sustainable* houses out of wood. | آن‌ها با چوب خانه‌های سازگار با محیط زیست می‌سازند.
+@grammar | سه جور آینده: will، going to و حال استمراری
+فارسی برای آینده اغلب فقط فعل حال می‌گوید: «فردا می‌روم». انگلیسی دقیق‌تر است:
+
+`will` = تصمیم همین لحظه، قول یا نظر
+`The phone is ringing. I'll get it!` تلفن زنگ می‌زند. من جواب می‌دهم!
+`be going to` = قصدی که از قبل داری، یا پیش‌بینی از روی نشانه
+`Look at those clouds! It's going to rain.` ابرها را ببین! می‌خواهد باران بیاید.
+حال استمراری = قرارِ هماهنگ‌شده با زمان و مکان
+`I'm meeting Grace at five.` ساعت پنج با گریس قرار دارم.
+
+اشتباه رایج: حال ساده برای تصمیم لحظه‌ای. نگو `Wait, I help you`؛ بگو `Wait, I'll help you.` صبر کن، کمکت می‌کنم.
+
+اگر برای کاری که تصمیمش را قبلاً گرفته‌ای بین `going to` و حال استمراری شک داشتی، `going to` تقریباً همیشه درست است.
+@drill
+Look at that black sky! It ___ rain. | is going to | goes to | is raining to | نشانه‌اش همین الان پیداست، پس be going to.
+That bag looks heavy. I ___ you. | will help | helping | helped | تصمیم در همین لحظه گرفته شده: will.
+We ___ to visit Kermanshah in spring. We decided last month. | are going | will | go | تصمیم از قبل گرفته شده و بعدش to آمده: are going to.
+I can't come tonight. I ___ my dentist at six. | am seeing | saw | see to | قرارِ هماهنگ‌شده با ساعت مشخص: حال استمراری.
+I promise I ___ tell anyone. | won't | am not | don't going to | قول دادن با will / won't گفته می‌شود.
+What ___ you doing for Nowruz this year? | are | will | do | با doing برای برنامه‌ی آینده are لازم است.
+Watch out! You ___ fall! | are going to | will to | go to | خطر جلوی چشم است: are going to؛ بعد از will هم to نمی‌آید.
+I think people ___ drive fewer cars in the future. | will | are | going to | نظر درباره‌ی آینده بعد از I think با will؛ going to بدون are ناقص است.
+@scene | The Storm | توفان
+Olivia: Did you see the news? A big storm is coming tonight. | اخبار رو دیدین؟ امشب یه توفان بزرگ در راهه.
+Jack: Look at that sky. It's going to be a disaster. | آسمون رو ببین. فاجعه می‌شه.
+Mina: The roof of the Aurora! We're going to have a flood in there. | سقف آرورا! اون تو رو آب می‌گیره.
+Leo: I'll get the plastic bags! We can protect the projector. | من کیسه‌های پلاستیکی رو میارم! می‌تونیم از پروژکتور محافظت کنیم.
+Olivia: Good idea! And recycle them later, please. | فکر خوبیه! بعداً هم بازیافتشون کنین، لطفاً.
+Sahar: Always the environment, Olivia. Even in a storm! | همیشه محیط زیست، اولیویا. حتی وسط توفان!
+Olivia: We only have one planet, my friend. | فقط یه سیاره داریم، رفیق.
+Mina: I'm meeting Mr. Bennett tomorrow. He's going to show me a list. | فردا با آقای بنت قرار دارم. می‌خواد یه فهرست نشونم بده.
+Jack: What list? | چه فهرستی؟
+Mina: The trees he wants to cut down. All twelve of them. | درخت‌هایی که می‌خواد قطع کنه. هر دوازده تاشون.
+Olivia: He'll destroy the whole street! Those trees keep us cool in summer. | کل خیابون رو نابود می‌کنه! تابستون‌ها همین درخت‌ها اینجا رو خنک نگه می‌دارن.
+Mina: My grandmother planted a tree for every child in the family. | مادربزرگم برای هر بچه‌ی خانواده یه درخت می‌کاشت.
+Leo: And there's wildlife! I counted three species of birds. | تازه، حیات وحش هم داره! من سه گونه پرنده شمردم.
+Sahar: Three? If one of them is endangered, the law may help us. | سه تا؟ اگه یکیشون در خطر انقراض باشه، شاید قانون کمکمون کنه.
+Leo: I'll check tonight! I promise! | امشب نگاه می‌کنم! قول می‌دم!
+Mina: Listen! Do you hear that? Water! | گوش کنین! می‌شنوین؟ آب!
+Jack: It's coming through the roof. Everybody, run! | داره از سقف میاد. همه بدوین!
+@questions
+What do they want to protect from the storm? | The projector | The café | Mr. Bennett's car
+What does Mr. Bennett want to cut down? | Twelve trees | Three trees | The street lamps
+Why is Sahar interested in the birds? | The law may protect them. | She wants to buy one. | They are too loud.
+@culture | They Planted, We Ate | دیگران کاشتند
+There is a Persian proverb about trees that I love. | ضرب‌المثلی فارسی درباره‌ی درخت هست که خیلی دوستش دارم.
+"Others planted and we ate; now we plant, so that others will eat." | «دیگران کاشتند و ما خوردیم، ما می‌کاریم تا دیگران بخورند.»
+People tell it with the story of an old man who is planting a walnut tree. | آن را با قصه‌ی پیرمردی تعریف می‌کنند که نهال گردو می‌کارد.
+He may never eat its walnuts, and he knows it. | شاید هیچ‌وقت گردویش را نخورد و خودش هم می‌داند.
+For me, that is what "sustainable" really means. | برای من معنی واقعی sustainable همین است.

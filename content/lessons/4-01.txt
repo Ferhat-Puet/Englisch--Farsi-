@@ -4,19 +4,19 @@ mystery | معما، راز | Her sudden trip is still a *mystery* to all of us.
 clue | سرنخ | The police found a small *clue* under the bed. | پلیس زیر تخت سرنخ کوچکی پیدا کرد.
 vanish | ناگهان غیب شدن، محو شدن | The man *vanished* into the dark street. | مرد در خیابان تاریک غیبش زد.
 go missing | گم شدن، ناپدید شدن | My uncle's donkey *went missing* near Bisotun last week. | هفته‌ی پیش الاغ عمویم نزدیک بیستون گم شد.
-solve | حل کردن | It took us two hours to *solve* the problem. | دو ساعت طول کشید تا مشکل را حل کنیم.
+get to the bottom of | ته‌وتوی چیزی را درآوردن | We have to *get to the bottom of* this strange story. | باید ته‌وتوی این ماجرای عجیب را دربیاوریم.
 suspicious | مشکوک | A *suspicious* car stopped outside our house last night. | دیشب یک ماشین مشکوک جلوی خانه‌ی ما ایستاد.
 trace | ردّ، نشانه | They looked everywhere but found no *trace* of the boat. | همه‌جا را گشتند اما هیچ ردی از قایق پیدا نکردند.
 reveal | آشکار کردن، فاش کردن | The last page *reveals* the name of the killer. | صفحه‌ی آخر اسم قاتل را فاش می‌کند.
 come across | اتفاقی پیدا کردن، برخوردن به | I *came across* an old photo of my grandmother in Kermanshah. | اتفاقی به عکسی قدیمی از مادربزرگم در کرمانشاه برخوردم.
-puzzle | پازل، معما | Dara needs one more piece to finish the *puzzle*. | دارا برای تمام کردن پازل یک تکه‌ی دیگر لازم دارد.
+riddle | معما، چیستان | My grandmother told us *riddles* on Yalda night. | مادربزرگم شب یلدا برایمان چیستان می‌گفت.
 signature | امضا | Please put your *signature* at the bottom of the page. | لطفاً پایین صفحه را امضا کنید.
 envelope | پاکت نامه | She opened the *envelope* and read the letter twice. | پاکت را باز کرد و نامه را دو بار خواند.
-curious | کنجکاو | I'm *curious* about what happened after the party. | کنجکاوم بدانم بعد از مهمانی چه شد.
+wonder | از خود پرسیدن، کنجکاو بودن | I *wonder* what happened after the party. | کنجکاوم بدانم بعد از مهمانی چه شد.
 coincidence | تصادف، اتفاق هم‌زمان | You're from Kermanshah, too? What a *coincidence*! | تو هم اهل کرمانشاهی؟ چه تصادفی!
 theory | نظریه، فرضیه | My *theory* is that Grandma hid the Nowruz sweets. | فرضیه‌ی من این است که مادربزرگ شیرینی‌های نوروز را قایم کرده.
 add up | جور درآمدن، منطقی بودن | He says he was home, but his story doesn't *add up*. | می‌گوید خانه بوده، ولی داستانش جور درنمی‌آید.
-footstep | صدای پا، قدم | We heard *footsteps* on the stairs at midnight. | نیمه‌شب روی پله‌ها صدای پا شنیدیم.
+uncover | پرده برداشتن از، برملا کردن | The journalist *uncovered* a secret about the mayor. | خبرنگار رازی را درباره‌ی شهردار برملا کرد.
 investigate | تحقیق کردن، بررسی کردن | Two officers came to *investigate* the strange noise. | دو مأمور آمدند تا درباره‌ی آن صدای عجیب تحقیق کنند.
 odd | عجیب، غیرعادی | It's *odd* that nobody answered the door. | عجیب است که هیچ‌کس در را باز نکرد.
 for some reason | به دلیلی نامعلوم، معلوم نیست چرا | *For some reason*, the lights went out at midnight. | معلوم نیست چرا نصفه‌شب برق رفت.
@@ -44,28 +44,28 @@ He was with me all evening. He ___ the money. | can't have taken | must have tak
 Shirin and Farhad aren't answering the door. They ___ out. | must have gone | must went | can't have gone | کسی در را باز نمی‌کند، پس حتماً بیرون رفته‌اند: must have gone.
 This cake is so good! It can't have ___ easy to make. | been | was | be | بعد از can't have شکل سوم be می‌آید: been.
 She knows the end of the film. She ___ it before. | must have seen | must has seen | can't have seen | آخر فیلم را می‌داند، پس حتماً قبلاً دیده: must have seen.
-@scene | The Letter | نامه
-Narrator: Under one weak lamp in the Aurora, Mina opens the old envelope. | زیر نور ضعیف یک چراغ در سینما آرورا، مینا پاکت قدیمی را باز می‌کند.
-Mina: Listen. "Keep the light alive. The mountain still has one secret. E.V." | گوش کنید: «نور را زنده نگه دارید. کوه هنوز یک راز دارد. ای. وی.»
-Leo: A real mystery! Who is E.V.? | یک معمای واقعی! ای. وی. کیه؟
-Olivia: It could be anyone. We need a clue. | ممکنه هر کسی باشه. یه سرنخ لازم داریم.
-Mina: The signature is beautiful. She must have written it slowly. | امضاش قشنگه. حتماً آروم و باحوصله نوشته.
+@scene | The Woman on the Poster | زن روی پوستر
+Leo: I couldn't sleep! Who is E.V.? It's a real mystery! | خوابم نبرد! ای. وی. کیه؟ یه معمای واقعیه!
+Mina: Let's look at the envelope and the letter again. We need a clue. | بیاین پاکت و نامه رو دوباره ببینیم. یه سرنخ لازم داریم.
+Olivia: "The world must not see it yet." That's an odd sentence. | «دنیا هنوز نباید آن را ببیند.» چه جمله‌ی عجیبی.
+Mina: She must have been afraid of something. | حتماً از چیزی می‌ترسیده.
 Olivia: She? How do you know it was a woman? | «زن»؟ از کجا می‌دونی زن بوده؟
-Mina: I don't. It's just my theory. And the mountain must be Bisotun, like in the film. | نمی‌دونم. فقط یه فرضیه‌ست. کوه هم حتماً بیستونه، مثل توی فیلم.
-Leo: Wait! Look at the old poster on the wall. | صبر کنید! پوستر قدیمی روی دیوار رو ببینید.
+Mina: I don't. The signature is so elegant. It's just my theory. | نمی‌دونم. امضاش خیلی ظریفه. فقط یه فرضیه‌ست.
+Leo: Wait! I came across this behind the ticket desk. An old poster! | صبر کنین! پشت میز بلیت‌فروشی اتفاقی اینو پیدا کردم. یه پوستر قدیمی!
 Mina: "The Last Light," with Eleanor Voss. E.V.! | «آخرین نور»، با بازی النور واس. ای. وی.!
-Olivia: That can't be a coincidence. | این نمی‌تونه تصادفی باشه.
-Leo: But who was she, Mom? | ولی اون کی بود، مامان؟
-Olivia: She was a famous actress. One night, thirty years ago, she vanished. | یه بازیگر معروف بود. سی سال پیش، یه شب ناگهان غیبش زد.
-Mina: People don't just disappear. Someone must have seen something. | آدم‌ها که همین‌طوری ناپدید نمی‌شن. حتماً یکی چیزی دیده.
-Leo: Then let's investigate! We can solve it! | پس بیاین تحقیق کنیم! ما می‌تونیم حلش کنیم!
-Mina: Jack, you're very quiet. Did you know her name? | جک، خیلی ساکتی. اسمش رو می‌شناختی؟
-Jack: Me? No. It's late. We should go home. | من؟ نه. دیر وقته. بهتره بریم خونه.
-Narrator: For some reason, Jack doesn't look at the poster. | معلوم نیست چرا، اما جک به پوستر نگاه نمی‌کند.
+Olivia: That can't be a coincidence. She's the actress in the film! | این نمی‌تونه تصادفی باشه. اون بازیگر همین فیلمه!
+Leo: So Shirin took the last reel herself! But where is she now? | پس خود شیرین حلقه‌ی آخر رو برداشته! ولی الان کجاست؟
+Olivia: My mother used to talk about her. After that night, she vanished without a trace. | مادرم ازش حرف می‌زد. بعد از اون شب بدون هیچ ردی غیبش زد.
+Mina: People don't just go missing. Someone must have seen something. | آدم‌ها که همین‌طوری گم نمی‌شن. حتماً یکی چیزی دیده.
+Leo: Then let's investigate! | پس بیاین تحقیق کنیم!
+Mina: Jack, you're very quiet. Did you know her? | جک، خیلی ساکتی. تو می‌شناختیش؟
+Jack: I was a little boy, Mina. Everybody knew her name. I have to go. | من پسربچه بودم، مینا. اسمش رو همه می‌دونستن. باید برم.
+Narrator: For some reason, he doesn't look at the poster. | معلوم نیست چرا، اما به پوستر نگاه نمی‌کند.
+Mina: Something doesn't add up, Olivia. | یه چیزی جور درنمیاد، اولیویا.
 @questions
-How does Leo help the group? | He notices the old poster. | He finds the last reel. | He calls the police.
-Who was Eleanor Voss? | A famous actress | The owner of the café | A police officer
-What does Jack say about her name? | He says he didn't know it. | He says she was his teacher. | He says he wrote the letter.
+How does Leo help the group? | He finds an old poster. | He finds the last reel. | He calls the police.
+Who was Eleanor Voss? | The actress in "The Last Light" | The owner of the café | A police officer
+What does Jack do when Mina asks him about Eleanor? | He says he has to go. | He tells her everything. | He starts to laugh.
 @culture | Thirty Birds | سی مرغ
 My favorite mystery is not a crime story. It is an old Persian poem by Attar. | معمای محبوب من داستان جنایی نیست؛ یک شعر قدیمی فارسی از عطار است.
 A group of birds goes on a long journey to find their king, the Simorgh. | گروهی از پرنده‌ها راهی سفری طولانی می‌شوند تا پادشاهشان، سیمرغ، را پیدا کنند.

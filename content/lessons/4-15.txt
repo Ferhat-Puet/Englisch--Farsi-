@@ -1,0 +1,73 @@
+# Marketing and social media | بازاریابی و شبکه‌های اجتماعی | 📱 | work
+@words
+advertise | تبلیغ کردن | The hotel *advertises* on the radio every morning. | هتل هر روز صبح در رادیو تبلیغ می‌کند.
+advertisement | آگهی، تبلیغ | I saw an *advertisement* for a piano teacher. | آگهی یک معلم پیانو را دیدم.
+brand | برند، نشان تجاری | This tea *brand* is popular in Iran. | این برند چای در ایران محبوب است.
+campaign | کمپین، کارزار | Our summer *campaign* starts with a short video. | کمپین تابستانی ما با یک ویدیوی کوتاه شروع می‌شود.
+sponsor | حامی مالی | The bakery is the *sponsor* of our soccer team. | نانوایی حامی مالی تیم فوتبال ماست.
+eye-catching | چشمگیر، جلب‌توجه‌کننده | The shop has an *eye-catching* red door. | مغازه یک درِ قرمز چشمگیر دارد.
+follower | دنبال‌کننده، فالوور | Sara's Persian cooking page has ten thousand *followers*. | صفحه‌ی آشپزی ایرانی سارا ده هزار دنبال‌کننده دارد.
+go viral | وایرال شدن، همه‌گیر شدن در اینترنت | The video of the dancing cat *went viral* overnight. | ویدیوی گربه‌ی رقاص یک‌شبه وایرال شد.
+content | محتوا | We post new *content* on our page every day. | هر روز در صفحه‌مان محتوای جدید می‌گذاریم.
+launch | راه‌اندازی کردن، به بازار عرضه کردن | The company will *launch* a new phone in September. | شرکت در سپتامبر گوشی جدیدی به بازار می‌دهد.
+promote | تبلیغ و معرفی کردن | The singer is on TV to *promote* her new album. | خواننده در تلویزیون است تا آلبوم جدیدش را معرفی کند.
+slogan | شعار تبلیغاتی | A good *slogan* is short and easy to remember. | شعار خوب کوتاه است و راحت در یاد می‌ماند.
+logo | لوگو، نشان | The *logo* on the door is a small sun. | لوگوی روی در یک خورشید کوچک است.
+attract | جذب کردن | The bright window *attracts* a lot of customers. | ویترین پرنور مشتری‌های زیادی را جذب می‌کند.
+competitor | رقیب | Our main *competitor* has just lowered its prices. | رقیب اصلی ما تازه قیمت‌هایش را پایین آورده.
+billboard | بیلبورد، تابلوی تبلیغاتی | There's a huge *billboard* next to the highway. | کنار بزرگراه یک بیلبورد خیلی بزرگ هست.
+caption | متن زیر عکس، کپشن | She wrote a funny *caption* under the photo. | زیر عکس کپشن بامزه‌ای نوشت.
+go live | راه افتادن (سایت)، پخش زنده رفتن | Our new website *goes live* on Monday. | سایت جدیدمان دوشنبه راه می‌افتد.
+buzz | سروصدا، هیجان و صحبت مردم | There is a lot of *buzz* about the new Iranian film. | فیلم جدید ایرانی حسابی سروصدا کرده است.
+word of mouth | دهان به دهان، تعریف مردم | Most of our clients find us by *word of mouth*. | بیشتر مشتری‌ها با تعریف دیگران پیدایمان می‌کنند.
+@grammar | مجهول با فعل کمکی: can be done
+وقتی مهم است چه کاری انجام می‌شود، نه این‌که چه کسی انجامش می‌دهد:
+فعل کمکی + `be` + شکل سوم فعل
+
+`The text can be changed.` متن را می‌شود عوض کرد.
+`It must be finished today.` باید امروز تمام شود.
+`The photos will be published tomorrow.` عکس‌ها فردا منتشر می‌شوند.
+`Phones should be switched off.` گوشی‌ها باید خاموش شوند.
+
+در فارسی معمولاً می‌گوییم «می‌شود ... کرد» یا «باید ... شود»؛ هر دو را با همین ساختار بگو.
+
+اشتباه رایج: جا انداختن `be`، مثل `It must finished`، یا آوردن فعل ساده به جای شکل سوم، مثل `It can be change`.
+منفی‌اش هم ساده است: `It can't be opened.` نمی‌شود بازش کرد.
+
+این ساختار در کار خیلی مؤدبانه است، چون کسی را مستقیم مقصر نمی‌کند: `The date must be changed` به جای «شما باید تاریخ را عوض کنید».
+@drill
+The video can ___ on any phone. | be watched | watched | be watch | بعد از can اول be و بعد شکل سوم می‌آید.
+This letter must ___ today. | be sent | sent | be send | must + be + شکل سوم: be sent.
+The new logo will be ___ next week. | shown | show | showed to | بعد از will be شکل سوم show می‌آید: shown.
+These photos should not ___ without permission. | be published | publish | be publishing | عکس‌ها خودشان منتشر نمی‌کنند؛ منتشر می‌شوند: be published.
+Can the meeting ___ to Friday? | be moved | moved | be move | در سؤال هم be + شکل سوم لازم است.
+Saffron must be ___ in a dry place. | kept | keep | keeping | شکل سوم keep می‌شود kept.
+The price ___ be changed after you sign. | can't | isn't | doesn't | قبل از be ساده فعل کمکی مثل can't می‌آید.
+More people could ___ by a good slogan. | be attracted | attract | attracted | مردم جذب می‌شوند (با شعار)، پس مجهول: be attracted.
+@scene | Who Was Eleanor Voss? | النور واس که بود؟
+Leo: Mom! Mina! We have four thousand followers! | مامان! مینا! چهار هزار تا دنبال‌کننده داریم!
+Mina: Followers? Leo, what did you do? | دنبال‌کننده؟ لئو، چی کار کردی؟
+Leo: I launched a page: "Who was Eleanor Voss?" | یه صفحه راه انداختم: «النور واس که بود؟»
+Olivia: Leo! Things like that must be discussed with me first! | لئو! این جور چیزها باید اول با من در میون گذاشته بشه!
+Leo: I only posted the old poster, with an eye-catching caption. | فقط پوستر قدیمی رو گذاشتم، با یه کپشن چشمگیر.
+Sahar: It went viral. Look, people are sharing their memories. | وایرال شده. ببینین، مردم دارن خاطره‌هاشون رو می‌ذارن.
+Mina: Could this be used to save the Aurora? | می‌شه از این برای نجات آرورا استفاده کرد؟
+Olivia: Like a real campaign? With a slogan? | مثل یه کمپین واقعی؟ با شعار؟
+Leo: "Bring back the light!" | «نور را برگردانیم!»
+Sahar: That's better than any advertisement. | از هر آگهی‌ای بهتره.
+Mina: But it must be done carefully. I promised Mr. Bennett: no more secrets. | ولی باید با احتیاط انجام بشه. به آقای بنت قول دادم دیگه رازی در کار نباشه.
+Olivia: And what does Jack think? | جک چی فکر می‌کنه؟
+Leo: He said the page should be deleted. He was really upset. | گفت صفحه باید پاک بشه. خیلی ناراحت بود.
+Mina: Deleted? But there's so much buzz! | پاک بشه؟ ولی این همه سروصدا کرده!
+Leo: Wait, there's a new message. It has no name. | صبر کنین، یه پیام جدید اومده. اسم نداره.
+Sahar: Read it, Leo. | بخونش، لئو.
+Leo: "Stop looking for Eleanor. She doesn't want to be found." | «دیگه دنبال النور نگردین. نمی‌خواد پیدا بشه.»
+@questions
+What did Leo post? | The old poster | A video of Mina | The secret letter
+What does Jack want? | The page should be deleted. | The page should have a logo. | The page should have more photos.
+What does the message without a name say? | Eleanor doesn't want to be found. | Eleanor wants her cinema back. | Eleanor is coming on Sunday.
+@culture | Good Musk Needs No Slogan | مُشک آن است که خود ببوید
+The poet Saadi understood marketing long before the internet. | سعدی خیلی پیش از اینترنت بازاریابی را می‌فهمید.
+He wrote that good musk tells you by its smell, not by the seller's words. | نوشت: «مُشک آن است که خود ببوید، نه آن‌که عطّار بگوید.»
+Musk is an expensive perfume, and today the line is a proverb. | مشک عطری گران‌قیمت است و این جمله امروز ضرب‌المثل است.
+When a client asks me why we advertise so little, I can quote Saadi. | وقتی مشتری می‌پرسد چرا این‌قدر کم تبلیغ می‌کنیم، می‌توانم از سعدی نقل کنم.

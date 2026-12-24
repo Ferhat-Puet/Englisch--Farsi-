@@ -1,0 +1,74 @@
+# Food culture | فرهنگ غذا | 🍲 | daily
+@words
+almond | بادام | We put thin *almonds* in the stew at the end. | آخر کار خلال بادام توی خورش می‌ریزیم.
+spice | ادویه | My aunt keeps her *spices* in small glass jars. | خاله‌ام ادویه‌هایش را در شیشه‌های کوچک نگه می‌دارد.
+flavor | طعم، مزه | Fresh garlic gives the sauce a stronger *flavor*. | سیر تازه به سس طعم قوی‌تری می‌دهد.
+cuisine | آشپزی و غذاهای یک منطقه | Rice is very important in Persian *cuisine*. | برنج در آشپزی ایرانی خیلی مهم است.
+homemade | خانگی، دست‌پخت | Nothing is better than *homemade* bread with butter. | هیچ‌چیز بهتر از نان خانگی با کره نیست.
+stew | خورش، تاس‌کباب | The *stew* has to cook slowly for three hours. | خورش باید سه ساعت آرام بپزد.
+herb | سبزی معطر، گیاه خوراکی | She grows *herbs* like mint and basil on her balcony. | روی بالکنش سبزی‌هایی مثل نعناع و ریحان می‌کارد.
+saffron | زعفران | A little *saffron* turns the rice golden. | کمی زعفران برنج را طلایی می‌کند.
+leftovers | باقیمانده‌ی غذا | We had *leftovers* from the party for lunch. | ناهار باقیمانده‌ی غذای مهمانی را خوردیم.
+appetite | اشتها | A long walk gives me a good *appetite*. | پیاده‌روی طولانی اشتهایم را باز می‌کند.
+vegan | وگان، گیاه‌خوار مطلق | He's *vegan*, so he doesn't eat eggs or cheese. | او وگان است، پس تخم‌مرغ و پنیر نمی‌خورد.
+raw | خام | In Japan, people often eat *raw* fish. | در ژاپن مردم اغلب ماهی خام می‌خورند.
+sour | ترش | These green apples are too *sour* for me. | این سیب‌های سبز برای من زیادی ترش است.
+bitter | تلخ | Coffee without sugar tastes *bitter*. | قهوه‌ی بدون شکر تلخ است.
+portion | پُرس، سهم غذا | The *portions* here are huge, so let's get only one. | پرس‌های اینجا خیلی بزرگ است، پس بیا فقط یکی بگیریم.
+feast | ضیافت، سفره‌ی رنگین | Grandma cooked a *feast* for twenty people on Yalda night. | مادربزرگ شب یلدا برای بیست نفر سفره‌ی رنگینی پخت.
+specialty | غذای مخصوص، تخصص | Kebab is the *specialty* of this restaurant. | کباب غذای مخصوص این رستوران است.
+tender | نرم و لطیف (گوشت) | The meat was so *tender* that I didn't need a knife. | گوشت آن‌قدر نرم بود که چاقو لازم نداشتم.
+buffet | بوفه، سلف‌سرویس | The hotel has a breakfast *buffet* until ten. | هتل تا ساعت ده بوفه‌ی صبحانه دارد.
+help yourself | بفرما، از خودت پذیرایی کن | There's more rice in the kitchen, so *help yourself*. | توی آشپزخانه باز هم برنج هست، از خودت پذیرایی کن.
+@grammar | a، the یا هیچ‌کدام؟
+فارسی حرف تعریف جدا مثل `the` ندارد، برای همین این بخش برای ما سخت است. سه سؤال از خودت بپرس:
+
+۱. کلی حرف می‌زنم؟ جمع یا غیرقابل‌شمارش بدون حرف تعریف:
+`I love rice.` من عاشق برنجم. `Dogs are friendly.` سگ‌ها مهربان‌اند.
+
+۲. یکی از خیلی‌ها، یا بار اول؟ `a / an`:
+`I bought a cake.` یک کیک خریدم.
+
+۳. شنونده می‌داند کدام؟ `the`:
+`The cake is on the table.` کیک روی میز است (همان کیک).
+
+اشتباه رایج: `The life is beautiful` یا `I like the coffee` وقتی کلی حرف می‌زنی. درستش `Life is beautiful` و `I like coffee` است.
+
+برای وعده‌های غذایی معمولاً هیچ‌کدام: `We had lunch at one.` ساعت یک ناهار خوردیم.
+برای شغل حتماً `a`: `She is a cook.` او آشپز است.
+@drill
+My sister is ___ in Kermanshah. | a lawyer | lawyer | an lawyer | برای گفتن شغل در انگلیسی a لازم است، هرچند در فارسی چیزی نمی‌گوییم.
+I bought a cake and some juice. ___ cake is for Leo. | The | A | An | بار دوم است و هر دو می‌دانیم کدام کیک؛ پس The.
+We usually ___ at seven. | have breakfast | have a breakfast | have one breakfast | برای وعده‌های غذایی با have معمولاً حرف تعریف نمی‌آید.
+Could you pass me ___ salt, please? | the | a | an | منظور همان نمکِ سر میز است؛ شنونده می‌داند کدام: the.
+___ is beautiful when you are in love. | Life | The life | A life | زندگی به طور کلی، بدون حرف تعریف: Life.
+I'd like ___ orange, please. | an | a | two | یک پرتقال، هر کدام باشد؛ چون با صدای مصوت شروع می‌شود: an.
+___ sun is very strong today. | The | A | An | خورشید یکی است و همه می‌شناسند: The sun.
+In general, ___ are smart animals. | dogs | the dog | dog | درباره‌ی همه‌ی سگ‌ها حرف می‌زنیم و فعل are جمع است: dogs بدون the.
+@scene | No Sugar, Thank You | بدون شکر، ممنون
+Narrator: Sahar has been cooking since morning, and the whole house smells of home. | سحر از صبح مشغول آشپزی است و تمام خانه بوی وطن گرفته.
+Olivia: What a feast! What's in this stew? | عجب سفره‌ای! توی این خورش چیه؟
+Sahar: Meat, almonds, barberries and saffron. It's a specialty of our city. Help yourself! | گوشت، خلال بادام، زرشک و زعفرون. غذای مخصوص شهر ماست. بفرما بکش!
+Jack: The meat is so tender. And the flavor... a little sour. I love it. | گوشتش خیلی نرمه. طعمش هم... یه کم ترشه. عاشقشم.
+Leo: Why is the rice yellow? | چرا برنجش زرده؟
+Mina: That's the saffron. It's a very expensive spice. | به خاطر زعفرونه. ادویه‌ی خیلی گرونیه.
+Leo: I'm eating money! | دارم پول می‌خورم!
+Olivia: Mrs. Finch, you've hardly touched your portion. | خانم فینچ، شما که تقریباً به غذاتون دست نزدین.
+Mrs. Finch: It's wonderful, dear. I just want it to last. | عالیه، عزیزم. فقط دلم می‌خواد زود تموم نشه.
+Mina: It's called khoresh-e khalal. | اسمش خورش خلاله.
+Mrs. Finch: Khalal. Yes. A friend cooked it for me once, a long time ago. | خلال. بله. خیلی سال پیش، یه بار دوستی برام پخته بود.
+Sahar: Really? Then have some tea with us. Do you take sugar? | جدی؟ پس یه چای هم با ما بخورین. با شکر می‌خورین؟
+Mrs. Finch: Never. Sugar is bad for the voice. | هیچ‌وقت. شکر برای صدا ضرر داره.
+Leo: For the voice? Are you a singer? | برای صدا؟ شما خواننده‌این؟
+Mrs. Finch: Oh, look at the time! Good night, everyone. | وای، ساعت رو ببینین! شب همگی بخیر.
+Sahar: She forgot the leftovers. And her coat. | غذایی رو که براش کنار گذاشتم یادش رفت. پالتوش هم همین‌طور.
+Mina: Her long coat. | پالتوی بلندش.
+@questions
+What makes the rice yellow? | Saffron | Almonds | Sugar
+Why doesn't Mrs. Finch take sugar? | She says it is bad for the voice. | She says it is too expensive. | She says her doctor doesn't allow it.
+What does Mrs. Finch leave behind? | Her coat | Her key | Her cup
+@culture | Two Cooks | دو تا آشپز
+Persian has a proverb for every kitchen. | فارسی برای هر آشپزخانه‌ای ضرب‌المثلی دارد.
+"When there are two cooks, the soup is either too salty or has no salt." | «آشپز که دو تا شد، آش یا شور می‌شود یا بی‌نمک.»
+In English, people say, "Too many cooks spoil the broth." | در انگلیسی می‌گویند: «آشپزِ زیادی آبگوشت را خراب می‌کند.»
+It's the same idea, so I think people argue in kitchens all over the world! | فکرش یکی است؛ پس لابد مردم همه‌جای دنیا توی آشپزخانه بگومگو می‌کنند!

@@ -3,7 +3,7 @@
 household | خانوار، اهل خانه | There are six people in our *household*. | خانه‌ی ما شش نفر جمعیت دارد.
 strict | سخت‌گیر | His father was *strict* about homework and bedtime. | پدرش سر تکلیف و ساعت خواب سخت‌گیر بود.
 blame | مقصر دانستن، سرزنش کردن | Don't *blame* me for the bad weather! | مرا به خاطر هوای بد مقصر ندان!
-stubborn | لجباز، یک‌دنده | Dara is too *stubborn* to ask for help. | دارا آن‌قدر لجباز است که کمک نمی‌خواهد.
+bossy | رئیس‌مآب، دستوربده | My *bossy* cousin tells everybody what to do. | دخترعموی رئیس‌مآبم به همه دستور می‌دهد.
 interfere | دخالت کردن | My mother-in-law loves to *interfere* in our plans. | مادرشوهرم عاشق دخالت کردن در برنامه‌های ماست.
 relative | فامیل، خویشاوند | At Nowruz, we visit all our *relatives*. | نوروز به دیدن همه‌ی فامیل می‌رویم.
 in-laws | خانواده‌ی همسر | We have lunch with my *in-laws* every Friday. | هر جمعه با خانواده‌ی همسرم ناهار می‌خوریم.
@@ -13,7 +13,7 @@ obey | اطاعت کردن | The dog *obeys* my sister but not me. | سگ از �
 spoiled | لوس، نازپرورده | That *spoiled* child cries whenever he hears "no." | آن بچه‌ی لوس هر وقت «نه» می‌شنود گریه می‌کند.
 nag | غر زدن، گیر دادن | My husband *nags* me about my phone all the time. | شوهرم مدام سر گوشی به من غر می‌زند.
 sibling | خواهر یا برادر | Do you have any *siblings*, or are you an only child? | خواهر یا برادر داری یا تک‌فرزندی؟
-guilty | گناهکار، دچار عذاب وجدان | I feel *guilty* because I forgot Sara's birthday. | عذاب وجدان دارم چون تولد سارا را فراموش کردم.
+hurt someone's feelings | دل کسی را شکستن | I didn't mean to *hurt your feelings*, Sara. | نمی‌خواستم دلت را بشکنم، سارا.
 regret | پشیمان بودن از | I *regret* selling my old guitar. | از فروختن گیتار قدیمی‌ام پشیمانم.
 run in the family | در خانواده ارثی بودن | Big noses *run in the family*, my uncle always says. | عمویم همیشه می‌گوید دماغ بزرگ در خانواده‌ی ما ارثی است.
 disappoint | ناامید کردن | I don't want to *disappoint* my team. | نمی‌خواهم تیمم را ناامید کنم.
@@ -48,8 +48,8 @@ Do you ever wish you ___ younger? | were | are | be | بعد از wish شکل گ
 Narrator: Mina is on the phone with her sister Sahar. | مینا با خواهرش سحر تلفنی حرف می‌زند.
 Mina: Sahar, please don't take sides. I know Mom is upset. | سحر، خواهش می‌کنم طرف کسی رو نگیر. می‌دونم مامان ناراحته.
 Sahar: She isn't upset. She just wishes you called more often. | ناراحت نیست. فقط دلش می‌خواد بیشتر زنگ بزنی.
-Mina: I wish I had more time! I feel guilty every day. | کاش وقت بیشتری داشتم! هر روز عذاب وجدان دارم.
-Sahar: You always were the serious one. I was the spoiled one. | تو همیشه جدیه بودی. من هم لوسه بودم.
+Mina: I wish I had more time! I don't want to hurt her feelings. | کاش وقت بیشتری داشتم! نمی‌خوام دلش بشکنه.
+Sahar: You always were the bossy one. I was the spoiled one. | تو همیشه رئیسه بودی. من هم لوسه بودم.
 Mina: You said it, not me. And Dad? Does he still blame me for leaving? | خودت گفتی، نه من. بابا چی؟ هنوز منو به خاطر رفتنم مقصر می‌دونه؟
 Sahar: Dad is as stubborn as Bisotun. He asks about you, then he ignores the answer. | بابا به سفت‌وسختی بیستونه. حالت رو می‌پرسه، بعد جواب رو نشنیده می‌گیره.
 Mina: It runs in the family. I don't want to disappoint him. | این لجبازی ارثیه. نمی‌خوام ناامیدش کنم.
@@ -63,7 +63,7 @@ Sahar: Surprise! Can we hang up now? My battery is dying. | سورپرایز! ح
 Mina: You're here! But why? What happened? | تو اینجایی! ولی چرا؟ چی شده؟
 Sahar: Mom sent you nan-berenji, and I need tea. Then I'll tell you why I really came. | مامان برات نان‌برنجی فرستاده، من هم چای لازم دارم. بعد می‌گم واقعاً چرا اومدم.
 @questions
-Why does Mina feel guilty? | She doesn't call home often enough. | She lost her sister's phone. | She forgot to lock the door.
+What does their mother wish? | That Mina called more often | That Mina sent more money | That Sahar stayed at home
 What does Sahar say about their father? | He is stubborn. | He is sick. | He is on his way.
 Who is at Mina's door? | Sahar | Jack | Her father
 @culture | Rostam and Sohrab | رستم و سهراب

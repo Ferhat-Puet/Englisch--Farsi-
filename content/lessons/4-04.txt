@@ -11,9 +11,9 @@ agreement | توافق، قرارداد | After six hours, both sides reached an
 benefit | فایده، مزیت | One *benefit* of living here is the quiet. | یکی از مزیت‌های زندگی در اینجا آرامش است.
 insist | اصرار کردن، پافشاری کردن | Shirin *insisted* on paying for dinner. | شیرین اصرار کرد که پول شام را بدهد.
 convince | قانع کردن | I *convinced* my parents to buy a bigger table. | پدر و مادرم را قانع کردم میز بزرگ‌تری بخرند.
-reasonable | معقول، منصفانه | Forty dollars is a *reasonable* price for that chair. | چهل دلار برای آن صندلی قیمت معقولی است.
+fair | منصفانه، عادلانه | Forty dollars is a *fair* price for that old chair. | چهل دلار برای آن صندلی کهنه قیمت منصفانه‌ای است.
 alternative | جایگزین، گزینه‌ی دیگر | The train is a cheap *alternative* to flying. | قطار جایگزین ارزانی برای هواپیماست.
-advantage | امتیاز، برتری | Her big *advantage* is that she speaks three languages. | امتیاز بزرگش این است که سه زبان بلد است.
+bargain | خرید باصرفه، مفت | This carpet was a real *bargain*. | این فرش واقعاً مفت بود.
 in return | در عوض | I taught him Persian, and *in return* he fixed my bike. | من به او فارسی یاد دادم و او در عوض دوچرخه‌ام را درست کرد.
 meet halfway | کوتاه آمدن دو طرف، به توافق میانه رسیدن | Let's *meet halfway* and say ninety dollars. | بیا هر دو کمی کوتاه بیاییم و بگوییم نود دلار.
 walk away | کنار کشیدن، رها کردن و رفتن | If the price is too high, just *walk away*. | اگر قیمت خیلی بالاست، راحت کنار بکش.
@@ -48,21 +48,21 @@ Mr. Bennett: Good. I'd like to begin in two weeks. | خوبه. می‌خوام �
 Mina: I'm afraid I can't commit to that. | متأسفانه نمی‌تونم همچین تعهدی بدم.
 Mr. Bennett: Why not? Time is money. | چرا نه؟ وقت طلاست.
 Mina: If we had more time, we could show you a better alternative. | اگه وقت بیشتری داشتیم، می‌تونستیم گزینه‌ی بهتری نشونتون بدیم.
-Mr. Bennett: What kind of alternative? | چه جور گزینه‌ای؟
-Mina: One that keeps some of the old buildings. | گزینه‌ای که بعضی از ساختمون‌های قدیمی رو حفظ می‌کنه.
+Mr. Bennett: You mean your old cinema again. | یعنی باز همون سینمای قدیمیت.
+Mina: I mean the whole street, with a new heart and some of its old walls. | منظورم کل خیابونه، با یه قلب تازه و بعضی از دیوارهای قدیمیش.
 Mr. Bennett: Old walls cost money. What's the benefit for me? | دیوار کهنه خرج داره. چه فایده‌ای برای من داره؟
-Mina: People love places with a story. In my city, they come from far away for an old mountain. That is your advantage. | مردم جاهایی رو دوست دارن که داستان دارن. توی شهر من از راه دور برای یه کوه قدیمی میان. امتیاز شما همینه.
+Mina: People love places with a story. In my city, visitors come from far away to see an old mountain. | مردم جاهایی رو دوست دارن که داستان دارن. توی شهر من بازدیدکننده‌ها از راه دور برای دیدن یه کوه قدیمی میان.
 Mr. Bennett: You're hard to convince. I'm hard to convince, too. | شما سخت قانع می‌شین. من هم سخت قانع می‌شم.
 Mina: Then let's meet halfway. If we worked for free on the new design, would you wait eight weeks? | پس هر دو کمی کوتاه بیایم. اگه روی طرح جدید رایگان کار کنیم، هشت هفته صبر می‌کنین؟
 Mr. Bennett: Six weeks, on one condition. | شش هفته، به یک شرط.
 Mina: And what is that? | چه شرطی؟
-Mr. Bennett: No surprises. If I find out you're hiding something, I walk away. | غافلگیری نداشته باشیم. اگه بفهمم چیزی رو پنهان می‌کنین، کنار می‌کشم.
-Mina: That sounds... reasonable. | به نظر... معقوله.
-Narrator: In her bag, the key to the Aurora feels very heavy. | کلید آرورا در کیفش خیلی سنگین به نظر می‌رسد.
+Mr. Bennett: No more secrets. If I find out you're hiding something again, I walk away. | دیگه هیچ رازی در کار نباشه. اگه بفهمم باز چیزی رو پنهان می‌کنین، کنار می‌کشم.
+Mina: That sounds... fair. | به نظر... منصفانه‌ست.
+Narrator: In her bag, the letter from E.V. feels very heavy. | نامه‌ی ای. وی. در کیفش خیلی سنگین به نظر می‌رسد.
 @questions
 How much time does Mina get? | Six weeks | Two weeks | Eight weeks
 What does Mina offer in return for more time? | Free work on the new design | A lower rent | The key to the cinema
-What is Mr. Bennett's condition? | No surprises | No overtime | No phone calls
+What is Mr. Bennett's condition? | No more secrets | No more overtime | No more phone calls
 @culture | A Deal for a Mountain | معامله بر سر یک کوه
 The poet Nizami tells the story of a famous deal. | نظامی شاعر داستان یک معامله‌ی معروف را تعریف می‌کند.
 King Khosrow wanted Farhad to forget Shirin, so he gave him an impossible task. | خسرو پادشاه می‌خواست فرهاد شیرین را فراموش کند، پس کاری ناممکن به او سپرد.

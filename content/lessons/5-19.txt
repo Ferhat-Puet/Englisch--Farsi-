@@ -1,6 +1,6 @@
 # Phrasal verbs for emotion and conflict | فعل‌های عبارتیِ احساس و کشمکش | 💥 | film
 @words
-break down | از پا درآمدن و گریه کردن، خراب شدن | She *broke down* when she heard the news. | وقتی خبر را شنید، از پا درآمد و گریه کرد.
+choke up | بغض کردن | Dad *choked up* during his speech at the wedding. | بابا موقع سخنرانی در عروسی بغض کرد.
 blow up | از عصبانیت منفجر شدن، منفجر شدن | My father *blew up* when he saw the car. | پدرم ماشین را که دید، از عصبانیت منفجر شد.
 stand up to | جلوی کسی ایستادن | Someone has to *stand up to* that man. | یکی باید جلوی آن مرد بایستد.
 back off | عقب کشیدن، دست برداشتن | *Back off* and leave my brother alone! | برو عقب و دست از سر برادرم بردار!
@@ -53,10 +53,10 @@ Mr. Bennett: What are you two looking at? | شما دو تا به چی نگاه 
 Grace: Don't lash out at us, please. We're not the enemy. | به ما نپرین لطفاً. ما که دشمن نیستیم.
 Mr. Bennett: You're right. I'm sorry. They got to me. | حق با شماست. ببخشید. اعصابم رو خرد کردن.
 Mina: What did they say? | چی گفتن؟
-Mr. Bennett: That I'm too soft. They want to tear the Aurora down as soon as possible. | که من زیادی نرمم. می‌خوان هرچه زودتر آئورورا رو خراب کنن.
+Mr. Bennett: That I'm too soft. They want to tear the Aurora down as soon as possible. | که من زیادی نرمم. می‌خوان هرچه زودتر آرورا رو خراب کنن.
 Mina: And you? What do you want? | شما چی؟ شما چی می‌خواین؟
 Mr. Bennett: When my father's business fell apart, my mother broke down every night. Except Saturdays. | وقتی کار پدرم از هم پاشید، مادرم هر شب گریه می‌کرد. به‌جز شنبه‌ها.
-Mina: Because on Saturdays you went to the Aurora. | چون شنبه‌ها می‌رفتین آئورورا.
+Mina: Because on Saturdays you went to the Aurora. | چون شنبه‌ها می‌رفتین آرورا.
 Mr. Bennett: She laughed there. I'd forgotten that. | اونجا می‌خندید. این رو یادم رفته بود.
 Mina: Then help us. We can take them on together. | پس کمکمون کنین. با هم می‌تونیم به جنگشون بریم.
 Mr. Bennett: It's too late to open up old wounds. I have to go. | برای باز کردن زخم‌های کهنه دیر شده. باید برم.

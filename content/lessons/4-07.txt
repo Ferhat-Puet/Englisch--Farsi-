@@ -8,7 +8,7 @@ penalty | جریمه، مجازات | The *penalty* for paying late is fifty dol
 forbidden | ممنوع | Touching the old stones is *forbidden* in this museum. | دست زدن به سنگ‌های قدیمی در این موزه ممنوع است.
 punish | تنبیه کردن، مجازات کردن | The teacher didn't *punish* the boy; she talked to him. | معلم پسر را تنبیه نکرد؛ با او حرف زد.
 license | گواهینامه، پروانه | Show me your driver's *license*, please. | لطفاً گواهینامه‌ی رانندگی‌تان را نشان بدهید.
-lawyer | وکیل | Sahar is a *lawyer* with an office in Kermanshah. | سحر وکیل است و در کرمانشاه دفتر دارد.
+age limit | محدودیت سنی | There is no *age limit* for learning a language. | یاد گرفتن زبان محدودیت سنی ندارد.
 judge | قاضی | The *judge* listened to both sides for an hour. | قاضی یک ساعت به حرف هر دو طرف گوش داد.
 authority | اختیار، اقتدار قانونی | A shop guard has no *authority* to open your mail. | نگهبان مغازه اختیار باز کردن نامه‌های تو را ندارد.
 citizen | شهروند | She became an American *citizen* last spring. | بهار گذشته شهروند آمریکا شد.
@@ -62,7 +62,8 @@ Leo: Yes! Sahar, you're my hero! | ایول! سحر، تو قهرمان منی!
 Inspector: You're allowed to clean, but not to open the cinema. And I need both keys on my list. | اجازه‌ی تمیز کردن دارین، ولی نه باز کردن سینما. هر دو کلید رو هم باید توی فهرستم بنویسم.
 Mina: Both? We only have one. | هر دو؟ ما فقط یکی داریم.
 Inspector: Strange. My papers say there are two. | عجیبه. توی مدارک من نوشته دو تا هست.
-Mina: Then who has the second key? | پس کلید دوم دست کیه؟
+Mina: Wait. Dr. Reed told me that his grandfather had a key like this! | صبر کنین. دکتر رید بهم گفته بود پدربزرگش هم یه کلید مثل این داشته!
+Leo: So where is it now? | پس الان کجاست؟
 @questions
 What is Sahar's job? | She is a lawyer. | She is an inspector. | She is a judge.
 What does the old sign say? | Closed for repairs | No entry | For sale

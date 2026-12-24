@@ -4,7 +4,7 @@ setback | مانع، عقب‌گرد | The rain was a *setback*, but we'll finis
 hassle | دردسر، گرفتاری | Moving to a new office is a big *hassle*. | رفتن به دفتر جدید دردسر بزرگی است.
 demanding | پرتوقع، سخت‌گیر | She is *demanding*, but she always pays on time. | او سخت‌گیر است، اما همیشه سر وقت پول می‌دهد.
 impatient | بی‌صبر، کم‌حوصله | The guests are hungry and getting *impatient*. | مهمان‌ها گرسنه‌اند و دارند بی‌حوصله می‌شوند.
-misunderstanding | سوءتفاهم | It was just a *misunderstanding* about the date. | فقط سوءتفاهمی سر تاریخ بود.
+mix-up | قاطی شدن، اشتباه | There was a *mix-up* with the two orders. | دو سفارش با هم قاطی شده بود.
 compensation | غرامت، جبران خسارت | The airline paid us *compensation* for the lost bags. | شرکت هواپیمایی بابت چمدان‌های گم‌شده به ما غرامت داد.
 reassure | خاطرجمع کردن، دلگرمی دادن | I called my mother in Kermanshah to *reassure* her. | به مادرم در کرمانشاه زنگ زدم تا خیالش را راحت کنم.
 bear with me | کمی تحمل کنید، چند لحظه صبر کنید | *Bear with me* while I open the file. | چند لحظه صبر کنید تا فایل را باز کنم.
@@ -53,13 +53,13 @@ Mina: I'm afraid it's not that simple. I know it's at short notice, but I was ho
 Mr. Bennett: Two weeks? That's unacceptable! | دو هفته؟ غیرقابل قبوله!
 Mina: I understand you're impatient. Please bear with me. | می‌فهمم که بی‌صبرین. لطفاً یه لحظه تحمل کنین.
 Mr. Bennett: My investors are demanding. They don't bear with anyone. | سرمایه‌گذارهای من سخت‌گیرن. هیچ‌کس رو تحمل نمی‌کنن.
-Mina: There seems to be a problem with the plans. Nobody has examined the Aurora properly. | انگار نقشه‌ها یه مشکلی دارن. هیچ‌کس آئورورا رو درست بررسی نکرده.
+Mina: There seems to be a problem with the plans. Nobody has examined the Aurora properly. | انگار نقشه‌ها یه مشکلی دارن. هیچ‌کس آرورا رو درست بررسی نکرده.
 Mr. Bennett: It's a ruin. What is there to examine? | یه خرابه‌ست. چی داره که بررسی بشه؟
 Mina: If we start without knowing, you could have a much bigger setback later. | اگه ندونسته شروع کنیم، بعداً ممکنه خیلی بیشتر عقب بیفتین.
 Mr. Bennett: Are you trying to stop my project? | داری سعی می‌کنی جلوی پروژه‌ام رو بگیری؟
 Mina: I'm trying to be honest with you. I live there. I take responsibility for what I say. | سعی می‌کنم باهاتون روراست باشم. من اونجا زندگی می‌کنم. مسئولیت حرفم رو هم می‌پذیرم.
 Mr. Bennett: Hmm. Most people just say what I want to hear. | هوم. بیشتر آدم‌ها فقط چیزی رو می‌گن که من دوست دارم بشنوم.
-Mina: Have you ever been inside the Aurora? | شما تا حالا داخل آئورورا بودین؟
+Mina: Have you ever been inside the Aurora? | شما تا حالا داخل آرورا بودین؟
 Mr. Bennett: Once. Long ago. My mother took me there every Saturday... | یه بار. خیلی وقت پیش. مادرم هر شنبه من رو می‌برد اونجا...
 Mina: Every Saturday? You said once. | هر شنبه؟ گفتین یه بار.
 Mr. Bennett: Two weeks, Mina. Not a day more. | دو هفته، مینا. نه یک روز بیشتر.

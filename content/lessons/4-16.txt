@@ -1,0 +1,74 @@
+# Character and reputation | شخصیت و شهرت | 🎭 | film
+@words
+reputation | شهرت، اعتبار، آبرو | One bad review can hurt a restaurant's *reputation*. | یک نظر منفی می‌تواند به اعتبار رستوران آسیب بزند.
+arrogant | مغرور، متکبر | He's so *arrogant* that he never says sorry. | آن‌قدر متکبر است که هیچ‌وقت عذرخواهی نمی‌کند.
+modest | متواضع، فروتن | She's too *modest* to talk about her prizes. | متواضع‌تر از آن است که از جایزه‌هایش حرف بزند.
+reliable | قابل اعتماد | I need a *reliable* car for the winter. | برای زمستان ماشین قابل اعتمادی لازم دارم.
+sincere | صادق، از ته دل | Dara's apology was short but *sincere*. | عذرخواهی دارا کوتاه ولی از ته دل بود.
+greedy | حریص، طمع‌کار | The *greedy* king wanted all the gold for himself. | پادشاه حریص همه‌ی طلا را برای خودش می‌خواست.
+faithful | وفادار، باوفا | Rakhsh was Rostam's *faithful* horse. | رخش اسب باوفای رستم بود.
+cruel | بی‌رحم، ظالم | It's *cruel* to leave a dog in a hot car. | رها کردن سگ در ماشین داغ بی‌رحمی است.
+warm-hearted | خونگرم، مهربان | People in Kermanshah are *warm-hearted* and love guests. | مردم کرمانشاه خونگرم و مهمان‌نوازند.
+moody | دمدمی‌مزاج، بدعنق | My son gets *moody* when he doesn't sleep enough. | پسرم وقتی کم می‌خوابد بدعنق می‌شود.
+mysterious | مرموز، اسرارآمیز | A *mysterious* woman in white opened the door. | زن مرموزی با لباس سفید در را باز کرد.
+dishonest | نادرست، متقلب | The seller was *dishonest* about the age of the car. | فروشنده درباره‌ی عمر ماشین راستش را نگفت.
+admire | تحسین کردن | I really *admire* people who work at night. | آدم‌هایی را که شب‌ها کار می‌کنند واقعاً تحسین می‌کنم.
+wise | خردمند، دانا | My grandmother was a *wise* woman with a story for everything. | مادربزرگم زن دانایی بود که برای هر چیزی قصه‌ای داشت.
+sensitive | حساس | She's *sensitive* about her age, so don't ask. | روی سنش حساس است، پس نپرس.
+down-to-earth | خاکی، بی‌ادا | He's rich and famous but very *down-to-earth*. | پولدار و معروف است ولی خیلی خاکی است.
+thoughtful | بافکر، باملاحظه | It was *thoughtful* of you to bring flowers. | لطف کردی که به فکر بودی و گل آوردی.
+first impression | برداشت اول | My *first impression* of him was completely wrong. | برداشت اولم از او کاملاً اشتباه بود.
+decent | آبرومند، درست‌وحسابی | He's a *decent* man who always keeps his word. | مرد درستی است که همیشه سر حرفش می‌ماند.
+open-minded | روشن‌فکر، پذیرای نظر تازه | Shirin's parents are *open-minded* about her choices. | پدر و مادر شیرین در مورد انتخاب‌هایش روشن‌فکر هستند.
+@grammar | مقایسه با as … as و فرق like و as
+برای «به اندازه‌ی» یا «مثلِ»:
+`as` + صفت + `as`
+
+`She is as tall as her mother.` هم‌قد مادرش است.
+`It's not as easy as it looks.` به آن آسانی که به نظر می‌رسد نیست.
+`as cold as ice` به سردی یخ
+
+وسط این ساختار صفت ساده می‌آید: `as tall as`، نه `as taller as`.
+
+حالا `like` و `as`؛ هر دو در فارسی «مثل» یا «به عنوان» می‌شوند و همین گیجمان می‌کند:
+`like` = شبیه چیزی بودن (ولی خودش نیست): `He talks like a king.` مثل پادشاه‌ها حرف می‌زند.
+`as` = واقعاً در آن نقش یا شغل: `She works as a nurse.` به عنوان پرستار کار می‌کند.
+
+اشتباه رایج: `I work like a teacher` یعنی «مثل معلم‌ها کار می‌کنم»، نه این‌که معلم هستی! برای شغل بگو `as a teacher`.
+@drill
+Shirin is as ___ as her sister. | tall | taller | tallest | وسط as … as صفت ساده می‌آید، نه صفت تفضیلی.
+He works ___ a waiter at night. | as | like to | so | شغل واقعی اوست، پس as.
+Your car is not as fast ___ mine. | as | than | like | ساختار کامل as … as است؛ than فقط با صفت تفضیلی می‌آید.
+My brother eats ___ a horse! | like | than | as if | برادرم واقعاً اسب نیست؛ شباهت است، پس like + اسم.
+The film wasn't as good as I ___. | expected | expecting | expectation | بعد از as دوم جمله‌ی کوتاه می‌آید: I expected.
+This hat makes you look ___ a detective. | like | as | how | شبیه کارآگاه می‌شوی: look like + اسم.
+He was ___ quiet as a mouse. | as | so than | like | عبارت as quiet as a mouse یعنی خیلی ساکت.
+Is Kurdish as ___ as English? | difficult | more difficult | difficulty | بین دو as فقط صفت ساده می‌آید: difficult.
+@scene | As Cold As Ice | به سردی یخ
+Sahar: Listen to this comment: "Eleanor was as cold as ice." | این نظر رو گوش کنین: «النور به سردی یخ بود».
+Olivia: Another one says she was arrogant and moody. | یکی دیگه نوشته مغرور و بدعنق بوده.
+Mina: And this one calls her faithful and thoughtful. | این یکی هم می‌گه باوفا و باملاحظه بوده.
+Sahar: So was she cruel or kind? She sounds like two different people. | پس بی‌رحم بوده یا مهربون؟ انگار دو تا آدم مختلفه.
+Mina: In the film she's a wonderful Shirin. As proud as a queen, but as warm as my grandmother. | توی فیلم شیرینِ فوق‌العاده‌ایه. به غرور یه ملکه، ولی به گرمی مادربزرگم.
+Olivia: That's acting, honey. We don't know the real woman. | اون بازیگریه، عزیزم. ما خود واقعیش رو نمی‌شناسیم.
+Jack: She was kind. As kind as anyone on this street. | مهربون بود. به مهربونی هر کس دیگه‌ای توی این خیابون.
+Mina: Jack! I didn't hear you come in. | جک! نشنیدم اومدی تو.
+Jack: She was modest, too. She worked as a cleaner before she was famous. | متواضع هم بود. قبل از این‌که معروف بشه نظافتچی بود.
+Olivia: That isn't in any newspaper. | این توی هیچ روزنامه‌ای نیست.
+Jack: Newspapers aren't always reliable. | روزنامه‌ها همیشه قابل اعتماد نیستن.
+Mina: You admire her. | تو تحسینش می‌کنی.
+Jack: I just think a person's reputation should be protected. | فقط فکر می‌کنم باید آبروی آدم‌ها حفظ بشه.
+Sahar: You talk like someone who knew her well. | مثل کسی حرف می‌زنی که خوب می‌شناختتش.
+Jack: She was a decent person. That's all I can say. | آدم درستی بود. فقط همین رو می‌تونم بگم.
+Narrator: He leaves his coffee on the table and goes out into the rain. | قهوه‌اش را روی میز می‌گذارد و زیر باران بیرون می‌رود.
+Mina: He knows so much more than he tells us. But why? | خیلی بیشتر از اونی می‌دونه که به ما می‌گه. ولی چرا؟
+@questions
+What was Eleanor's job before she was famous? | She was a cleaner. | She was a teacher. | She was a journalist.
+What does Jack say about Eleanor? | She was kind and modest. | She was arrogant and moody. | She was cruel and cold.
+What does Mina think at the end? | Jack knows more than he tells them. | Jack wrote one of the comments. | Jack doesn't like the film.
+@culture | Who Was Shirin? | شیرین که بود؟
+Many people know Shirin only as the woman two men loved. | خیلی‌ها شیرین را فقط زنی می‌دانند که دو مرد عاشقش بودند.
+But in Nizami's poem she is much more than that. | ولی در شعر نظامی خیلی بیشتر از این است.
+She is an Armenian princess who rides, hunts and speaks her mind. | شاهدختی ارمنی است که اسب می‌تازد، شکار می‌کند و حرفش را رک می‌زند.
+Even with the king, she stays as proud as he is. | حتی در برابر پادشاه هم به اندازه‌ی او غرور دارد.
+In Persian, her name means "sweet," but she was never weak. | اسمش در فارسی یعنی «شیرین»، ولی هیچ‌وقت ضعیف نبود.

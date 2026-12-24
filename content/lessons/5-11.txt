@@ -15,7 +15,7 @@ staircase | راه‌پله | A wide *staircase* leads up to the bedrooms. | ر�
 roomy | جادار، دلباز | The kitchen is *roomy* enough for a big family lunch. | آشپزخانه برای یک ناهار خانوادگی بزرگ به‌اندازه‌ی کافی جادار است.
 demolish | تخریب کردن، کوبیدن | The city wants to *demolish* the old station. | شهرداری می‌خواهد ایستگاه قدیمی را بکوبد.
 restore | مرمت کردن، به حال اول برگرداندن | Shirin *restores* old doors and windows. | شیرین در و پنجره‌های قدیمی را مرمت می‌کند.
-permit | مجوز، پروانه | You need a *permit* to build a second floor. | برای ساختن طبقه‌ی دوم مجوز لازم داری.
+skylight | نورگیر سقفی | The *skylight* fills the staircase with sun. | نورگیر سقفی راه‌پله را پر از آفتاب می‌کند.
 contractor | پیمانکار | The *contractor* promised to finish before Nowruz. | پیمانکار قول داد پیش از نوروز کار را تمام کند.
 layout | چیدمان، نقشه‌ی داخلی | I like the *layout* of this apartment. | از نقشه‌ی این آپارتمان خوشم می‌آید.
 structure | سازه، ساختار | The *structure* is safe, but the paint is old. | سازه ایمن است، اما رنگش کهنه است.

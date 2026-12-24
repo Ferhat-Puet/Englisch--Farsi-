@@ -1,0 +1,73 @@
+# Problem solving | حل مسئله | 🧩 | work
+@words
+obstacle | مانع | Money is the biggest *obstacle* to our plan. | پول بزرگ‌ترین مانع برنامه‌ی ماست.
+challenge | چالش | Learning to drive was a real *challenge* for her. | یاد گرفتن رانندگی برایش چالش بزرگی بود.
+approach | رویکرد، روش برخورد | This isn't working, so let's try a different *approach*. | این جواب نمی‌دهد، پس روش دیگری را امتحان کنیم.
+method | روش | Every family in Iran has its own *method* for rice. | هر خانواده‌ای در ایران روش خودش را برای پختن برنج دارد.
+narrow down | محدود کردن انتخاب‌ها | We *narrowed down* the list to three names. | فهرست را به سه اسم محدود کردیم.
+double-check | دوباره بررسی کردن | Please *double-check* the numbers before the meeting. | لطفاً قبل از جلسه عددها را دوباره بررسی کن.
+assume | فرض کردن، تصور کردن | I *assumed* you were married because of the ring. | به خاطر حلقه فکر کردم متأهلی.
+conclusion | نتیجه‌گیری | We all came to the same *conclusion*. | همه به یک نتیجه رسیدیم.
+possibility | احتمال، امکان | There is a *possibility* of snow in Kermanshah tonight. | امشب در کرمانشاه احتمال برف هست.
+prevent | جلوگیری کردن | Regular exercise can *prevent* back pain. | ورزش منظم می‌تواند از کمردرد جلوگیری کند.
+handle | از پس چیزی برآمدن، رسیدگی کردن | Don't worry, Sara can *handle* the angry customer. | نگران نباش، سارا از پس مشتری عصبانی برمی‌آید.
+step by step | قدم به قدم | My mother explained the recipe to me *step by step*. | مادرم دستور غذا را قدم به قدم برایم توضیح داد.
+evaluate | ارزیابی کردن | The teacher *evaluates* our speaking every month. | معلم هر ماه حرف زدنمان را ارزیابی می‌کند.
+identify | شناسایی کردن، تشخیص دادن | The doctor couldn't *identify* the cause of the pain. | دکتر نتوانست علت درد را تشخیص بدهد.
+logical | منطقی | There must be a *logical* explanation for this. | حتماً توضیح منطقی‌ای برایش هست.
+creative | خلاق | My daughter is very *creative* with paper and glue. | دخترم با کاغذ و چسب خیلی خلاق است.
+shortcut | میان‌بُر | We took a *shortcut* through the bazaar. | از راه میان‌بُر بازار رفتیم.
+get stuck | گیر کردن | If you *get stuck*, ask me for help. | اگر گیر کردی، از من کمک بخواه.
+complicated | پیچیده | The rules of this game are too *complicated*. | قوانین این بازی زیادی پیچیده است.
+backup plan | نقشه‌ی جایگزین، پلن بی | If it rains on Sizdah Bedar, what's our *backup plan*? | اگر سیزده‌به‌در باران بیاید، نقشه‌ی جایگزینمان چیست؟
+@grammar | فعل‌های کمکی برای توصیه و نتیجه‌گیری
+یک گروه برای توصیه است:
+`You should rest.` بهتر است استراحت کنی.
+`You could ask Jack.` می‌توانی از جک بپرسی (یک پیشنهاد).
+`You had better hurry.` بهتر است عجله کنی، وگرنه بد می‌شود.
+
+گروه دیگر برای نتیجه‌گیری درباره‌ی الان است:
+`He must be tired.` حتماً خسته است.
+`It might be the roof.` شاید از سقف باشد.
+`It can't be true.` امکان ندارد درست باشد.
+
+بعد از همه‌ی این‌ها فعل ساده و بدون `to` می‌آید. در فارسی فعل دوم صرف می‌شود («باید بروم، باید برود»)، ولی در انگلیسی نه: `She should go`، نه `She should goes` و نه `She should to go`.
+
+اشتباه رایج دیگر: برای «امکان ندارد باشد» نگو `mustn't be`. منفیِ حدس `can't be` است؛ `mustn't` یعنی ممنوع است.
+@drill
+You look ill. You ___ see a doctor. | should | should to | can't | برای توصیه should + فعل ساده و بدون to می‌آید.
+She has three jobs. She ___ be very tired. | must | can't | must to | سه شغل نشانه‌ی خستگی است؛ نتیجه‌گیری مطمئن: must.
+That ___ be Dara. He is in Kermanshah this week. | can't | must | should to | دارا در کرمانشاه است، پس امکان ندارد او باشد: can't.
+You had better ___ now, or you'll miss the train. | leave | to leave | leaving | بعد از had better فعل ساده و بدون to می‌آید.
+I'm not sure, but the problem ___ be the battery. | might | can't | must to | مطمئن نیستم یعنی احتمال: might.
+He should ___ his boss about it. | tell | tells | told | بعد از should فعل صرف نمی‌شود، حتی برای او.
+We've tried everything. ___ we ask an expert? | Should | Ought | Had | سؤالِ پیشنهادی: Should we + فعل ساده.
+You ___ better write this down before you forget. | had | have to | should | عبارت ثابت had better است.
+@scene | Step by Step | قدم به قدم
+Narrator: The morning after the storm, at Harbor Studio. | صبح روز بعد از توفان، در هاربر استودیو.
+Grace: You look tired, Mina. You must be working too hard. | خسته به نظر میای، مینا. حتماً زیادی کار می‌کنی.
+Mina: The roof of the Aurora leaked all night. But we saved the projector. | سقف آرورا تمام شب چکه می‌کرد. ولی پروژکتور رو نجات دادیم.
+Grace: That's a serious obstacle. Mr. Bennett will say it's a ruin. | این مانع جدی‌ایه. آقای بنت می‌گه اینجا مخروبه‌ست.
+Mina: Then let's handle it step by step. | پس بیاین قدم به قدم حلش کنیم.
+Grace: Good. First, identify what he really wants. | خوبه. اول مشخص کن واقعاً چی می‌خواد.
+Mina: Visitors, parking and money. He assumes that old buildings bring none of them. | بازدیدکننده، پارکینگ و پول. فرض می‌کنه ساختمون‌های قدیمی هیچ‌کدوم رو نمیارن.
+Grace: And your approach? | رویکرد تو چیه؟
+Mina: In Kermanshah, the old bazaar is still full of life. People don't destroy it. They use it. | توی کرمانشاه بازار قدیمی هنوز پر از زندگیه. مردم خرابش نمی‌کنن، ازش استفاده می‌کنن.
+Grace: That's logical. But it might not be enough for him. | منطقیه. ولی شاید برای اون کافی نباشه.
+Mina: What if the street were a Persian garden, with water, twelve trees, and the cinema at the end? | چی می‌شه اگه خیابون یه باغ ایرانی باشه، با آب و دوازده تا درخت، و سینما ته باغ؟
+Grace: Now that's creative! You should draw it today. | این شد خلاقیت! بهتره همین امروز بکشیش.
+Mina: And the roof? | سقف چی؟
+Grace: That's complicated. You had better have a backup plan. | اون پیچیده‌ست. بهتره یه نقشه‌ی جایگزین داشته باشی.
+Mina: Grace, you look worried. Is there something else? | گریس، نگران به نظر میای. چیز دیگه‌ای هم هست؟
+Grace: Mr. Bennett called. He asked if your old film was complete. | آقای بنت زنگ زد. پرسید فیلم قدیمیتون کامله یا نه.
+Mina: But I never told him that a reel was missing! | ولی من که هیچ‌وقت بهش نگفتم یه حلقه‌ش گم شده!
+@questions
+What happened to the Aurora in the storm? | The roof leaked. | The projector broke. | The door fell down.
+What is Mina's new idea? | A Persian garden with the cinema at the end | A big parking lot with a café | A new roof for the studio
+What did Mr. Bennett ask about? | The old film | The twelve trees | The price of the roof
+@culture | The Elephant in the Dark | فیل در تاریکی
+Rumi tells a story that I often think of in meetings. | مولانا قصه‌ای دارد که خیلی وقت‌ها در جلسه‌ها یادش می‌افتم.
+Some people touch an elephant in a dark room. | چند نفر در اتاقی تاریک به فیلی دست می‌زنند.
+One feels its leg and says it's a pillar. Another feels its ear and says it's a fan. | یکی پایش را لمس می‌کند و می‌گوید ستون است. دیگری گوشش را لمس می‌کند و می‌گوید بادبزن است.
+Everyone is a little right, but nobody sees the whole animal. | هر کس کمی درست می‌گوید، ولی هیچ‌کس همه‌ی حیوان را نمی‌بیند.
+If each of them had a candle, says Rumi, they would all agree. | مولانا می‌گوید اگر هر کدام شمعی داشتند، همه هم‌نظر می‌شدند.
